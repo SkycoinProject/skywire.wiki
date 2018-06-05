@@ -8,7 +8,7 @@
 * [Verify](#verify)
 
 ## Introduction
-The current implementation of the skywire network only features exit nodes. Until relay node functionality is implemented and exit nodes can be hosted in colocation it is recommended to do one or more of the following options:
+The current implementation of the skywire network only features exit nodes. Until relay node functionality is implemented and exit nodes can be hosted in colocation centers it is recommended to do one or more of the following options:
 * tunnel the traffic through a trusted third-party VPN
 * change the default DNS to something that only allows access to safe & legal content
 * use DNSMasq on the router (openWRT required)
