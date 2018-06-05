@@ -14,7 +14,9 @@ The current implementation of the skywire network only features exit nodes. Unti
 * use DNSMasq on the router (openWRT required)
 * restrict website access with a proxy like squid
 
-The following guide will teach you how to change the DNS of the official images to use the 'FamilyShield' by '[OpenDNS](https://www.opendns.com/setupguide/#familyshield)'. If you only want to use the regular OpenDNS service you can replace the DNS server in the following guide with ```208.67.222.222``` and ```208.67.220.220```
+The following guide will teach you how to change the DNS of the official images to use the 'FamilyShield' by '[OpenDNS](https://www.opendns.com/setupguide/#familyshield)'. The FamilyShield is a special purpose DNS that blocks any adult content. 
+
+If you only want to use the regular OpenDNS service you can replace the DNS server in the following guide with ```208.67.222.222``` and ```208.67.220.220```
 
 ***
 
