@@ -23,6 +23,8 @@ If you only want to use the regular OpenDNS service you can replace the DNS serv
 ***
 
 ## Setup
+*Note: If you start with the manager as it is described in here and **don't** use the SSH option, you'll encounter some issues. The other nodes will have issues connecting to the manager again without them getting rebooted too. You can either start by configuring all nodes and do the manager at last, or you can use the SSH option to prevent this problem from happening since it doesn't rely on the webinterface of the manager.*
+
 Login via SSH or open a terminal in the manager node ([How-to open a terminal in the manager](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager)). Once that's done we can get to work:
 
 #### Step 1
