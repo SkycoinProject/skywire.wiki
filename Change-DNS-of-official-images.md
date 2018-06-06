@@ -1,5 +1,7 @@
 ![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described.*
+
 ### How to change the DNS of the official images
 
 #### Table of Contents
