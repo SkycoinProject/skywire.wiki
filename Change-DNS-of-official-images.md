@@ -72,7 +72,26 @@ The default content of the file is just ```nameserver 192.168.0.1```.
 
 You need to change it to ```nameserver 208.67.222.123 208.67.220.123```
 Once you're done save the changes with ctlr+x and 'y' + hit enter.
-Now type ```reboot``` so that the changes you made will be activated. 
+Now type 
+```
+reboot 
+```
+or
+```
+sudo /etc/init.d/networking restart
+```
+or
+```
+ifdown eth0 
+ifup eth0
+```
+or
+```
+ifconfig eth0 down 
+ifconfig eth0 up
+```
+
+This will active the changes you made. 
 
 #### Step 3
 The first node is changed. Now you need to change all of the remaining nodes. To do this, go back to [Step 1](https://github.com/skycoin/skywire/wiki/_new#step-1) and connect to Node 1 (192.168.0.3) via SSH or open a terminal in the manager. 
