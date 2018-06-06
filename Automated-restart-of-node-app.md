@@ -121,18 +121,24 @@ For you to always use the same app key we need to copy your old app key into the
 
 First rename the newly generated key file via
 ```mv ~/.skywire/ss/keys.json ~/.skywire/ss/keys_new.json```
-you can validate if it worked via
+
+You can validate if it worked via
 ```cat ~/.skywire/ss/keys_new.json```
 
 *This should output the same keys as before.*
 
 Now copy your old app key into the new location via
+
 ```cp /usr/local/skywire/go/bin/.skywire/ss/keys.json ~/.skywire/ss/keys.json```
 
 Validate the procedure by comparing the results of 
+
 ```cat /usr/local/skywire/go/bin/.skywire/ss/keys.json```
+
 and
+
 ```cat ~/.skywire/ss/keys.json```
+
 they should be equivalent.
 
 #### Next step
