@@ -23,6 +23,8 @@ This guide will use protonvpn.com as a free VPN service, you are free to choose 
 
 *If you're not using the official images you might have to change certain steps in the guide and adapt them to your personal setup.*
 
+A workaround to the currently lacking feature of accessing the manager's webinterface from within your home network would be to use a payed VPN that enables you to connect at least two devices. This way you could connect the device you want to use for viewing the manager to the VPN and access the webinterface through the internal IP of the manager pi. This would work remotely from anywhere in the world and will potentially be featured in a separate article.
+
 *** 
 
 ## Requirements
@@ -390,6 +392,8 @@ iptables -t nat -A POSTROUTING -s $Local_Network -o tun+ -j MASQUERADE
 iptables -A INPUT -m limit --limit 10/m --limit-burst 7 -j LOG --log-prefix '[FW INPUT]: '
 iptables -A FORWARD -m limit --limit 10/m --limit-burst 7 -j LOG --log-prefix '[FW FORWARD]: '
 ```
+
+This script accepts traffic from the 192.168.0.0/24 subnet and tunnels the traffic through the VPN connection. Basic security is added, if the VPN connection drops or is not established to begin with **no traffic will be tunneled and your nodes won't be connected to the discovery server, meaning no your uptime won't be counted and you'll get no rewards.** 
 
 Next we need to make 'firewall.sh' executable via 
  
