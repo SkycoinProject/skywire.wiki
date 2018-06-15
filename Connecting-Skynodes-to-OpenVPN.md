@@ -146,3 +146,7 @@ Positive side of it is that you can access your Skyminer manager page from every
 - I am not familiar with Vim. What to do now?
 
 Try [this page](https://www.linux.com/learn/vim-101-beginners-guide-vim) or use Nano
+
+- I have a question about this tutorial
+
+Message me on Telegram @Yzord
