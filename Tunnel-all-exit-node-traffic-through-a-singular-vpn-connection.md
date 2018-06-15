@@ -469,7 +469,7 @@ We need to edit only one file per pi:
 
 ```nano /etc/network/interfaces.d/eth0```
 
-Change ```gateway 192.168.0.1``` to  ```gateway 192.168.0.1```.
+Change ```gateway 192.168.0.1``` to  ```gateway 192.168.0.2```.
 
 Then save via ctrl+x and yes.
 
