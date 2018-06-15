@@ -60,13 +60,17 @@ This section will cover the setup choosing option 1, regardless of that you need
 By choosing option 1 you won't be able to view all 8 nodes in the manager, one LAN port of the skyminer router will be used for your computer/laptop to connect to it.
 
 Plugin all previously flashed micro sd cards, connect all orange pi prime to the LAN ports of Skyminer router.
+
 **Make sure that all the switches next to Orange Pi and on the socket are OFF.**
+
 Connect the power cable, then turn on the socket switch, and wait until all the LEDs on the router go off, which indicates the finish of booting, before carrying out the next step.
 
 Then connect Skyminer WAN port to one of the LAN ports of house router, with LEDs lighting up accordingly.
 Turn on the switch of the Skywire Manager node, and wait until its LAN status LED lights up on Skyminer router, before carrying out the next step.
 After that, turn on the switches of other nodes one by one, with a recommended interval of 15 seconds between booting any two nodes.
-When all the 8 LAN LEDs on Skyminer router goes on, all the nodes have booted up successfully. Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node1-7) and connect your computer/laptop to the vacant port, in order to manage your nodes in the browser.
+When all the 8 LAN LEDs on Skyminer router goes on, all the nodes have booted up successfully. 
+
+Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node1-7) and connect your computer/laptop to the vacant port, in order to manage your nodes in the browser.
 
 ***
 
