@@ -15,15 +15,12 @@ The proposed settings in this guide do not work with the FamilyShield DNS of ope
 ***
 
 ## Introduction
-**You won't be able to view the manager from your home network once you've finished the steps in this guide. We are still looking for a way to fix this as it is most likely connected to the firewall.sh file. Any input is very appreciated**.
 
 The current implementation of Skywire only allows users to provide a service by running an exit node. Since we are aware of the potential legal implications of this we already suggested certain measurements to the community, this guide will cover the setup of a VPN connection using openVPN, to tunnel the exit node traffic of all nodes through a singular VPN connection.
 This way you don't have to get a paid VPN service since you will only use 1 device and it simplifies the setup tremendously.
 This guide will use protonvpn.com as a free VPN service, you are free to choose any other VPN provider that makes .ovpn files available to use with openVPN.
 
 *If you're not using the official images you might have to change certain steps in the guide and adapt them to your personal setup.*
-
-A workaround to the currently lacking feature of accessing the manager's webinterface from within your home network would be to use a payed VPN that enables you to connect at least two devices. This way you could connect the device you want to use for viewing the manager to the VPN and access the webinterface through the internal IP of the manager pi. This would work remotely from anywhere in the world and will potentially be featured in a separate article.
 
 *** 
 
@@ -165,13 +162,13 @@ Open a second terminal window and transfer the files onto the manager pi:
 
 ```scp /home/laptop/Downloads/us-free-02.protonvpn.com.tcp443.ovpn root@10.0.0.31:/etc/openvpn```
 
-You're going to be promted to enter the password of the manager pi.
+You're going to be prompted  to enter the password of the manager pi.
 
 The result should look like this:
 
 ![scp](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/scp.png)
 
-Now rename the previously transfered file via
+Now rename the previously transferred file via
 
 ```mv /etc/openvpn/us-free-02.protonvpn.com.tcp443.ovpn /etc/openvpn/us-free-02.protonvpn.com.tcp443.conf```
 
@@ -210,7 +207,10 @@ setenv PATH /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 up /etc/openvpn/update-resolv-conf
 down /etc/openvpn/update-resolv-conf
 down-pre
+route 10.0.0.0 255.255.255.0 net_gateway
 ```
+
+```route 10.0.0.0 255.255.255.0 net_gateway``` enables users witith 10.0.0.0/24 to access the manager as if it wasn't connected to the VPN. If your home network is different than that **you need to change the line accordingly**.
 
 Save the file with ctrl+x and yes.
 
@@ -268,7 +268,6 @@ nano firewall.sh
 ```
 
 The following script is prepared if your home network is at 10.0.0.0/24. If it differs from that, please change the line ```Local_Network=10.0.0.0/24``` to whatever subnet you'd like to use to access the manager.
-**Note that you won't have access to the manager's webinterface from inside your home network as mentioned in the beginning. Only when you're connected to the same router as manager pi is will you be able to view the manager.**
 
 *
 If you haven't changed the DNS server of your system to the openDNS servers please do so using this [guide](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images), but make sure to **not** use the FamilyShield DNS servers, since they do not work with protonVPN. Alternatively you could change 'VPN_DNS="208.67.222.222 208.67.220.220"' to 'VPN_DNS="IP.OF.DNS.SERVER"' where you'd need to replace 'IP.OF.DNS.SERVER' to the one you'd like to use.
