@@ -133,7 +133,7 @@ If you did exactly what i told you to do then you are now connected to your own 
 ```
 curl ipinfo.io/ip
 ```
-If this worked out for you then do above steps also for Skynode03 t/m 08.
+If this worked out for you then do above steps also for Skynode03 t/m 08. Be sure you use the corresponding ovpn file for each different node!
 
 When you are finished with configuring Skynode02 t/m Skynode08 then you are ready to configure Skynode01 (the manager). 
 
