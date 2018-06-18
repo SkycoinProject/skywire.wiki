@@ -313,6 +313,9 @@ iptables -N UDP
 iptables -A TCP -s $Home_Network -p tcp --dport 22 -j ACCEPT
 iptables -A TCP -s $Local_Network -p tcp --dport 22 -j ACCEPT
 
+#Enable pi's to access the manager 
+iptables -A TCP -s $Home_Network -p tcp --dport 5998 -j ACCEPT
+
 #Enable access to manager webinterface
 iptables -A TCP -s $Home_Network -p tcp --dport 8000 -j ACCEPT
 iptables -A TCP -s $Local_Network -p tcp --dport 8000 -j ACCEPT
