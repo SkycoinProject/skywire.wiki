@@ -387,8 +387,6 @@ done
 # In the POSTROUTING chain of the NAT table, map the tun+ interface outgoing
 # pack IP address, cease examining rules and let the header be modified.
 iptables -t nat -A POSTROUTING -s $Home_Network -o tun+ -j MASQUERADE
-iptables -t nat -A POSTROUTING -s $Local_Network -o tun+ -j MASQUERADE
-
  
 # Log INPUT AND FORWARDING errors.
 iptables -A INPUT -m limit --limit 10/m --limit-burst 7 -j LOG --log-prefix '[FW INPUT]: '
