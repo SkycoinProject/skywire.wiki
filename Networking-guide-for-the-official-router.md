@@ -125,7 +125,7 @@ Now you need to plugin a cable into the WAN port of the skyminer router going in
 ![network_topology](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/network_topology.png)
 
 To access the manager or any device within the subnet of the skyminer router you need the ip that it got assigned by your home router. To obtain it you have 3 options (they increase in difficulty from one to three):
-1) Visit the skyminer router interface and obtain the ip address from the 'Home'page. The IP is displayed under 'Internet -> Status', if you connected a WAN cable it will be displayed inside the red rectangle:
+1) Visit the skyminer router interface and obtain the ip address from the 'Home'page. The IP is displayed under 'Internet -> Status', if you connected a LAN cable to the WAN port of the skyminer router it will be displayed inside the red rectangle:
 
 ![ip_address_skyminer](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/macaddress.png)
 
