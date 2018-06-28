@@ -237,7 +237,7 @@ You should be looking at the screen shown above.
 
 Now you are logged into the manager pi. This is because of the port forwarding rules we established in 'Setup' for port 22 (default SSH port) of the ip address 192.168.0.2, which is the one of the manager. 
 
-You obtained the ip address of the pi that is not working by performing the steps in 'Foundation'. In the example the IP of pi that isn't working can be accessed it via ssh by typing: ```ssh root@192.168.0.3``
+You obtained the ip address of the pi that is not working by performing the steps in 'Foundation'. In the example the IP of pi that isn't working can be accessed it via ssh by typing: ```ssh root@192.168.0.3```
 
 Same steps as above, type yes and enter your password. You are ow logged into the renegade pi via SSH session. Please execute ```ps aux | grep node``` to check if the node process is running properly. If everything is working correct then it should look like this: 
 
