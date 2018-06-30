@@ -166,7 +166,7 @@ Click on 'Settings' in the manager, if the node is connected correctly to the di
 
 ![discovery_green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Double check by searching for your nodes on discovery.skycoin.net:8001. This is a webpage and needs to opened in a new tab, looking like this:
+Double check by searching for your nodes on [discovery.skycoin.net:8001](http://discovery.skycoin.net:8001). This is a webpage and needs to opened in a new tab, looking like this:
 
 ![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
 
