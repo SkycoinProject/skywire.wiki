@@ -314,7 +314,7 @@ Leave the rest as it is, safe the changes via 'Ctrl+X' and confirm with yes.
 
 Next you need to edit the file resolv.conf, located in /etc. To do this, type:
 ```
-nano /etc/revolv.conf
+nano /etc/resolv.conf
 ```
 Change 
 ```nameserver 192.168.0.1```
