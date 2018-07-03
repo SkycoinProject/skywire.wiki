@@ -111,7 +111,22 @@ First obtain the local IP address of the pi you're connected to by executing `ho
 
 That's it, you are now logged into your pi from a remote location using the Skywire SSH function.
 
-#### Testing
+### Enable autostart of SSH server
+
+You want to have the SSH functionality autostart in case your pi needs to be restarted. 
+To do this, click on the three little dots next to `SSH`
+
+![startup_icon](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SSH%20guide/startup_icon.png)
+
+Next click on `Startup`
+
+![startup](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SSH%20guide/startup.png)
+
+Now you need to enable the autostart of the SSH server, the configuration file will be saved on disk so the settings will remain after turning the pi off.
+
+![startup_settings](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SSH%20guide/startup_settings.png)
+
+### Testing
 
 Test the connection by requesting your ipv4 address via `curl v4.ifconfig.co`, the output should be different that your actual IP address at your current location.
 
