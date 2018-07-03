@@ -62,6 +62,10 @@ You really need to do this process only once, since you can access the whole sub
 
 *Best practice would be to note down the keys (public key + sshs key) of all 8 nodes and enable the SSH service on all pi's. This way you'd still be able to gain access even if 7 of the eight pi would crash.*
 
+***
+**The following steps are to be executed on another node, potentially, after testing, from a remote location anywhere in the world**
+***
+
 #### Connect via Skywire SSH to another node
 
 To do this from remote you need to have a Skywire node running on the device your using, or you need to have access to one via port forwarding. Check the linked resources if you need guidance how to do this.
