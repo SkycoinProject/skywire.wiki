@@ -175,8 +175,8 @@ Safe the changes via 'Ctrl+X' and confirm with yes.
 
 Since the router only has 8 ports and you need one for your laptop you have to change the connected pi's at some point. 
 
-After you're done editing all files on all nodes please reboot the pi's and the router. Then, while the pi's are turned off, connect a lan cable to the WAN port to the skyminer router and set the ip to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
+After you're done editing all files on all nodes please reboot the pi's and the router. Then, while the pi's are turned off, connect a LAN cable to the WAN port to the skyminer router (or DIY router) and set the IP to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
 
 Proceed with starting the manager first and the other nodes within an interval of ~10 seconds. 
-You should now be able to view the manager via the instructions written above as if it was running on the default settings.
+You should now be able to view the manager via [these instructions](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#viewing-the-manager) as if it was running on the default settings.
 ***
