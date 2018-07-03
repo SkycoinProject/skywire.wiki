@@ -64,6 +64,7 @@ You really need to do this process only once, since you can access the whole sub
 
 ***
 **The following steps are to be executed on another node, potentially, after testing, from a remote location anywhere in the world**
+
 Connection can only be established if the two nodes are **not within the same subnet**.
 ***
 
