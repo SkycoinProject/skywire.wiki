@@ -189,6 +189,7 @@ If everything looks good enable the proxy using the plugin:
 ![FoxyProxy_activate_remote](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/remote/FoxyProxy_activate_remote.png)
 
 Now you should be able to view the manager web interface from remote and check if they are connected to the discovery etc. 
+You are in the subnet of the manager, so type `192.168.0.2:8000` to access the manager web interface
 
 ![Access_Manager_remote](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/remote/Access_Manager_remote.png)
 
