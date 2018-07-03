@@ -95,3 +95,88 @@ For all nodes you should check if you're online by clicking on settings, the dis
 ![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
 If everything looks good you can label them using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager), to add label to the node list just click on it and start typing.
+
+***
+
+## Troubleshooting
+
+### Change the IP address of the images 
+
+To do this disconnect any cable going into the WAN port of the skyminer router (or DIY router) and connect your computer to a free LAN port. You need to run the pi's within a 192.168.0.0/24 subnet, otherwise you won't be able to connect to them. 
+
+Now login to the first pi via SSH or open a [terminal](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router/_edit#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager) in the manager. If you use SSH or Putty you need to specify the IP of the pi itself and not the skyminer router!
+
+You need to edit three files:
+* /etc/network/interfaces.d/eth0
+* /etc/resolv.conf
+* /etc/rebuild.sh
+
+Let's say you want to start with the manager node and change it's ip address. Type in a terminal:
+```ssh root@192.168.0.2```
+Type in your password. 
+
+First thing we need to change is the static ip address to match a different subnet, in this example we'll change it from the 192.168.0.1/24 subnet to the 192.168.1.0/24 subnet. You can replace 192.168.1.0/24 (router IP would be 192.168.1.1) in the following section to the specific subnet you choose to operate in.
+
+Check the existing static ip via 
+```cat /etc/network/interfaces.d/eth0```
+The output will look like this:
+
+![eth0_unchanged](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/eth0_unchanged.png)
+
+As you can see the file contains static ip settings for all 8 images, but only one address is active since all others are commented out ('#' in beginning of the line). 
+You need to change 3 lines.
+```
+address 192.168.0.2
+gateway 192.168.0.1
+dns-nameservers 192.168.0.1 8.8.8.8
+```
+to
+```
+address 192.168.1.2
+gateway 192.168.1.1
+dns-nameservers 192.168.1.1 8.8.8.8
+```
+Leave the rest as it is, safe the changes via 'Ctrl+X' and confirm with yes.
+
+Next you need to edit the file resolv.conf, located in /etc. To do this, type:
+```
+nano /etc/resolv.conf
+```
+Change 
+```nameserver 192.168.0.1```
+to 
+```nameserver 192.168.1.1```
+
+Safe the changes via 'Ctrl+X' and confirm with yes.
+
+The last file we need to change is the startup script rebuild.sh. 
+Type
+```nano /etc/rebuild.sh```
+
+For the manager the script should look like this:
+```
+cd  /usr/local/skywire/go/bin
+nohup ./manager -web-dir /usr/local/skywire/go/src/github.com/skycoin/skywire/static/skywire-manager > $
+sleep 3
+nohup ./node -connect-manager -manager-address 192.168.1.2:5998 -manager-web 192.168.1.2:8000 -discover$
+cd /
+```
+For nodes 1-7 the script should look like this:
+```
+cd  /usr/local/skywire/go/bin
+#nohup ./manager -web-dir /usr/local/skywire/go/src/github.com/skycoin/skywire/static/skywire-manager > $
+sleep 3
+nohup ./node -connect-manager -manager-address 192.168.1.2:5998 -manager-web 192.168.1.2:8000 -discover$
+cd /
+```
+Safe the changes via 'Ctrl+X' and confirm with yes.
+
+**You need to change all 8 nodes for this to work. The IP addresses of the nodes need to be pairwise distinct**.  
+
+Since the router only has 8 ports and you need one for your laptop you have to change the connected pi's at some point. 
+
+After you're done editing all files on all nodes please reboot the pi's and the router. Then, while the pi's are turned off, connect a lan cable to the WAN port to the skyminer router and set the ip to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
+
+Proceed with starting the manager first and the other nodes within an interval of ~10 seconds. 
+You should now be able to view the manager via the instructions written above as if it was running on the default settings.
+***
