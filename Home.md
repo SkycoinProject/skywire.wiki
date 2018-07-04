@@ -6,9 +6,10 @@ Installation and Setup:
 * [Skywire installation using prepared images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
 
+Usage:
+* [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 
 Enhancements:
-* [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
