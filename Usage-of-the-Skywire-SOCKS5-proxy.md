@@ -2,8 +2,9 @@
 
 ### Skywire installation guide using the prepared images 
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images or installed Skywire from source and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of
-the skyminer are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images or installed Skywire from source and do every step exactly the way it is described. 
+Misconduct will lead to an inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. 
+The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet.*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -15,8 +16,8 @@ the skyminer are using the 192.168.0.0/24 subnet.*
 
 ## Introduction
 
-This guide will teach you how to use the Skywire SOCKS5 proxy utilizing a proxy app of your choice, the example are made with [FoxyProxy](https://getfoxyproxy.org/). 
-You can use the Skywire SOCKS5 proxy to circumvent geo blocking as an example use case.
+This guide will teach you how to use the Skywire SOCKS5 proxy utilizing a proxy app of your choice, the example is made with [FoxyProxy](https://getfoxyproxy.org/).
+You can use the Skywire SOCKS5 proxy to circumvent geo-blocking as an example use case.  
 
 
 ## Requirements
@@ -32,8 +33,8 @@ You can use the Skywire SOCKS5 proxy to circumvent geo blocking as an example us
 ### Preparation 
 
 #### IP address of skyminer router
-There are several options how to obtain the IP address of your skyminer router within your home network. 
-The easiest would be to login to your home router and search under 'Connected devices' for a device called `myap`. Other options are network scanners like nmap (GUI version called [zenmap](https://nmap.org/zenmap/)) or by [logging into the skyminer router itself](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network), since it will display it's own IP address.
+There are several options on how to obtain the IP address of your Skyminer router within your home network. The easiest would be to login to your home router and search under 'Connected devices' for a device called Myap. 
+Other options are network scanners like nmap (GUI version called [zenmap](https://nmap.org/zenmap/)) or by [logging into the Skyminer router itself](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network), since it will display it's own IP address.
 
 #### Setup FoxyProxy settings
 
@@ -117,7 +118,7 @@ If you're done using the Skywire SOCKS5 proxy, simply disable the proxy in the F
 
 If you are hosting a Skywire node on your own device to access the Skywire network temporarily, you just have to make small adjustments to the steps described above.
 
-Requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/skycoin/skywire/wiki/_new#establishing-connection-to-another-skywire-node).
+A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/skycoin/skywire/wiki/_new#establishing-connection-to-another-skywire-node).
 
 Once the connection is successfully established we need to configure a new FoxyProxy rule.
 You have to follow [these steps](https://github.com/skycoin/skywire/wiki/_new#setup-foxyproxy-settings),
@@ -151,12 +152,13 @@ If the connection fails your manager will display it like this:
 
 ### Websites are loading very slowly, slow connection
 
-Some nodes may not have the fastest network connection, or they may be using a free VPN service to tunnel their traffic. Both cases would result in a slow connection for your. As you can't change anything about the two causes you can only disconnect and try out another node. 
+Some nodes may not have the fastest network connection, or they may be using a free VPN service to tunnel their traffic.
+Both cases would result in a slow connection for you. As you can't change anything about the two causes you can only disconnect and try out another node.
 
 ### Establishing connections works but websites aren't loading
 
 This could have several reasons:
-* No port forwarding rules in place or you connected to another Skywire node using the wrong pi. The IP in the port forwarding rule for port 9443 and the pi you're using to connect to another node **have to match**, otherwise you won't be able to tunnel your traffic in your browser using the SOCKS5 connection.
-* Wrong rule in FoxyProxy, double check the settings you setup in the FoxyProxy plugin and ask in the community if you can't find the mistake.
-* Highly restricted website access on the connected node because it is using openDNS or similar services which results in a blocked connection to certain services on your end. Nothing you can do about that.
+* No port forwarding rules in place or you connected to another Skywire node using the wrong pi. The IP in the port forwarding rule for port 9443 and the pi you're using to connect to another node **have to match**, otherwise, you won't be able to tunnel your traffic in your browser using the SOCKS5 connection.
+* The wrong rule in FoxyProxy, double check the settings you set up in the FoxyProxy plugin and ask in the community if you can't find the mistake.
+* Highly restricted website access on the connected node because it is using OpenDNS or similar services which results in a blocked connection to certain services on your end. Nothing you can do about that.
 
