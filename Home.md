@@ -2,9 +2,10 @@ Welcome to the skywire wiki!
 
 Over the course of the following weeks & months this wiki will be filled with guides for various purposes.
 
-Installation and Setup:
+Installation, Setup and Backup:
 * [Skywire installation using prepared images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
+* [Backup your keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders)
 
 Usage:
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
@@ -15,3 +16,4 @@ Enhancements:
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
 * [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
+
