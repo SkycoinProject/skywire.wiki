@@ -127,6 +127,14 @@ If everything is there you're done. All keys of your Skywire nodes have been sav
 
 ## Troubleshooting
 
+### Location of the .skywire is unknown
+
+Open a terminal on the node you want to backup and execute 
+```
+sudo find / -iname .skywire
+```
+This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-%28public-keys%29/_edit#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
+
 ### Adjust the script to work with other IPs
 If the location of the `.skywire` folders is the same and you are also using root as a user then you only have to change the following line:
 ```
