@@ -41,27 +41,53 @@ Then you execute
 and paste this content
 ```
 #!/bin/bash
+
+#create backup folder
+backup_folder="backup_$(date +%Y_%m_%d-%H:%M:%S)";
+mkdir $backup_folder
+
 #backup .skywire folder of the manager
-cp -r /usr/local/skywire/go/bin/.skywire 192.168.0.2
+cp -r /usr/local/skywire/go/bin/.skywire /root/$backup_folder/192.168.0.2
+
 #backup .skywire folder of the secondary pi's
 USERNAME=root
 HOSTS="192.168.0.3 192.168.0.4 192.168.0.5 192.168.0.6 192.168.0.7 192.168.0.8 192.168.0.9"
 for HOSTNAME in ${HOSTS} ; do
-    scp -r ${USERNAME}@${HOSTNAME}:/usr/local/skywire/go/bin/.skywire /root/"${HOSTNAME}"
+    if ping -W5 -i0.5 -c 1 &> /dev/null
+    then
+        echo 1
+        echo "no connection to host" ${HOSTNAME}
+    else
+        echo "ping received from" ${HOSTNAME}
+        scp -r ${USERNAME}@${HOSTNAME}:/usr/local/skywire/go/bin/.skywire /root/$backup_folder/"${HOSTN$
+    fi
 done
 ```
 Save the file via ctrl+x and yes.
 
 Next make the file executable via `chmod +x backup.sh`.
 
-Once that is done you can execute the script, you then will be queried to enter the passwords of your nodes 1-7 one after another.
+Once that is done you can execute the script via
+```
+./backup.sh 
+```
+
+This will create a folder with the name `backup_date` where date gets changed as time goes by.
+You then will be queried to enter the passwords of your nodes 1-7 one after another.
 
 ![executed](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/executed.png)
 
 *As you can see there is a different amount of files getting transfered for each node. This is due to the fact, that for example if you never have started the SSH Server within the manager you will not have a `sshs` or `sshc` folder etc.* 
 
-After that check if it was successful by executing `ls`:
-You should see folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9` in there.
+After that check if it was successful by executing `ls`
+You should see a folder called `backup`
+
+Open it via 
+`cd backup` 
+
+followed by `ls`:
+
+Inside the backup folder you should see the folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
 
 ![folders](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/folders.png)
 
@@ -75,27 +101,27 @@ Answer with 'yes':
 
 ![ssh_key_popup](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/ssh_key_popup.png)
 
-First you should navigate to the directory in which you want to store the backup folders, this can be done on the left side of the screen. By using a right click you are able to create new directories if that is necessary.
+FileZilla will look like this:
 
-![location_backup_left](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/navigation_left.png
+![navigation](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/navigation.png)
 
-On the right side of the screen you can see the backup folders located on the manager pi.
+Once you have (created &) navigated to the dedicated directory that shall store the backup folders, you can download the backup folder by using a right click and then click on 'Download'.
 
-![location_backup_right](https://github.com/Asgaror/skywire/blob/binary_data_storage/pictures/backup%20guide/navigation_right.png)
+![first_download](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/download.png)
 
-Once you have navigated to the dedicated directory that shall store the backup folders, you can download them by using a right click and then click on 'Download'.
+After the downloaded is done you should see a popup looking like this in the top right corner of your screen:
 
-![first_download](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/download_first.png)
+![popup_success](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/popup_success.png)
 
-As you can see on the left side is the previously downloaded first backup folder already being displayed.
+Double check the transmission:
 
-Download all backup folders, i.e. folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
+![double_check_folder](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/double_check_folder.png)
 
-![second_download](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/download_second.png)
+and see if all a backup of all pi's was received:
 
-After you downloaded all backup folders you're done, the screen in FileZilla should look like this:
+![double_check_inside](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/double_check_inside.png)
 
-![finish](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/finish.png)
+If everything is there you're done. All keys of your Skywire nodes have been saved on your computer.
 
 ***
 
@@ -129,9 +155,9 @@ cp -r /path/to/folder/.skywire manager_backup
 ```
 as well as 
 ```
-scp -r ${USERNAME}@${HOSTNAME}:/path/to/folder/.skywire /root/"${HOSTNAME}"
+scp -r ${USERNAME}@${HOSTNAME}:/path/to/folder/.skywire /root/$backup_folder/"${HOSTNAME}"
 ```
-keep in mind that dependent on the user you're using you might want to change `/root/"${HOSTNAME}` as well to fit your needs.
+keep in mind that dependent on the user you're using you might want to change `/root/$backup_folder/"${HOSTNAME}` as well to fit your needs.
 
 ### Adjust the script to work on a raspberry pi with user pi
 **Not tested yet, use at your own risk as long as this message is being displayed.**
@@ -139,13 +165,27 @@ keep in mind that dependent on the user you're using you might want to change `/
 Assuming your `.skywire` folder is located in `/home/pi/go/bin/.skywire` the script would look like this:
 ```
 #!/bin/bash
+
+#create backup folder
+backup_folder="backup_$(date +%Y_%m_%d-%H:%M:%S)";
+mkdir $backup_folder
+
 #backup .skywire folder of the manager
 cp -r /home/pi/go/bin/.skywire manager_backup
+cp -r /home/pi/go/bin/.skywire /home/pi/$backup_folder/192.168.0.2
+
 #backup .skywire folder of the secondary pi's
 USERNAME=pi
 HOSTS="192.168.0.3 192.168.0.4 192.168.0.5 192.168.0.6 192.168.0.7 192.168.0.8 192.168.0.9"
 for HOSTNAME in ${HOSTS} ; do
-    scp -r ${USERNAME}@${HOSTNAME}:/home/pi/go/bin/.skywire /home/pi/"${HOSTNAME}"
+    if ping -W5 -i0.5 -c 1 &> /dev/null
+    then
+        echo 1
+    else
+        echo 0
+        scp -r ${USERNAME}@${HOSTNAME}:/home/pi/go/bin/.skywire /home/pi/$backup_folder/"${HOSTNAME}"
+    fi
+    
 done
 ```
 The rest of the steps in the guide stay the same.
