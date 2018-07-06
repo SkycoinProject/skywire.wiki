@@ -15,7 +15,7 @@ The default settings of the official images, as well as the router of the Skymin
 ***
 
 ## Introduction
-This guide will teach you how to deploy a script, that will backup all `.skywire` folders of your nodes, so that you can easily restore them in case your sd cards get corrupted etc.
+This guide will teach you how to deploy a script, that will backup all `.skywire` folders of your nodes. The `.skywire` folder contains the public key of your node, as well as the several app keys. Backing them up allows you to easily restore them in case your sd cards get corrupted etc.
 The script in this guide can be used without any adjustment if you are using the official prepared images. If you are not using the prepared images, you have to adjust it just a little bit, but that is fairly easy and will be explained in here as well.
 
 ## Requirements
