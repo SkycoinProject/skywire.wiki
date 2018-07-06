@@ -5,7 +5,7 @@ Over the course of the following weeks & months this wiki will be filled with gu
 Installation, Setup and Backup:
 * [Skywire installation using prepared images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
-* [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders)
+* [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys))
 
 Usage:
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
