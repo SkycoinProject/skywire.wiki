@@ -59,7 +59,7 @@ for HOSTNAME in ${HOSTS} ; do
         echo "no connection to host" ${HOSTNAME}
     else
         echo "ping received from" ${HOSTNAME}
-        scp -r ${USERNAME}@${HOSTNAME}:/usr/local/skywire/go/bin/.skywire /root/$backup_folder/"${HOSTN$
+        scp -r ${USERNAME}@${HOSTNAME}:/usr/local/skywire/go/bin/.skywire /root/$backup_folder/"${HOSTNNAME}"
     fi
 done
 ```
