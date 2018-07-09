@@ -80,14 +80,16 @@ You then will be queried to enter the passwords of your nodes 1-7 one after anot
 *As you can see there is a different amount of files getting transfered for each node. This is due to the fact, that for example if you never have started the SSH Server within the manager you will not have a `sshs` or `sshc` folder etc.* 
 
 After that check if it was successful by executing `ls`
-You should see a folder called `backup`
+You should see a folder called `backup_date`
+
+**date is just a placeholder of the actual system time that gets concatenated to the folder's name, you need to replace it and/or use the tab key for auto-completion**
 
 Open it via 
-`cd backup` 
+`cd backup_date` 
 
 followed by `ls`:
 
-Inside the backup folder you should see the folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
+Inside the backup_date folder you should see the folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
 
 ![folders](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/folders.png)
 
