@@ -3,8 +3,8 @@
 ## Skywire cheatsheet
 
 The following is just a simple list of 
-* explanation of the terminology that is used
-* commands with explanation that are useful for operating the Skyminer
+* explanations of the terminology that is being used
+* commands with explanations that are useful for operating the Skyminer
 * location of certain files related to the official images
 
 It is permanently WIP so expect updates on a regular basis.
