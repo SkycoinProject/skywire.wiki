@@ -1,0 +1,102 @@
+![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
+
+## Skywire cheatsheet
+
+The following is just a simple list of 
+* explanation of the terminology that is used
+* commands with explanation that are useful for operating the Skyminer
+* location of certain files related to the official images
+
+## Terminology
+#### Node/node process
+* The node process is responsible for the nodes you can see on the manager 
+* Not displayed by a specific button or anything like that. The node itself appears in the manager when the node process is running
+* public key, stored in `.skywire/node/keys.json`
+
+#### Node app/sockss process
+* The sockss process is responsible for you being connected to the discovery address
+* Displayed as the 'green node app' button inside the manager
+* app key, stored in `.skywire/ss/keys.json`
+
+#### SSH Server/sshs process 
+
+## Commands
+
+### Skywire stuff
+
+#### Node process
+* Check if node process is running: 
+`ps aux | grep node`
+
+* Restrict output to only return the PID + name:
+`ps aux | grep 'node' | awk '{print $2, $11}'`
+
+* Kill the node process using the previously obtained PID: `sudo kill PID`
+
+* Manually start the node process:
+```
+cd $GOPATH/bin
+./node -connect-manager -manager-address 127.0.0.1:5998 -manager-web 127.0.0.1:8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001
+```
+* Manually start the node process and detach it from the terminal session:
+```
+cd $GOPATH/bin
+nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 &
+``` 
+
+#### Sockss process
+* Check if sockss process is running:
+`ps aux | grep sockss`
+* Restrict output to only return the PID + name:
+`ps aux | grep 'sockss' | awk '{print $2, $11}'`
+
+* Manually start the sockss process:
+```
+cd $GOPATH/bin
+./sockss -node-address :5000 
+```
+
+* Kill the sockss process using the previously obtained PID: `sudo kill PID`
+
+* Manually start the sockss process and detach it from the terminal session:
+```
+cd $GOPATH/bin
+./sockss -node-address :5000 > /dev/null 2>&1 & echo $! > socks.pid
+``` 
+
+#### SSHS process:
+* Check if sockss process is running:
+`ps aux | grep sshs`
+* Restrict output to only return the PID + name:
+`ps aux | grep 'sshs' | awk '{print $2, $11}'`
+
+* Manually start the sshs process:
+```
+cd $GOPATH/bin
+./sshs -node-address :5000
+```
+
+* Manually start the sshs process and detach it from the terminal session:
+```
+cd $GOPATH/bin
+./sshs -node-address :5000 > /dev/null 2>&1 & echo $! > sshs.pid
+``` 
+
+### Network 
+
+* get local IP: `hostname -I`
+* get gateway address: `netstat -nr`
+* get public IPv4: `curl v4.ifconfig.co`
+* ping website: `ping IP_or_website_name`
+* establish SSH connection: `ssh username@hostname`
+* establish SSH connection at a specific port: `ssh username@hostname -p portnumber`
+
+### File system
+Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-sheets/linux-command-line/)
+
+* Change working directory `cd`
+* create file: `touch filename`
+* create directory: `mkdir directory_name`
+* Keyword search to search for files/directories: `sudo find / -iname name_of_the_file_or_folder`
+* Simple listing of directory's content: `ls`
+* List hidden files too (they start with .filename): `ls -a`
