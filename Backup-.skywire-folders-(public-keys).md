@@ -82,7 +82,7 @@ You then will be queried to enter the passwords of your nodes 1-7 one after anot
 After that check if it was successful by executing `ls`
 You should see a folder called `backup_date`
 
-**date is just a placeholder of the actual system time that gets concatenated to the folder's name, you need to replace it and/or use the tab key for auto-completion**
+**'date' is of course just a placeholder for the actual system time, that gets concatenated to the folder's default name ('backup'). You need to replace it and/or use the tab key for auto-completion**
 
 Open it via 
 `cd backup_date` 
