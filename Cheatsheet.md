@@ -7,6 +7,8 @@ The following is just a simple list of
 * commands with explanation that are useful for operating the Skyminer
 * location of certain files related to the official images
 
+It is permanently WIP so expect updates on a regular basis.
+
 ## Terminology
 #### Node/node process
 * The node process is responsible for the nodes you can see on the manager 
