@@ -102,7 +102,7 @@ to the location of your startup script.
 
 You need to check the content of your startup script to find out whether or not the default values will work in your case. 
 
-The replacement command is looking for a line starting with *sleep* followed by anything. If your startup script implements the time delay in another way and your script __does not contain a line starting with sleep__ you have to adjust the `sed -i...` command accordingly. 
+The replacement command is looking for a line starting with *sleep* followed by anything. If your startup script implements the time delay in another way and your script __does not contain a line starting with sleep__ you have to adjust the `sed -i 's/sleep.*/sleep $delay/' ...` command accordingly. 
 
 ### Different user than root
 If you can't login via root user, because you're using raspbian for example or decided to install Skywire as another user you need to change the following line in the script:
