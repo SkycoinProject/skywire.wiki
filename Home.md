@@ -12,6 +12,7 @@ Usage:
 * [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
 
 Enhancements:
+* [Change startup delay of node process on the official images (adjustable)](https://github.com/skycoin/skywire/wiki/Change-startup-delay-of-node-process-on-the-official-images-(adjustable))
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
