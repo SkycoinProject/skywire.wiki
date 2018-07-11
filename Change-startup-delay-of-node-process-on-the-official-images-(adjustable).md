@@ -18,7 +18,7 @@ The default settings of the official images, as well as the router of the Skymin
 This guide will enable you to deploy a script which changes the delay time of the secondary nodes, so that you don't have to wait a certain amount of time between turning the pi's on. All the steps are designed for usage with the official images but can be adjusted to work with any other startup scripts as well.
 
 ## Requirements
-* official images
+* official images/multiple pi's with static ip's
 * SSH/Putty to access the manager pi or access to the manager's web interface
 
 ***
