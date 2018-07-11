@@ -11,7 +11,7 @@ Usage:
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 * [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
 * [Automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-pi's-of-the-official-images-using-a-script-(adjustable))
-*[Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
+* [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
 
 Enhancements:
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-startup-delay-of-node-process-on-the-official-images-(adjustable))
