@@ -18,3 +18,5 @@ Enhancements:
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
 * [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
 
+Other:
+* [Cheatsheet](https://github.com/skycoin/skywire/wiki/Cheatsheet)
