@@ -11,6 +11,7 @@ The proposed settings in this guide do not work with the FamilyShield DNS of ope
 * [Setup_gateway](#setup_gateway)
 * [Setup_clients](#setup_clients)
 * [Validation](#validation)
+* [Enhancement](#enhancement)
 
 ***
 
@@ -492,4 +493,54 @@ Compare it by opening a terminal on a device that is not tunneled through VPN. Y
 If the two addresses differ then your traffic is getting tunneled through the VPN service
 
 
+***
 
+## Enhancement
+Sometimes the connection to the VPN provider gets disconnected, which results in a crashing openvpn process and therefore your pi's won't have a network connection because of the iptables firewall.sh script.
+
+To prevent a lack of uptime you can use the following.
+### Preparation
+
+The following steps assume that you have installed an [automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-pi's-of-the-official-images-using-a-script-(adjustable)).
+
+You need to move it into the right working directory, achieve that via:
+```
+mv /root/restart.sh /etc/cron.5min/restart.sh
+```
+
+### Deploy restart scripts
+Execute
+```
+cd /etc/cron.5min
+nano openvpn_restart.sh
+```
+and paste the following content:
+```
+#!/bin/bash
+if pgrep -x "openvpn" > /dev/null
+then
+echo "Running"
+else 
+source restart.sh
+fi
+```
+
+Save via ctrl+x and yes.
+
+Next we need to make the script executable via:
+```
+chmod +x openvpn_restart.sh
+```
+
+### Enable automated execution of the openvpn_restart.sh script
+
+Go back to your home directory and open crontab via 
+```
+cd ~ 
+EDITOR=nano crontab -e
+```
+add the following line to the bottom.
+
+```
+*/5 * * * * cd / && run-parts /etc/cron.5min
+```
