@@ -517,11 +517,11 @@ nano openvpn_restart.sh
 and paste the following content:
 ```
 #!/bin/bash
-if pgrep -x "openvpn" > /dev/null
-then
-echo "Running"
-else 
-source restart.sh
+if ping -q -c 1 -W 1 8.8.8.8 >/dev/null; then
+  echo "IPv4 is up, openvpn connection live and running"
+else
+  echo "IPv4 is down, openvpn connection aborted"
+  source restart.sh
 fi
 ```
 
