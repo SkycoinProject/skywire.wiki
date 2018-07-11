@@ -501,7 +501,7 @@ Sometimes the connection to the VPN provider gets disconnected, which results in
 To prevent a lack of uptime you can use the following.
 ### Preparation
 
-The following steps assume that you have installed an [automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-pi's-of-the-official-images-using-a-script-(adjustable)).
+The following steps assume that you have installed an [automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script).
 
 You need to move it into the right working directory, achieve that via:
 ```
