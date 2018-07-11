@@ -41,7 +41,7 @@ This is the content of the script that we are going to use. Copy and paste it in
 #It assumes that you previously changed the rebuild.sh scripts to start with a time delay that 
 #is individual to each node (10 seconds rest in between nodes is sufficient)
 
-#backup .skywire folder of the secondary pi's
+#username
 USERNAME=root
 #reboot the secondary pi
 HOSTS="192.168.0.3 192.168.0.4 192.168.0.5 192.168.0.6 192.168.0.7 192.168.0.8 192.168.0.9"
@@ -76,5 +76,3 @@ All the secondary pi's will now reboot after 2 minutes, the manager will reboot 
 
 ***
 
-## Adjustments 
-tba
