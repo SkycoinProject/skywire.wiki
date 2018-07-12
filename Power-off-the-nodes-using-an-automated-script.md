@@ -118,13 +118,13 @@ for HOSTNAME in ${HOSTS} ; do
 	echo "no connection to host" ${HOSTNAME}
     else
 	echo "ping received from" ${HOSTNAME}
-        ssh ${USERNAME}@${HOSTNAME} "poweroff"
+        ssh ${USERNAME}@${HOSTNAME} "sudo poweroff"
     fi
 done
 
 #reboot the manager itself
 echo "Turn off the manager now"
-poweroff
+sudo poweroff
 
 ```
 The rest of the steps in the guide stay the same.
