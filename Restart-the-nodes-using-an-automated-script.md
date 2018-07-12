@@ -118,13 +118,13 @@ for HOSTNAME in ${HOSTS} ; do
 	echo "no connection to host" ${HOSTNAME}
     else
 	echo "ping received from" ${HOSTNAME}
-        ssh ${USERNAME}@${HOSTNAME} "shutdown -r 2"
+        ssh ${USERNAME}@${HOSTNAME} "sudo shutdown -r 2"
     fi
 done
 
 #reboot the manager itself
 echo "Rebooting the manager now"
-reboot
+sudo reboot
 
 ```
 The rest of the steps in the guide stay the same.
