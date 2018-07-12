@@ -98,7 +98,7 @@ USERNAME = your_username
 to the user you are using on the pi's. For raspberry pi that would be `USERNAME=pi`
 
 ### Adjust the script to work on a raspberry pi with user pi
-**Not tested yet, use at your own risk as long as this message is being displayed.**
+
 IP range of `192.168.0.3-9` is assumed.
 
 ```
