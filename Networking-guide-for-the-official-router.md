@@ -281,4 +281,4 @@ If there are no duplicates this should fix the resetting 'Started' time. If ther
 
 ### I can't change the subnet of my existing home network
 
-If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide/_edit#change-the-ip-address-of-the-images)
+If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide/change-the-ip-address-of-the-images)
