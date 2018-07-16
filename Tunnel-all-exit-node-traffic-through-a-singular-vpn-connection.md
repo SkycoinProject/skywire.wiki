@@ -120,7 +120,7 @@ server 0.debian.pool.ntp.org iburst
 server 1.debian.pool.ntp.org iburst
 server 2.debian.pool.ntp.org iburst
 server 3.debian.pool.ntp.org iburst
-server 3.XX.pool.ntp.org iburst
+server 4.XX.pool.ntp.org iburst
 ```
 
 Next we need to edit /etc/adjtime via ```nano /etc/adjtime```, default looks like this:
