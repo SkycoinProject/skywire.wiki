@@ -10,6 +10,7 @@ The default settings of the official images, as well as the router of the Skymin
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Usage](#usage)
+* [Troubleshooting](#troubleshooting)
 * [Adjustments](#adjustments)
 ***
 
@@ -75,6 +76,13 @@ Execute the script via `./add_timedelay.sh`, you will be queried to enter the pa
 
 ***
 
+## Troubleshooting 
+
+### Unable to connect to pi
+If you happen to encounter the error message 
+*Read from socket failed: connection reset by peer*
+
+then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
