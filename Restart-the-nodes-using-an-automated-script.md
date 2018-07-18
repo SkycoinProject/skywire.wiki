@@ -10,6 +10,7 @@ The default settings of the official images, as well as the router of the Skymin
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Usage](#usage)
+* [Troubleshooting(#troubleshooting)
 * [Adjustments](#adjustments)
 ***
 
@@ -75,6 +76,15 @@ Execute the script via `./restart.sh`, you will be queried to enter the password
 All the secondary pi's will now reboot after 2 minutes, the manager will reboot immediately. This will result in temporary unresponsive nodes connected to the manager, you need to wait a total of 3.5 minutes (210 seconds) until all pi's should be up again and connected to the manager.
 
 ***
+
+## Troubleshooting 
+
+### Unable to connect to pi
+If you happen to encounter the error message 
+*Read from socket failed: connection reset by peer*
+
+then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
+
 ## Adjustments
 
 ### Adjust the script to work with other IPs
