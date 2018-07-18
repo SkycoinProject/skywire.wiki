@@ -142,14 +142,7 @@ This will return the location of the skywire folder. If you installed all your n
 If you happen to encounter the error message 
 *Read from socket failed: connection reset by peer*
 
-then you need to open a terminal inside the Skywire manager on the affected node and exexute:
-
-`
-rm /etc/ssh/ssh_host_*
-dpkg-reconfigure openssh-server
-`
-
-This will delete the known hosts and reconfigure openSSH. Once that's done you should have access again and the backup script should work properly.
+then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
