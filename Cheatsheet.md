@@ -93,6 +93,19 @@ cd $GOPATH/bin
 * establish SSH connection: `ssh username@hostname`
 * establish SSH connection at a specific port: `ssh username@hostname -p portnumber`
 
+#### Unable to connect to pi
+If you happen to encounter the error message 
+*Read from socket failed: connection reset by peer*
+
+then you need to open a terminal inside the Skywire manager on the affected node and exexute:
+
+`
+rm /etc/ssh/ssh_host_*
+dpkg-reconfigure openssh-server
+`
+
+This will delete the known hosts and reconfigure openSSH. Once that's done you should have access again and the backup script should work properly.
+
 ### File system
 Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-sheets/linux-command-line/)
 
