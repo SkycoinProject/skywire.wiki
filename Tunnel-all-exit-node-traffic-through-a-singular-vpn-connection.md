@@ -34,21 +34,21 @@ This guide will use protonvpn.com as a free VPN service, you are free to choose 
 
 ## Gateway
 
-This setup will guide you to setup the openVPN server on your manager pi, since you have to change the port forwarding rules established in the networking guide if you choose to use a secondary pi.
-The following steps are being done, assuming the IP of the skyminer in the home network is ```10.0.0.31```, if yours it at a different IP just replace it accordingly.
-First login to the manager pi via SSH (use [Putty](https://www.putty.org/) if you're on windows):
+This setup will guide you to setup the openVPN server on your manager pi since you have to change the port forwarding rules established in the networking guide if you choose to use a secondary pi.
+The following steps are being done, assuming the IP of the skyminer in the home network is ```10.0.0.31``` if yours is at a different IP just replace it accordingly.
+First, log in to the manager pi via SSH (use [Putty](https://www.putty.org/) if you're on windows):
 ```ssh root@10.0.0.31```
 
 ![ssh_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/ssh_login.png)
 
-The password is either *samos* or if you already changed it via ```passwd``` command of course a different one.
+The password is either *samos* or if you already changed it via ```passwd``` command, of course, a different one.
 
 ### Preparation
 The following steps might only be necessary on the official images.
 
 #### Locales
 
-First we need to install *locales*, you will encounter certain perl error messages that we will fix right afterwards.
+First, we need to install *locales*, you will encounter certain perl error messages that we will fix right afterward.
 
 Execute:
 
@@ -56,7 +56,7 @@ Execute:
 
 ![locales_errors](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/locales_errors.png)
 
-Next generate locales for you language (replace xx_XX.UTF-8 with your country code):
+Next, generate locales for your language (replace xx_XX.UTF-8 with your country code):
 
 ```locale-gen en_US.UTF-8```
 
@@ -74,9 +74,9 @@ Check configuration via
 
 ![locale_a](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/locale_a.png)
 
-As you can see some errors are still remaining, to fix this reboot the pi. Afterwards login again via SSH ```ssh root@10.0.0.31```.
+As you can see some errors are still remaining, to fix this reboot the pi. Afterward login again via SSH ```ssh root@10.0.0.31```.
 
-Test if the changes we're saved via
+Test if the changes were saved via
 
 ```locale -a```
 
@@ -108,7 +108,7 @@ server 2.debian.pool.ntp.org iburst
 server 3.debian.pool.ntp.org iburst
 ```
 
-add 'server XX.debian.pool.ntp.org iburst', where XX is to be replaced with your countrycode. 
+add 'server XX.debian.pool.ntp.org iburst', where XX is to be replaced with your country code. 
 
 It should look like this:
 
@@ -153,7 +153,7 @@ Settings are 1) Linux 2) TCP 3) Server configs:
 
 ![protonvpn_linux_tcp](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/protonvpn_settings.png)
 
-You can download all configuration files (not recommended), or download a specific one. Either way have to choose the server you'd like to use for your VPN service, this guide will use a server located in the USA. The free tier of protonVPN only provides a small subset of countries/servers, you'd have to upgrade to get access to more servers/more functionality in general. Same applies to most other free VPN services out there.
+You can download all configuration files (not recommended), or download a specific one. Either way, have to choose the server you'd like to use for your VPN service, this guide will use a server located in the USA. The free tier of protonVPN only provides a small subset of countries/servers, you'd have to upgrade to get access to more servers/more functionality in general. Same applies to most other free VPN services out there.
 
 Download the config file for the server with the lower workload:
 
@@ -163,7 +163,7 @@ Open a second terminal window and transfer the files onto the manager pi:
 
 ```scp /home/laptop/Downloads/us-free-02.protonvpn.com.tcp443.ovpn root@10.0.0.31:/etc/openvpn```
 
-You're going to be prompted  to enter the password of the manager pi.
+You're going to be prompted to enter the password of the manager pi.
 
 The result should look like this:
 
@@ -211,16 +211,16 @@ down-pre
 route 10.0.0.0 255.255.255.0 net_gateway
 ```
 
-```route 10.0.0.0 255.255.255.0 net_gateway``` enables users witith 10.0.0.0/24 to access the manager as if it wasn't connected to the VPN. If your home network is different than that **you need to change the line accordingly**.
+```route 10.0.0.0 255.255.255.0 net_gateway``` enables users with 10.0.0.0/24 to access the manager as if it wasn't connected to the VPN. If your home network is different than that **you need to change the line accordingly**.
 
 Save the file with ctrl+x and yes.
 
 #### Create authentication file with your account details for autostart
 
-To enable autostart without manually typing in your accountname and password, we need to create a file called *auth.txt*. It is linked from the .conf by this line *auth-user-pass /etc/openvpn/auth.txt*. 
-To do this we need your account details, you can obtain them from the webinterface. 
+To enable autostart without manually typing in your account name and password, we need to create a file called *auth.txt*. It is linked from the .conf by this line *auth-user-pass /etc/openvpn/auth.txt*. 
+To do this we need your account details, you can obtain them from the web interface. 
 
-First you need to change to the 'Account' section.
+First, you need to change to the 'Account' section.
 
 ![account_section](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/account_section.png)
 
@@ -239,7 +239,7 @@ Example if your username would be *testuser* and your password would be *testpas
 
 ![auth](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/auth.png)
 
-Obviously you need to add your individual username and password instead. Save the file with ctrl+x and yes.
+Obviously, you need to add your individual username and password instead. Save the file with ctrl+x and yes.
 
 #### Set crontab for autostart
 
@@ -247,7 +247,7 @@ Open crontab via
 
 ```EDITOR=nano crontab -e```
 
-and add this line to end of the file
+and add this line to the end of the file
 
 ```@reboot openvpn --config /etc/openvpn/us-free-02.protonvpn.com.tcp443.conf```
 
@@ -270,10 +270,10 @@ nano firewall.sh
 
 The following script is prepared if your home network is at 10.0.0.0/24. If it differs from that, please change the line ```Local_Network=10.0.0.0/24``` to whatever subnet you'd like to use to access the manager.
 
-**If you don't change the Local_Network to your specific home network you will lose access to the manager pi and you have to restore the files by inserting the sd card in your computer (linux is necessary) or by reflashing! Do not execute firewall.sh before changing it to fit your needs, seek guidance if you're uncertain what to do and do not proceed any further**
+**If you don't change the Local_Network to your specific home network you will lose access to the manager pi and you have to restore the files by inserting the sd card in your computer (Linux is necessary) or by reflashing! Do not execute firewall.sh before changing it to fit your needs, seek guidance if you're uncertain what to do and do not proceed any further**
 
 *
-If you haven't changed the DNS server of your system to the openDNS servers please do so using this [guide](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images), but make sure to **not** use the FamilyShield DNS servers, since they do not work with protonVPN. Alternatively you could change 'VPN_DNS="208.67.222.222 208.67.220.220"' to 'VPN_DNS="IP.OF.DNS.SERVER"' where you'd need to replace 'IP.OF.DNS.SERVER' to the one you'd like to use.
+If you haven't changed the DNS server of your system to the OpenDNS servers please do so using this [guide](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images), but make sure to **not** use the FamilyShield DNS servers, since they do not work with protonVPN. Alternatively you could change 'VPN_DNS="208.67.222.222 208.67.220.220"' to 'VPN_DNS="IP.OF.DNS.SERVER"' where you'd need to replace 'IP.OF.DNS.SERVER' to the one you'd like to use.
 *
 
 ```
@@ -398,7 +398,7 @@ iptables -A FORWARD -m limit --limit 10/m --limit-burst 7 -j LOG --log-prefix '[
 
 This script accepts traffic from the 192.168.0.0/24 subnet and tunnels the traffic through the VPN connection. Basic security is added, if the VPN connection drops or is not established to begin with **no traffic will be tunneled and your nodes won't be connected to the discovery server, meaning no your uptime won't be counted and you'll get no rewards.** 
 
-Next we need to make 'firewall.sh' executable via 
+Next, we need to make 'firewall.sh' executable via 
  
 ```chmod 744 firewall.sh```
 
@@ -432,7 +432,7 @@ Once that is done we need to apply the rules at startup. To accomplish this exec
 
 **Only applicable if you want to change the firewall script again to make changes**
 
-First edit firewall.sh and save your changes. Then execute
+First, edit firewall.sh and save your changes. Then execute
 
 ```service netfilter-persistent save``` to apply the changes.
 
@@ -451,7 +451,7 @@ Save as usual and make the changes permanent via ```sysctl --load``` which resul
 
 ![sysctl_output](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/sysctl_output.png)
 
-That's it, we are done. If you want to run your vpn just reboot your pi and it will autostart and use the VPN. 
+That's it, we are done. If you want to run your VPN just reboot your pi and it will autostart and use the VPN. 
 Go [here](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection#validation) for validating if it is working.
 
 ***
@@ -496,9 +496,9 @@ If the two addresses differ then your traffic is getting tunneled through the VP
 ***
 
 ## Enhancement
-Sometimes the connection to the VPN provider gets disconnected, which results in a crashing openvpn process and therefore your pi's won't have a network connection because of the iptables firewall.sh script.
+Sometimes the connection to the VPN provider gets disconnected, which results in a crashing OpenVPN process and therefore your pi's won't have a network connection because of the iptables firewall.sh script.
 
-**Note: This script still lacks the key exchange related to ssh hardening, until then it only executes without interaction if you store the passwords of the secondary pi's in the restart script! A temporary workaround is to schedule reboots every 4 hours (keep in mind to change the startup the using the provided scripts on the wiki), which would result in a maximum loss of 1/6 of the uptime of a day.**
+**Note: This script still lacks the key exchange related to ssh hardening, until then it only executes without interaction if you store the passwords of the secondary pis in the restart script! A temporary workaround is to schedule reboots every 4 hours (keep in mind to change the startup the using the provided scripts on the wiki), which would result in a maximum loss of 1/6 of the uptime of a day.**
 
 To prevent a lack of uptime you can use the following.
 ### Preparation
@@ -529,7 +529,7 @@ fi
 
 Save via ctrl+x and yes.
 
-Next we need to make the script executable via:
+Next, we need to make the script executable via:
 ```
 chmod +x openvpn_restart.sh
 ```
