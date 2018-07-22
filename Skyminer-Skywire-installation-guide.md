@@ -3,7 +3,7 @@
 
 ### Skywire installation guide using the prepared images 
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of the skyminer are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images, as well as the router of the skyminer, are using the 192.168.0.0/24 subnet.*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -13,36 +13,35 @@
 * [Troubleshooting](#troubleshooting)
 
 ## Introduction
-The following guide will describe the necessary steps to install Skywire using the prepared official images on orange pi primes's or other H5 boards.
+The following guide will describe the necessary steps to install Skywire using the prepared official images on orange pi primes or other H5 boards.
 
 For stable operation of Skywire, we suggest not deploying Skyminer  to any 
 type of public networks, including those in the café, on the campus, in the 
 office towers etc.
 
-When Skyminer nodes run for the first time, it takes them a while to finish 
-the initialization process. Don’t switch them off in 5 minutes after power on, 
-otherwise the Micro SD cards need to be flashed again with the images.
+When Skyminer nodes run for the first time, it takes them a while to finish the initialization process. Don’t switch them off in 5 minutes after power on, 
+otherwise, the Micro SD cards need to be flashed again with the images.
 
 ***
 
 ## Requirements
-* orange pi prime or similar H5 chip board
+* orange pi prime or similar H5 chipboard
 * etcher.io
-* micro sd card adapter + sd card card reader
-* laptop/computer with lan port + lan cable
+* micro sd card adapter + sd card reader
+* laptop/computer with LAN port + LAN cable
 
 ***
 
 ## Setup 
 
-First you need to download the [images](https://github.com/skycoin/skywire#ip-presetted-system-images), 
+First, you need to download the [images](https://github.com/skycoin/skywire#ip-presetted-system-images), 
 make sure to get all 8 images, each image is prepared to run on a separate orange pi prime.
 
 Unzip the files to .tar files, then unzip them again into folders. 
 Unzip one image at a time and rename them to display the node they are representing. By default each images is called ```OrangePiH5_Prime.img``` and you are advised to rename them to ```manager.img```, ```node1.img```,```node2.img``` ,```node3.img``` ,```node4.img``` ,```node5.img``` ,```node6.img``` ,```node7.img``` .
 
-Download [Etcher](https://etcher.io ), it's an image flashing tool from and install it. 
-Run Etcher as administrator, then choose the image file in Manager folder and the Micro SD disk connected, and click ‘Flash’.
+Download [Etcher](https://etcher.io ), it's an image flashing tool.
+Run Etcher as administrator, then choose the image file in the Manager folder while the Micro SD disk is connected, and click ‘Flash’.
 
 After flashing successfully, eject the Micro SD and insert it into an Orange Pi 
 in Skyminer.
@@ -56,7 +55,7 @@ Once the flashing is done you have two options:
 * connect only manager and node1-6 to the skyminer router and use the 8th port for your computer/laptop
 * Use the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#official-networking-guide-for-the-v1-of-the-official-skyminer) beforehand to prepare the router for access from within your home network
 
-This section will cover the setup choosing option 1, regardless of that you need to make sure you **don't have IP conflicts** as mentioned in the beginning. Your home network needs to be different than *192.168.0.0/24**.
+This section will cover the setup choosing option 1, regardless of that, you need to make sure you **don't have IP conflicts** as mentioned in the beginning. Your home network needs to be different than *192.168.0.0/24**.
 By choosing option 1 you won't be able to view all 8 nodes in the manager, one LAN port of the skyminer router will be used for your computer/laptop to connect to it.
 
 Plugin all previously flashed micro sd cards, connect all orange pi prime to the LAN ports of Skyminer router.
@@ -76,8 +75,8 @@ Now you can unplug the Ethernet cable of a non-manager node (orange pi prime wit
 
 ## Usage
 
-Open a new browser window and type ```192.168.0.2:8000```. The Skywire manager webinterface will appear.
-Login via **1234**, you are forced to change it immediately and re-login afterwards.
+Open a new browser window and type ```192.168.0.2:8000```. The Skywire manager web interface will appear.
+Login via **1234**, you are forced to change it immediately and re-login afterward.
 A successful installation should look like this: 
 
 ![manager_7nodes](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/manager_7node.jpg)
@@ -94,7 +93,7 @@ For all nodes you should check if you're online by clicking on settings, the dis
 
 ![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-If everything looks good you can label them using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager), to add label to the node list just click on it and start typing.
+If everything looks good you can label them using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager), to add a label to the node list just click on it and start typing.
 
 ***
 
@@ -102,7 +101,7 @@ If everything looks good you can label them using this [method](https://github.c
 
 ### Change the IP address of the images 
 
-To do this disconnect any cable going into the WAN port of the skyminer router (or DIY router) and connect your computer to a free LAN port. You need to run the pi's within a 192.168.0.0/24 subnet, otherwise you won't be able to connect to them. 
+To do this disconnect any cable going into the WAN port of the skyminer router (or DIY router) and connect your computer to a free LAN port. You need to run the pi's within a 192.168.0.0/24 subnet, otherwise, you won't be able to connect to them. 
 
 Now login to the first pi via SSH or open a [terminal](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router/_edit#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager) in the manager. If you use SSH or Putty you need to specify the IP of the pi itself and not the skyminer router!
 
@@ -111,11 +110,11 @@ You need to edit three files:
 * /etc/resolv.conf
 * /etc/rebuild.sh
 
-Let's say you want to start with the manager node and change it's ip address. Type in a terminal:
+Let's say you want to start with the manager node and change its IP address. Type in a terminal:
 ```ssh root@192.168.0.2```
 Type in your password. 
 
-First thing we need to change is the static ip address to match a different subnet, in this example we'll change it from the 192.168.0.1/24 subnet to the 192.168.1.0/24 subnet. You can replace 192.168.1.0/24 (router IP would be 192.168.1.1) in the following section to the specific subnet you choose to operate in.
+The first thing we need to change is the static IP address to match a different subnet, in this example we'll change it from the 192.168.0.1/24 subnet to the 192.168.1.0/24 subnet. You can replace 192.168.1.0/24 (router IP would be 192.168.1.1) in the following section to the specific subnet you choose to operate in.
 
 Check the existing static ip via 
 ```cat /etc/network/interfaces.d/eth0```
@@ -123,7 +122,7 @@ The output will look like this:
 
 ![eth0_unchanged](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/eth0_unchanged.png)
 
-As you can see the file contains static ip settings for all 8 images, but only one address is active since all others are commented out ('#' in beginning of the line). 
+As you can see the file contains static IP settings for all 8 images, but only one address is active since all others are commented out ('#' at beginning of the line). 
 You need to change 3 lines.
 ```
 address 192.168.0.2
@@ -136,9 +135,9 @@ address 192.168.1.2
 gateway 192.168.1.1
 dns-nameservers 192.168.1.1 8.8.8.8
 ```
-Leave the rest as it is, safe the changes via 'Ctrl+X' and confirm with yes.
+Leave the rest as it is, save the changes via 'Ctrl+X' and confirm with yes.
 
-Next you need to edit the file resolv.conf, located in /etc. To do this, type:
+Next, you need to edit the file resolv.conf, located in /etc. To do this, type:
 ```
 nano /etc/resolv.conf
 ```
@@ -173,9 +172,9 @@ Safe the changes via 'Ctrl+X' and confirm with yes.
 
 **You need to change all 8 nodes for this to work. The IP addresses of the nodes need to be pairwise distinct**.  
 
-Since the router only has 8 ports and you need one for your laptop you have to change the connected pi's at some point. 
+Since the router only has 8 ports and you need one for your laptop you have to change the connected pis at some point. 
 
-After you're done editing all files on all nodes please reboot the pi's and the router. Then, while the pi's are turned off, connect a LAN cable to the WAN port to the skyminer router (or DIY router) and set the IP to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
+After you're done editing all files on all nodes please reboot the pis and the router. Then, while the pis are turned off, connect a LAN cable to the WAN port to the skyminer router (or DIY router) and set the IP to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
 
 Proceed with starting the manager first and the other nodes within an interval of ~10 seconds. 
 You should now be able to view the manager via [these instructions](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images) as if it was running on the default settings.
