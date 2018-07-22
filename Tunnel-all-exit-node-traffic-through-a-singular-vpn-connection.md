@@ -32,7 +32,7 @@ This guide will use protonvpn.com as a free VPN service, you are free to choose 
 
 ***
 
-## Gateway (manager pi)
+## Gateway
 
 This setup will guide you to setup the openVPN server on your manager pi, since you have to change the port forwarding rules established in the networking guide if you choose to use a secondary pi.
 The following steps are being done, assuming the IP of the skyminer in the home network is ```10.0.0.31```, if yours it at a different IP just replace it accordingly.
