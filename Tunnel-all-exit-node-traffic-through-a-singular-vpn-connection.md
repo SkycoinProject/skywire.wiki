@@ -8,8 +8,8 @@ The proposed settings in this guide do not work with the FamilyShield DNS of ope
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Setup_gateway](#setup_gateway)
-* [Setup_clients](#setup_clients)
+* [Gateway](#gateway)
+* [Clients](#clients)
 * [Validation](#validation)
 * [Enhancement](#enhancement)
 
@@ -32,7 +32,7 @@ This guide will use protonvpn.com as a free VPN service, you are free to choose 
 
 ***
 
-## Setup gateway (manager pi)
+## Gateway (manager pi)
 
 This setup will guide you to setup the openVPN server on your manager pi, since you have to change the port forwarding rules established in the networking guide if you choose to use a secondary pi.
 The following steps are being done, assuming the IP of the skyminer in the home network is ```10.0.0.31```, if yours it at a different IP just replace it accordingly.
@@ -456,7 +456,7 @@ Go [here](https://github.com/skycoin/skywire/wiki/_new#validation) for validatin
 
 ***
 
-## Setup clients
+## Clients
 
 Now that the manager pi is using the VPN for its internet connection we need to make changes in the other pi's so 
 that they'll use the same connection as the pi, i.e. tunnel their traffic through the manager pi.
