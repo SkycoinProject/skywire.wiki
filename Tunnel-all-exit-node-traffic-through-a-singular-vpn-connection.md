@@ -452,7 +452,7 @@ Save as usual and make the changes permanent via ```sysctl --load``` which resul
 ![sysctl_output](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/sysctl_output.png)
 
 That's it, we are done. If you want to run your vpn just reboot your pi and it will autostart and use the VPN. 
-Go [here](https://github.com/skycoin/skywire/wiki/_new#validation) for validating if it is working.
+Go [here](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection#validation) for validating if it is working.
 
 ***
 
