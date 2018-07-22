@@ -498,7 +498,7 @@ If the two addresses differ then your traffic is getting tunneled through the VP
 ## Enhancement
 Sometimes the connection to the VPN provider gets disconnected, which results in a crashing openvpn process and therefore your pi's won't have a network connection because of the iptables firewall.sh script.
 
-**Note: This script still lacks the key exchange related to ssh hardening, until then it only executes without interaction if you store the passwords of the secondary pi's in the restart script!**
+**Note: This script still lacks the key exchange related to ssh hardening, until then it only executes without interaction if you store the passwords of the secondary pi's in the restart script! A temporary workaround is to schedule reboots every 4 hours (keep in mind to change the startup the using the provided scripts on the wiki), which would result in a maximum loss of 1/6 of the uptime of a day.**
 
 To prevent a lack of uptime you can use the following.
 ### Preparation
