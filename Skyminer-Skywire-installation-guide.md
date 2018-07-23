@@ -93,7 +93,7 @@ For all nodes you should check if you're online by clicking on settings, the dis
 
 ![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Additional to that you should look for your keys on the [discovery website](discovery.skycoin.net:8001) to be sure that your uptime is being counted. 
+Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. 
 
 If everything looks good you can label them using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager), to add a label to the node list just click on it and start typing.
 
