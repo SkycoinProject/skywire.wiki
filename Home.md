@@ -1,5 +1,7 @@
 Welcome to the skywire wiki!
 
+Please read the [testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md) article first!
+
 Over the course of the following weeks & months this wiki will be filled with guides for various purposes.
 
 Installation, Setup and Backup:
