@@ -128,6 +128,95 @@ If everything is there you're done. All keys of your Skywire nodes have been sav
 
 ***
 
+### Restore the .skywire folder content on a Skywire node
+
+*This should be used only if you reflashed the image and you want to restore the old keys.*
+
+Foreword: To be able to restore content previously backed up from a node you should have the computer connected to the same network as the node you want to restore to, e.g. you should be connected to the Skyminer router.  
+
+The backup folder structure looks like this: `backup_dat&timestamp\IP_of_backedup_node\node`(`discovery`, `manager`, `ss`)`\keys.json`(`user.json`, `autoStart.json`). So each IP folder from the backup folder contains the contents of the respective node IP .skywire folder which in turn contains the keys.json, user.json (used by the manager to store the password) and autoStart.json. Knowing this when in need, we can restore only the keys.json file or the whole content of the .skywire folder.  
+
+You can restore each node's `.skywire` content using FileZilla only if you have access to all the nodes on the network otherwise if you are behind the forwarded port of the manager node you'll need to restore the whole backup folder and from there restore to whatever node the data that you need via putty and command line. 
+
+First, we will show you how to restore the keys using FileZilla on any node if you are connected to the Skyminer router network.
+
+Open FileZilla (you used it to copy the backed up folders to your local computer).
+
+In the top bar put in the IP of the node that you want to restore, username (for the official image is `root`) and password (for the official image is `samos`) and press the `ENTER` key on your keyboard. See the picture below.
+
+![Filezilla](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-FileZillalogin.png)
+
+After you successfully connected to the node, navigate in the local pane (left side) to the local folder on your computer where you have stored the backup data and select the node IP folder you want to restore.
+
+Now navigate in the remote pane (right side) on the node to which you are connected, to the `.skywire` folder that is located in `/usr/local/skywire/go/bin/.skywire/` and simply drag the folders you want to move from the local pane to the remote pane like in the example picture below:
+
+![drag](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-draganddrop.png)
+
+An error message should appear if there are already identical folders in the remote location. Just select `Overwrite` and select `OK` like in the picture below:
+
+![overwrite](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-overwrite.png)
+
+To validate that you've restored the old keys, simply visit the manager web UI and you should see the old key there.  
+Also if you just restored the data from the manager node you should have the old password that you set on the manager web UI.
+
+### Restore the .skywire folder contents onto a node through the manager pi
+
+*This should be used only if you reflashed the image and you want to restore the old keys.*
+
+Foreword: This method is used when you have access only to the manager node through the port forwarding done on the Skyminer router. So these steps are to be followed while you are connected to your home router.
+
+Open FileZilla and in the top bar put in the IP of the manager node from your home network, username (for the official image is `root`) and password (for the official image it is `samos`) and then press the `ENTER` key on your keyboard. See the picture below.
+
+![Filezilla](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-FileZillalogin.png)
+
+After you successfully connected to the manager, navigate in the local pane (left side) to the local folder on your computer where you have stored the backup data and select the whole `backup_dat&timestamp` folder you want to restore.
+
+Now navigate in the remote pane (right side) on the manager, to the `/root` folder and simply drag the previously created folder from the local pane the `backup_dat&timestamp` folder in the remote pane like displayed in the picture below.
+
+![recoverbackup](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-manager.png)
+
+Now that you recovered the whole backup folder you need to log in on the manager node with putty (if you are using Windows) or with the terminal from Mac. To log in use as user: `root` and password: `samos`.
+
+After you log in type the command `ll` which will list you all the folders that are located in `/root` and locate the `backup_dat&timestamp` folder like in the picture below.
+
+![listroot](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/Re-list.png)
+
+OBS.: You can also list the contents of the `backup_dat&timestamp` folder by typing 
+`ll backup_dat&timestamp/`
+even deeper with 
+`ll backup_dat&timestamp/192.168.0.3/` 
+and you can go like this in all the folders. 
+Use `TAB` key for autocomplete, for example, type only `backup` then press `TAB` and it will autocomplete the name.
+
+Also, you can check the key first to be sure you're putting the right one by using `cat` command, for example, `cat backup_dat&timestamp/192.168.0.3/node/keys.json` will show you the contents of that file and you'll be able to check the key.
+
+For our restore node, we will take `node1` with the IP 192.168.0.3
+
+First, we need to create a new folder on `node1` where the keys are located and then move them into that folder. To do this issue the following command:
+
+```
+ssh root@192.168.0.3 mkdir -p /usr/local/skywire/go/bin/.old;echo $?
+```
+
+This will create remotely the `.old` folder in the `bin` folder (`/usr/local/skywire/go/bin/.old`) and it will also return the exit code or error if something went wrong through the `echo $?` parameter. Exit code `0` is representative for correct execution.
+
+And now to move them, type:
+
+```
+ssh root@192.168.0.3 mv /usr/local/skywire/go/bin/.skywire/* /usr/local/skywire/go/bin/.old/;echo $?
+```
+
+Now if you got the whole backup folder in the `/root` of the manager you need to copy the contents of the IP folder from it to the node with the respective IP. For this, we will use the `scp` command like in the example below.
+
+```
+scp -rp ~/backup_dat&timestamp/192.168.0.3/* root@192.168.0.3:/usr/local/skywire/go/bin/.skywire/
+```
+
+To validate that you've restored the old key, simply go in the manager web UI and you should see the old key there.
+These steps can be used to recover any node, you just have to change the IP address of the node in the `scp -rp` command.
+
+***
+
 ## Troubleshooting
 
 ### Location of the .skywire is unknown
