@@ -7,7 +7,7 @@
 
 #### Table of Contents
 * [Introduction](#introduction)
-* [Requirements](#requirements)
+* [Requirements](#requirements in hardware & software)
 * [Setup using the official images](#setup)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
@@ -21,7 +21,7 @@ Before you're starting with this guide please turn off all pi's, none of them ne
 
 ## Requirements in Hardware & Software
 
-* Official skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the 'Skywire Installation Guide' for instructions (https://downloads.skycoin.net/skywire/Skywire-Installation-Guide-v1.0.pdf). Manual installation of Skywire works just as fine.
+* Official skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.net/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
 * Computer/laptop with LAN port
 * LAN cable
 
@@ -137,7 +137,7 @@ To access the manager or any device within the subnet of the skyminer router you
 nmap -sP 192.168.1.1/24
 ```
 Will give you all active devices within the subnet. 
-If you aren't familiar with using the commandline you can use the multi-platform tool zenmap, which provides a UI for nmap (https://nmap.org/zenmap/).
+If you aren't familiar with using the commandline you can use the multi-platform tool zenmap, which provides a UI for [nmap](https://nmap.org/zenmap/).
 
 Please note down the ip address, we'll need it to access the manager's webinterface.
 
@@ -166,7 +166,7 @@ Click on 'Settings' in the manager, if the node is connected correctly to the di
 
 ![discovery_green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Double check by searching for your nodes on [discovery.skycoin.net:8001](http://discovery.skycoin.net:8001). This is a webpage and needs to opened in a new tab, looking like this:
+Double check by searching for your nodes on [discovery website](http://discovery.skycoin.net:8001). This is a webpage and needs to opened in a new tab, looking like this:
 
 ![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
 
@@ -281,4 +281,4 @@ If there are no duplicates this should fix the resetting 'Started' time. If ther
 
 ### I can't change the subnet of my existing home network
 
-If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide/change-the-ip-address-of-the-images)
+If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images)
