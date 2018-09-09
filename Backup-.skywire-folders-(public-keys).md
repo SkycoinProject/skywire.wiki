@@ -225,7 +225,7 @@ Open a terminal on the node you want to backup and execute
 ```
 sudo find / -iname .skywire
 ```
-This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-%28public-keys%29/_edit#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
+This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
 
 ### Unable to connect to pi
 If you happen to encounter the error message 
