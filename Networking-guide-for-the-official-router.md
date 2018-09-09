@@ -7,7 +7,7 @@
 
 #### Table of Contents
 * [Introduction](#introduction)
-* [Requirements](#requirements in hardware & software)
+* [Requirements](#requirements-in-hardware--software)
 * [Setup using the official images](#setup)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
