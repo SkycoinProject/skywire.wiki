@@ -105,7 +105,7 @@ If everything looks good you can label them using this [method](https://github.c
 
 To do this disconnect any cable going into the WAN port of the skyminer router (or DIY router) and connect your computer to a free LAN port. You need to run the pi's within a 192.168.0.0/24 subnet, otherwise, you won't be able to connect to them. 
 
-Now login to the first pi via SSH or open a [terminal](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router/_edit#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager) in the manager. If you use SSH or Putty you need to specify the IP of the pi itself and not the skyminer router!
+Now login to the first pi via SSH or open a [terminal](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager) in the manager. If you use SSH or Putty you need to specify the IP of the pi itself and not the skyminer router!
 
 You need to edit three files:
 * /etc/network/interfaces.d/eth0
@@ -179,5 +179,5 @@ Since the router only has 8 ports and you need one for your laptop you have to c
 After you're done editing all files on all nodes please reboot the pis and the router. Then, while the pis are turned off, connect a LAN cable to the WAN port to the skyminer router (or DIY router) and set the IP to 192.168.1.1 (or whatever subnet you'd like to use and configured in the steps above). Once that is done disconnect your laptop and reboot the skyminer router again. 
 
 Proceed with starting the manager first and the other nodes within an interval of ~10 seconds. 
-You should now be able to view the manager via [these instructions](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images) as if it was running on the default settings.
+You should now be able to view the manager via [these instructions](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#viewing-the-manager) as if it was running on the default settings.
 ***
