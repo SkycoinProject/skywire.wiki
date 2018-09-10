@@ -94,7 +94,7 @@ ifconfig eth0 up
 This will active the changes you made. 
 
 #### Step 3
-The first node is changed. Now you need to change all of the remaining nodes. To do this, go back to [Step 1](https://github.com/skycoin/skywire/wiki/_new#step-1) and connect to Node 1 (192.168.0.3) via SSH or open a terminal in the manager. 
+The first node is changed. Now you need to change all of the remaining nodes. To do this, go back to [Step 1](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images#step-1) and connect to Node 1 (192.168.0.3) via SSH or open a terminal in the manager. 
 
 This is a loop, the changes & steps are identical. Every time you finished configuring a node you go back to Step 1 and move the next node. You need to change the DNS for all nodes and the manager node, i.e. IP addresses 192.168.0.2-9.
 
