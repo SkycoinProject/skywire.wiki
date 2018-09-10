@@ -7,7 +7,7 @@
 
 #### Table of Contents
 * [Introduction](#introduction)
-* [Requirements](#requirements)
+* [Requirements](#requirements-in-hardware--software)
 * [Usage](#usage)
 * [Enhancement](#enhancement)
 
@@ -151,7 +151,7 @@ Go to the [forum](https://skywug.net/forum/Forum-Skywire) to find guides for win
 
 Use the commands from github to run the [manager](https://github.com/skycoin/skywire#run-skywire-manager) and host a [node](https://github.com/skycoin/skywire#run-skywire-node) 
 
-Establish a connection just like explained [above](https://github.com/skycoin/skywire/wiki/_new#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
+Establish a connection just like explained [above](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
 
 The following is described for using the terminal on linux, it can be done [using putty](https://www.digitalocean.com/community/tutorials/how-to-route-web-traffic-securely-without-a-vpn-using-a-socks-tunnel) as well. 
 
