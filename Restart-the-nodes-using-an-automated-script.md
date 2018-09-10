@@ -10,7 +10,7 @@ The default settings of the official images, as well as the router of the Skymin
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Usage](#usage)
-* [Troubleshooting(#troubleshooting)
+* [Troubleshooting](#troubleshooting)
 * [Adjustments](#adjustments)
 ***
 
