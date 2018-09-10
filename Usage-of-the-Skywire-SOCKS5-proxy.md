@@ -95,17 +95,17 @@ If the connection was established successfully you should be looking at this:
 
 ### Use the established connection as a SOCKS5 proxy
 
-First we need to identify your public IP (ipv4) by using [this service](whatismyip.host). As you can see the proxy is disabled.
+First we need to identify your public IP (ipv4) by using [this service](http://whatismyip.host/). As you can see the proxy is disabled.
 
 ![ipv4_before](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/ipv4_before.png)
 
 *Important note: Do **NOT** share your public IP*
 
-Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously](https://github.com/skycoin/skywire/wiki/_new#setup-foxyproxy-settings).
+Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings).
 
 ![Activate](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Activate.png)
 
-Now open another tab and use the [service](whatismyip.host) as above to determine if your IP (ipv4) has changed:
+Now open another tab and use the [service](http://whatismyip.host/) as above to determine if your IP (ipv4) has changed:
 
 ![ipv4_after](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/ipv4_after.png)
 
@@ -118,10 +118,10 @@ If you're done using the Skywire SOCKS5 proxy, simply disable the proxy in the F
 
 If you are hosting a Skywire node on your own device to access the Skywire network temporarily, you just have to make small adjustments to the steps described above.
 
-A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/skycoin/skywire/wiki/_new#establishing-connection-to-another-skywire-node).
+A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
 
 Once the connection is successfully established we need to configure a new FoxyProxy rule.
-You have to follow [these steps](https://github.com/skycoin/skywire/wiki/_new#setup-foxyproxy-settings),
+You have to follow [these steps](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings),
 but when you `Add` a new rule, you need to put the following:
 
 ![Empty](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/FoxyProxy_empty_remote.png)
@@ -138,7 +138,7 @@ Should look like this:
 
 ![Settings_locally](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Settings_locally.png)
 
-Once that is done the [usage](https://github.com/skycoin/skywire/wiki/_new#use-the-established-connection-as-a-socks5-proxy) remains the same.
+Once that is done the [usage](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#use-the-established-connection-as-a-socks5-proxy) remains the same.
 
 ## Troubleshooting
 
