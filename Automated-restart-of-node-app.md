@@ -142,7 +142,7 @@ and
 they should be equivalent.
 
 #### Next step
-Now you need to go back to [the beginning ](https://github.com/skycoin/skywire/wiki/_new#setup) and login to the next node and do all steps again. Do this for all 8 orange pi primes (192.168.0.2-9)
+Now you need to go back to [the beginning ](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app#how-to-automatically-restart-the-node-app-on-the-official-images) and login to the next node and do all steps again. Do this for all 8 orange pi primes (192.168.0.2-9)
 
 ## Verify
-If you've done the steps as described above the script should restart the *./sockss* process after a maximum delay of 5 minutes once it's down. To verify if it's working go to [this section](https://github.com/skycoin/skywire/wiki/_new#verify)
+If you've done the steps as described above the script should restart the *./sockss* process after a maximum delay of 5 minutes once it's down. To verify if it's working go to [this section](https://github.com/skycoin/skywire/wiki/Cheatsheet#sockss-process)
