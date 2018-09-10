@@ -10,9 +10,9 @@
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Buying a VPS node](#buying)
+* [Buying a VPS node](#buying-a-vps-node)
 * [Installing OpenVPN](#installing)
-* [Preparing the Skynodes](#preparing)
+* [Preparing the Skynodes](#preparing-the-skynodes)
 * [Troubleshooting](#troubleshooting)
 
 
