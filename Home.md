@@ -11,6 +11,7 @@ Installation, Setup and Backup:
 * [Skywire Rasberry Pi installation guide](https://github.com/BigOokie/SkiPi/blob/master/README.md)
 
 Usage:
+* [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online)
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 * [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
 * [Automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script)
