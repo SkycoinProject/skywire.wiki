@@ -110,6 +110,6 @@ _For further support please join the dedicated [telegram group for Wing Commande
 ***
 
 # Troubleshooting
-The troubleshooting steps to fix a connection to the discovery server can be found within the [installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images) as well as the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). 
+The troubleshooting steps to fix a connection to the discovery server can be found within the [installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#troubleshooting) as well as the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). 
 
 Please take a look and see if these steps fix your issues, if that's not the case do not hesitate to contact us on telegram [Skywire telegram channel](https://t.me/skywire).
