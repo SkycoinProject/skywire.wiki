@@ -57,7 +57,7 @@ Now you can search for your public key via keyword search (`ctrl+f`). Make sure 
 
 **IF YOUR PUBLIC KEY IS NOT IN THE LIST IT MEANS IT IS NOT CONNECTED TO THE DISCOVERY SERVER, I.E. IT IS NOT ONLINE!**
 
-As you can see we found the public key in the list of connected nodes of the discover server. This means that the node is online and properly connected to the discovery server, i.e. it is generating uptime. 
+As you can see we found the public key in the list of connected nodes of the discovery server. This means that the node is online and properly connected to the discovery server, i.e. it is generating uptime. 
 
 **Do these steps for all public keys that you want to verify!** 
 
