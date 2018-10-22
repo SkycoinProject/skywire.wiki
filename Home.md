@@ -18,7 +18,7 @@ Usage:
 * [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
 
 Enhancements:
-* [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-startup-delay-of-node-processes-using-an-automated-script)
+* [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
