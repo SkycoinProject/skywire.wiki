@@ -222,7 +222,7 @@ You can search the site by copying your public key from the manager to the clipb
 ### Foundation: method of elimination
 If you happen to be unlucky and not all 8 nodes will appear on the manager you can find here a couple steps to troubleshoot the issue and find the renegade node.
 
-### How to obtain the IP address of a node from the web interface of the manager
+### How to obtain the IP address of a node from the web interface of the manager (old UI)
 Click on 'Terminal':
 
 ![select_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/select_terminal.png)
@@ -238,6 +238,21 @@ To obtain the ip address just type in ```hostname -I``` *This is a capital 'i' a
 ![hostname](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/hostname_terminal.png)
 
 As you can see the result is the IP of the node within the subnet of your Skyminer router. Please add labels to the manager's node list to quickly identify what nodes are missing. Keep in mind that the labels are stored in the cache of your router.
+
+***
+
+### How to obtain the IP address of a node from the web interface of the manager (new UI)
+Click on 'Terminal':
+
+![select_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/select_terminal.png)
+
+Now you are viewing at a terminal window looking like this:
+
+*To obtain the ip address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
+
+![hostname_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/terminal.png)
+
+As you can see the result is the IP of the node within the subnet of your Skyminer router. Please add labels to the manager's node list to quickly identify what nodes are missing. Keep in mind that the labels are stored in the cache of your router and are removed if you clean your browser cache.
 
 ***
 
