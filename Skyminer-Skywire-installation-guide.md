@@ -8,7 +8,7 @@
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Setup ](#setup)
+* [Setup](#setup)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
 
@@ -74,14 +74,17 @@ Now you can unplug the Ethernet cable of a non-manager node (orange pi prime wit
 ***
 
 ## Usage
+### Old User Interface (UI)
+Open a new browser tab and visit ```192.168.0.2:8000```. The Skywire manager web interface will appear:
 
-Open a new browser window and type ```192.168.0.2:8000```. The Skywire manager web interface will appear.
-Login via **1234**, you are forced to change it immediately and re-login afterward.
+![manager_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/manager_login.png)
+
+Login with the password **1234**, you are forced to change it immediately and re-login afterwards.
 A successful installation should look like this: 
 
 ![manager_7nodes](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/manager_7node.jpg)
 
-*Note: keep in mind 1 node is missing due to the fact that your laptop is connected. You are advised to follow the networking guide to fix this. In this example node1 was unplugged from the skyminer router, node0 represents the manager node.*
+*Note: keep in mind 1 node is missing due to the fact that your laptop is connected. You are advised to follow the networking guide to fix this. In this example node1 was unplugged from the Skyminer router, node0 represents the manager node.*
 
 If you click on the 64-character key of the node, it should look like the following:
 
@@ -89,13 +92,45 @@ If you click on the 64-character key of the node, it should look like the follow
 
 *The red rectangles mark the public key and the app key of the node app of your node.*
 
-For all nodes you should check if you're online by clicking on settings, the discovery address should have a green hook next to it:
+You should verify for all nodes that they are connected to the correct discovery server. By clicking on settings you should look at this screen with a green checkmark next to it.
 
 ![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. 
+Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Checkout [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to get further instructions on how to stay online.
 
-If everything looks good you can label them using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager), to add a label to the node list just click on it and start typing.
+
+If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
+
+***
+
+### New User Interface (UI)
+*This section covers the new manager UI. The prepared images right now do not include this UI since they need to be updated.*
+
+Open a new browser tab and visit ```192.168.0.2:8000```. The Skywire manager web interface will appear:
+
+![manager_login_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/login.png)
+
+Login with the password **1234**, you are forced to change it immediately and re-login afterward.
+A successful installation should look like this: 
+
+![manager_7nodes_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/node_list.png)
+
+*Note: keep in mind 1 node is missing due to the fact that your laptop is connected. You are advised to follow the networking guide to fix this. In this example node1 was unplugged from the Skyminer router, node0 represents the manager node.*
+
+If you click on the 64-character key of the node, it should look like the following:
+
+![manager_node_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/node_overview.png)
+
+You should verify for all nodes that they are connected to the correct discovery server. By clicking on settings you should look at this screen with the following discovery server address
+```
+discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68
+```
+
+![discovery_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
+
+Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Checkout [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to get further instructions on how to stay online.
+
+If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
 
 ***
 
