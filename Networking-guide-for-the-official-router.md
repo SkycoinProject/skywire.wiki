@@ -233,7 +233,7 @@ Confirm with the warning with 'Yes':
 
 Now you can view a terminal looking like this:
 
-To obtain the ip address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
+To obtain the IP address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
 
 ![hostname](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/hostname_terminal.png)
 
@@ -244,11 +244,11 @@ As you can see the result is the IP of the node within the subnet of your Skymin
 ### How to obtain the IP address of a node from the web interface of the manager (new UI)
 Click on 'Terminal':
 
-![select_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/select_terminal.png)
+![select_terminal_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/node_overview_select_termina_new_ui.png)
 
 Now you are viewing at a terminal window looking like this:
 
-*To obtain the ip address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
+*To obtain the IP address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
 
 ![hostname_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/terminal.png)
 
