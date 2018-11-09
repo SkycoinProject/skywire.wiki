@@ -23,6 +23,7 @@ The options under Convenience shall make these mandatory steps on a regular basi
 It is assumed that you have a Skywire node up and running. If you take a look at the manager you have several indicators that may lead you to the assumption that your node is already online and there is nothing more for you to do. **This is wrong.**
 
 ## Manager Web-Interface
+### Old UI
 
 First, you need to take a look at the manager's web-interface to understand which components are at play:
 ![node_list.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_list.png)
@@ -40,6 +41,29 @@ Now please click on 'Settings' (marked in blue in the picture above) to ensure t
 You need to be connected to ```discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68``` to generate uptime relevant to the testnet rewards.
 
 These are the steps inside the manager to ensure that the settings on the node itself are correct. The next section will describe how to proceed with actually verifying the connection based on the data from the discovery server.
+
+***
+
+### New UI
+
+First, you need to take a look at the manager's web interface to understand which components are at play:
+![node_list_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_list_new_ui.png)
+
+***Please note that 'Started' gives no indication whether or not your node is connected to the discovery server.***
+
+Next, please click on the node in the list which you want to verify if it is connected:
+![node_overview_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_overview_new_ui.png)
+
+***Please note that 'Seen' & 'Started' do not give indications whether or not your node is connected to the discovery server. The green label does give a valid indication of your online status. The described verifying steps in this guide should still be performed.***
+
+Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
+![node_discovery_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery.png)
+
+You need to be connected to ```discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68``` to generate uptime relevant to the testnet rewards.
+
+These are the steps inside the manager to ensure that the settings on the node itself are correct. The next section will describe how to proceed with actually verifying the connection based on the data from the discovery server.
+
+*Please note that the public key of the following section does match the public key used in the 'Old UI' part of this guide. All steps need be performed with the public key you want to verify.*
 
 ## Discovery
 First, you need to copy the public key (marked by the red rectangle) which you want to verify from the manager web-interface:
