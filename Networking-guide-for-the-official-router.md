@@ -3,7 +3,7 @@
 
 ### Official Networking Guide for the V1 of the official Skyminer
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of the skyminer are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet.*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -14,27 +14,27 @@
 
 ## Introduction
 
-After finishing of all the steps in this guide you will be able to access the manager's webinterface from within your home network, access the devices in the subnet of the skyminer router via SSH and of course, capable of using the SOCKS5 Skywire proxy.
+After finishing off all the steps in this guide you will be able to access the manager's web interface from within your home network, access the devices in the subnet of the Skyminer router via SSH and of course, capable of using the SOCKS5 Skywire proxy.
 
-The skyminer router has 8 LAN ports, so during this guide you will need to unplug one from the router to gain access with your computer, later on you will have to plug it back in. 
+The Skyminer router has 8 LAN ports, so during this guide, you will need to unplug one from the router to gain access with your computer, later on, you will have to plug it back in. 
 Before you're starting with this guide please turn off all pi's, none of them need to run until you are being told to turn them on.
 
 ## Requirements in Hardware & Software
 
-* Official skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.net/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
+* Official Skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.net/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
 * Computer/laptop with LAN port
 * LAN cable
 
 ***
 
 ## Setup
-Before you do the following steps make sure that there is no cable attached to the WAN port of the skyminer router. Restart both the skyminer router and your computer. 
+Before you do the following steps make sure that there is no cable attached to the WAN port of the Skyminer router. Restart both the Skyminer router and your computer. 
 
 ![network_topology](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/network_topology_access_skyminer.png)
 
 
 ### Accessing the interface of the router
-Connect your computer to a LAN port of the skyminer router, it doesn't matter which one. Then open a browser window and type:
+Connect your computer to a LAN port of the Skyminer router, it doesn't matter which one. Then open a browser window and type:
 ```
 192.168.0.1
 ```
@@ -42,10 +42,10 @@ The router interface should come up, looking like this:
 ![welcome_page](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/router_welcome_page.png)
 
 If you are queried to type in a password it is 'admin'.
-As you can see the default language is in chinese, to proceed we need to change it to english. To accomplish this go the rightmost tab:
+As you can see the default language is in Chinese, to proceed we need to change it to English. To accomplish this go the rightmost tab:
 ![default_login_language](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/login_default_language.png)
 
-Choose the 2nd option in the drop down menu and click on the right button. 
+Choose the 2nd option in the drop-down menu and click on the right button. 
 
 ![change_language_dropdown](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/change_language.png)
 
@@ -54,7 +54,7 @@ After that refresh the page, it should look like this:
 ![changed_language](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/changed_language.png)
 
 ### Port Forwarding rules
-Now that the language is changed we can proceed and setup the necessary port forwarding rules to access the skywire manager from outside the subnet of the skyminer router (i.e. when you're not connected to one of its LAN ports).
+Now that the language is changed we can proceed and set up the necessary port forwarding rules to access the Skywire manager from outside the subnet of the Skyminer router (i.e. when you're not connected to one of its LAN ports).
 
 Change to the port forwarding menu:
 
@@ -79,7 +79,7 @@ Description: SSH
 ```
 Click on 'Add', then proceed with rule 2.
 
-Rule 2 will allow you to access the manager's webinterface:
+Rule 2 will allow you to access the manager's web interface:
 ```
 IP Address: 192.168.0.2
 Protocol: TCP+UDP
@@ -102,15 +102,15 @@ Once all rules are added it should look like this:
 ![port_forwarding_rules](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/port_forwarding_rules.png)
 
 This part is finished, disconnect your computer from the LAN port and plug the remaining pi back in. 
-Now please turn off the skyminer router.
+Now please turn off the Skyminer router.
 
-### Optional: assign static ip address for the skyminer router
-Now that the configuration of the skyminer router is finished you can specify a static ip for it inside your home router. This will add convenience once you want to view the manager and access the nodes during the testnet. 
+### Optional: assign static IP address for the Skyminer router
+Now that the configuration of the Skyminer router is finished you can specify a static IP for it inside your home router. This will add convenience once you want to view the manager and access the nodes during the testnet. 
 To do this, you need to log into your home router (if you're not sure how to do this read this https://www.lifewire.com/how-to-find-your-default-gateway-ip-address-2626072). 
 
 Once you're in you can go to static leases or a similar term (located somewhere in LAN settings; highly dependent on your router model, this is a very broad description. Please download the manual of your router to get a detailed guide how to accomplish this) 
-and assign the static ip lease for the skyminer router. 
-You will need the MAC address of the skyminer router for this, you can find it on the 'Home'page of the router interface or in your home router's webinterface: 
+and assign the static IP lease for the Skyminer router. 
+You will need the MAC address of the Skyminer router for this, you can find it on the 'Home'-page of the router interface or in your home router's web interface: 
 
 ![mac_address](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/mac_address.png)
 
@@ -120,38 +120,38 @@ You will need the MAC address of the skyminer router for this, you can find it o
 
 ### Obtain IP Address within your home network
 
-Now you need to plugin a cable into the WAN port of the skyminer router going into a LAN port of your home router and turn on your skyminer router.
+Now you need to plug in a cable into the WAN port of the Skyminer router going into a LAN port of your home router and turn on your Skyminer router.
 
 ![network_topology](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/network_topology.png)
 
-To access the manager or any device within the subnet of the skyminer router you need the ip that it got assigned by your home router. To obtain it you have 3 options (they increase in difficulty from one to three):
-1) Visit the skyminer router interface and obtain the ip address from the 'Home'page. The IP is displayed under 'Internet -> Status', if you connected a LAN cable to the WAN port of the skyminer router it will be displayed inside the red rectangle:
+To access the manager or any device within the subnet of the Skyminer router you need the IP that it got assigned by your home router. To obtain it you have 3 options (they increase in difficulty from one to three):
+1) Visit the Skyminer router interface and obtain the IP address from the 'Home'page. The IP is displayed under 'Internet -> Status', if you connected a LAN cable to the WAN port of the Skyminer router it will be displayed inside the red rectangle:
 
 ![ip_address_skyminer](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/macaddress.png)
 
-**To do the following two steps you need to disconnect your computer from the skyminer router and connect it to your home router.**
+**To do the following two steps you need to disconnect your computer from the Skyminer router and connect it to your home router.**
 
-2) Login to your home router and go to 'Connected Devices', you'll see a device called 'myap', this is the skyminer router.
-3) Use network scan softwares like for example nmap to scan the subnet of your home router. The following is an example for the 192.168.1.1/24 subnet
+2) Login to your home router and go to 'Connected Devices', you'll see a device called 'myap', this is the Skyminer router.
+3) Use network scan software like for example nmap to scan the subnet of your home router. The following is an example for the 192.168.1.1/24 subnet
 ```
 nmap -sP 192.168.1.1/24
 ```
 Will give you all active devices within the subnet. 
-If you aren't familiar with using the commandline you can use the multi-platform tool zenmap, which provides a UI for [nmap](https://nmap.org/zenmap/).
+If you aren't familiar with using the command line you can use the multi-platform tool Zenmap, which provides a UI for [nmap](https://nmap.org/zenmap/).
 
-Please note down the ip address, we'll need it to access the manager's webinterface.
+Please note down the IP address, we'll need it to access the manager's web interface.
 
-### Viewing the manager 
-Please start the orange pi prime now, give them some time to boot up and wait 10s in between in each pi after proceeding to start the next one.
+### Viewing the manager (old UI)
+Please start the orange pi prime now, give them some time to boot up and wait for 10s in between in each pi after proceeding to start the next one.
 
-Open a new browser window and type in the ip of the skyminer router (not the local ip, the one assigned by your home router) and specify port 8000. The following is the url if your skyminer would be at 192.168.220.146 (is most likely different from yours)
+Open a new browser window and type in the IP of the Skyminer router (not the local IP, the one assigned by your home router) and specify port 8000. The following is the URL if your Skyminer would be at 192.168.220.146 (is most likely different from yours)
 ```
 192.168.220.146:8000
 ```
 Looks like this: 
 ![manager_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/manager_login.png)
 
-Now you have to login. Default password is '1234', which you must change immediately after.
+Now you have to login using the default password '1234', which you must change immediately afterwards.
 Once you're done you should be looking at the node list:
 
 ![node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/node_list.jpg)
@@ -170,13 +170,50 @@ Double check by searching for your nodes on [discovery website](http://discovery
 
 ![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
 
-You can search the site by copying your public key from the manager to clipboard and hitting ```Ctlr+F``` for keyword search.
+You can search the site by copying your public key from the manager to the clipboard and hitting ```Ctlr+F``` for keyword search.
 
-*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy, because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
+*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
 
 If you established a connection to another node via the 'Search Services' in 'Connect to Node' it will look like this:
 
 ![connection](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/connections.png)
+
+***
+
+### Viewing the manager (new UI)
+Please start the orange pi prime now, give them some time to boot up and wait for 10s in between in each pi after proceeding to start the next one.
+
+Open a new browser window and type in the IP of the Skyminer router (not the local IP, the one assigned by your home router) and specify port 8000. The following is the URL if your Skyminer would be at 192.168.220.146 (is most likely different from yours)
+```
+192.168.220.146:8000
+```
+Looks like this: 
+![manager_login_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/login.png)
+
+Now you have to login using the default password '1234', which you must change immediately afterwards.
+Once you're done you should be looking at the node list:
+
+![node_list_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/node_list.png)
+
+*The label in the red rectangle gives you an indication if your nodes are online or not. Nonetheless, you are advised to perform the necessary steps in [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to ensure you are online.*
+
+**PLEASE CHANGE THE DEFAULT PASSWORD OF THE IMAGES**! To do this, open a terminal (see troubleshooting how to do this) and use the command ```passwd```.
+
+By clicking on one of the displayed nodes you'll see a page looking like this, displaying the public key and the app key of the node:
+
+![pubkey_appkey_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/node_overview_new_ui.png)
+
+Click on 'Settings' in the node overview and verify the discovery address to which your node is connected to:
+
+![discovery_green_hook_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
+
+Double check by searching for your nodes on [discovery website](http://discovery.skycoin.net:8001). This is a webpage and needs to be opened in a new tab, looking like this:
+
+![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
+
+You can search the site by copying your public key from the manager to the clipboard and hitting ```Ctlr+F``` for keyword search.
+
+*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
 
 ***
 
@@ -185,22 +222,22 @@ If you established a connection to another node via the 'Search Services' in 'Co
 ### Foundation: method of elimination
 If you happen to be unlucky and not all 8 nodes will appear on the manager you can find here a couple steps to troubleshoot the issue and find the renegade node.
 
-### How to obtain the ip address of a node from the webinterface of the manager
+### How to obtain the IP address of a node from the web interface of the manager
 Click on 'Terminal':
 
 ![select_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/select_terminal.png)
 
-Confirm with the warning with'Yes':
+Confirm with the warning with 'Yes':
 
 ![yes_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/click_yes_terminal.png)
 
 Now you can view a terminal looking like this:
 
-To obtain the ip address just type in ```hostname -I``` *This is an capital i and not an l as in language!*
+To obtain the ip address just type in ```hostname -I``` *This is a capital 'i' and not an 'l' as in language!*
 
 ![hostname](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/hostname_terminal.png)
 
-As you can see the result is the IP of the node within the subnet of your skyminer router. Please add labels to the manager's node list to quickly identify what nodes are missing. Keep in mind that the labels are stored in the cache of your router.
+As you can see the result is the IP of the node within the subnet of your Skyminer router. Please add labels to the manager's node list to quickly identify what nodes are missing. Keep in mind that the labels are stored in the cache of your router.
 
 ***
 
@@ -223,9 +260,9 @@ Try the following steps:
 If you can visually confirm that the orange pi prime is running by checking for the green and red led on board but it doesn't appear in the manager, please restart it first and see if it fixes the issue. 
 
 If not proceed as follows:
-Login to your manager pi to gain ssh access to the renegade pi. To do this use putty or any other SSH tool, mac and linux users can just use a terminal. The following screenshots assume that your skyminer router has the ip 192.168.220.146 inside your home network, just replace it in the commands with the ip you obtained during executing the steps in 'Setup'.
+Login to your manager pi to gain ssh access to the renegade pi. To do this, use putty or any other SSH tool, mac and Linux users can just use a terminal. The following screenshots assume that your Skyminer router has the IP 192.168.220.146 inside your home network, just replace it in the commands with the IP you obtained during executing the steps in 'Setup'.
 
-In linux type in ```ssh root@192.168.220.146``` 
+In Linux type in ```ssh root@192.168.220.146``` 
 
 ![ssh_connect](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/ssh_connect.png)
 
@@ -235,11 +272,11 @@ Type 'yes' to continue, then enter your password.
 
 You should be looking at the screen shown above.
 
-Now you are logged into the manager pi. This is because of the port forwarding rules we established in 'Setup' for port 22 (default SSH port) of the ip address 192.168.0.2, which is the one of the manager. 
+Now you are logged into the manager pi. This is because of the port forwarding rules we established in 'Setup' for port 22 (default SSH port) of the IP address 192.168.0.2, which is the IP of the manager. 
 
-You obtained the ip address of the pi that is not working by performing the steps in 'Foundation'. In the example the IP of pi that isn't working can be accessed it via ssh by typing: ```ssh root@192.168.0.3```
+You obtained the IP address of the pi that is not working by performing the steps in 'Foundation'. In the example, the IP of the pi that isn't working can be accessed it via ssh by typing: ```ssh root@192.168.0.3```
 
-Same steps as above, type yes and enter your password. You are ow logged into the renegade pi via SSH session. Please execute ```ps aux | grep node``` to check if the node process is running properly. If everything is working correct then it should look like this: 
+Same steps as above, type yes and enter your password. You are now logged into the renegade pi via SSH session. Please execute ```ps aux | grep node``` to check if the node process is running properly. If everything is working correctly then it should look like this: 
 
 ![psaux_correct](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/psaux_correct.png)
 
