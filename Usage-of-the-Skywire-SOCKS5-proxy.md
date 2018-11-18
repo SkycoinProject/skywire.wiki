@@ -73,25 +73,28 @@ Now you need to switch to the manager web interface and choose a node which you 
 
 Click on 'Connect to Node':
 
-![Connect_to_Node](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Connect_to_Node.png)
+![Connect_to_Node](https://raw.githubusercontent.com/SkycoinZanshi/Temp/master/3%2B1.png)
 
-next click on 'Search services':
 
-![Search_services](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Search_Services.png)
+next click on 'Search node':
+
+![Search_node](https://github.com/SkycoinZanshi/Temp/blob/master/4.PNG)
 
 Now you can see a list of nodes that are connected to the discovery address. If your node would be connected to different discovery addresses you could switch between them like in tabs in your browser, right now you are using `Discovery 1`.
 
-![Node_Server_Result](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Node_Server_Result.png)
+![Node_Server_Result](https://raw.githubusercontent.com/SkycoinZanshi/Temp/master/6.PNG)
 
-For this guide we are choosing to connect to a node located in the United Kingdom, with:
-* public key = 02eccebc4327cc9ba69a0e344c2dcdfe4e59631251ab73bb620a21758b1e6ed3c0
-* app key = 0288ae6a49f25696f7700058f1f5700172096bbafad0e322273bc2d65556adc08e
+For this guide we are choosing to connect to a node located in California, with:
+* public key = 025fd63a14938b5f2ef98f63ce18ef44a2ffa714a4fd8a48b7072569af287e3d54
+* app key = 030b54f2b93ca733976391b3b10415b2a7b126d4710dada6be3dad2b59146c5839
 
 Please note that the result list of 'Search services' can change and is not fixed.
 
 If the connection was established successfully you should be looking at this:
 
-![Connected](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Connected.png)
+![Connected](https://raw.githubusercontent.com/SkycoinZanshi/Temp/master/7.PNG)
+
+You should notice that you now have two socks appear in the App Key Menu. A new menu should have also appeared with an "Upload", "Download" and "From Node/App" to "To Node/App". 
 
 ### Use the established connection as a SOCKS5 proxy
 
@@ -144,11 +147,11 @@ Once that is done the [usage](https://github.com/skycoin/skywire/wiki/Usage-of-t
 
 ### Connection to node failed
 
-Sometimes it happens that you are unable to connect to a node from discovery. We are still looking into that, as of now all you can do is disconnect (using the cross, marked with a red rectangle) and try to connect to another node.
+Sometimes it happens that you are unable to connect to a node from discovery. We are still looking into that, as of now all you can do is disconnect by pressing "STOP" and try to connect to another node.
 
 If the connection fails your manager will display it like this:
 
-![Fail_connect](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Fail_Connect.png)
+![Fail_connect](https://raw.githubusercontent.com/SkycoinZanshi/Temp/master/Fail.PNG)
 
 ### Websites are loading very slowly, slow connection
 
