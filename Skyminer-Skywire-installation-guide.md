@@ -141,7 +141,7 @@ If everything looks good you can label them by their IP addresses using this [me
 ***
 
 ## Installation From Source
-This section assumes that you previously downloaded & flashed the Linux images (for example [Armbian Ubuntu Server](https://dl.armbian.com/orangepiprime/Debian_stretch_next.7z) on the boards and are able to connect to them via SSH. If you have troubles find the IP of the board(s) you are trying to setup, [check out this guide ](https://github.com/skycoin/skywire/wiki/Cheatsheet#scan-network) to find its/their IP address(es).
+This section assumes that you previously downloaded & flashed the Linux images (for example [Armbian Ubuntu Server](https://dl.armbian.com/orangepiprime/Debian_stretch_next.7z)) on the boards and are able to connect to them via SSH. If you have troubles find the IP of the board(s) you are trying to set up, [check out this guide ](https://github.com/skycoin/skywire/wiki/Cheatsheet#scan-network) to find its/their IP address(es).
 
 Log in via SSH, default password is often times `1234`. 
 First, update and upgrade via 
