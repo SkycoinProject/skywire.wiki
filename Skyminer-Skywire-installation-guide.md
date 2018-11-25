@@ -143,6 +143,64 @@ If everything looks good you can label them by their IP addresses using this [me
 ## Installation From Source
 This section assumes that you previously downloaded & flashed the Linux images on the boards and are able to connect to them via SSH. If you have troubles find the IP of the board(s) you are trying to setup, [check out this guide ](https://github.com/skycoin/skywire/wiki/Cheatsheet#scan-network) to find its/their IP address(es).
 
+Log in via SSH, default password is often times `1234`. 
+First, update and upgrade via 
+```
+sudo apt-get update && sudo apt-get upgrade -y
+```
+Next, install the dependencies:
+```
+sudo apt-get install -y curl git mercurial make binutils gcc bzr bison libgmp3-dev screen gcc build-essential
+```
+#### Install Golang 
+Download the respective Golang (Go) version matching your CPU, the following commands are for 64-bit ARM architectures:
+```
+cd ~
+curl -sS https://dl.google.com/go/go1.11.linux-arm64.tar.gz > go$1.11.linux-arm64.tar.gz
+tar xvf go1.11.linux-arm64.tar.gz
+rm go1.11.linux-arm64.tar.gz
+```
+then install Go, create symbolic links and create Go directories:
+```
+sudo mv go /usr/local/go
+sudo ln -s /usr/local/go/bin/go /usr/local/bin/go
+sudo ln -s /usr/local/go/bin/godoc /usr/local/bin/godoc
+sudo ln -s /usr/local/go/bin/gofmt /usr/local/bin/gofmt
+mkdir -p $HOME/go/{bin,pkg,src}
+``` 
+
+Next, setup the enviroment variables in .bashrc:
+```
+cd ~
+nano .bashrc
+```
+This opens .bashrc in the nano text editor. Paste the following lines at the end of the file:
+```
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export GOBIN=$GOPATH/bin
+export PATH=$PATH:$GOBIN
+```
+Save .bashrc via `ctrl+x` and `y` and then activate your changes via:
+```
+source ~/.bashrc
+```
+
+#### Install Skywire 
+Download the files from the GitHub repository:
+```
+mkdir -p $GOPATH/src/github.com/skycoin
+cd $GOPATH/src/github.com/skycoin
+git clone https://github.com/skycoin/skywire.git
+```
+Install Skywire using the following commands:
+```
+cd $GOPATH/src/github.com/skycoin/skywire/cmd
+go install -v ./...
+```
+
+That's it, the installation of Skywire is finished. Test your installation by running a manager and node process as described in the [readme](https://github.com/skycoin/skywire#run-skywire). Verification steps that your nodes are online are outlined in [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online).
+
 
 
 ***
