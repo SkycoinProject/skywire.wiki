@@ -29,6 +29,7 @@ otherwise, the Micro SD cards need to be flashed again with the images.
 * [etcher](https://www.balena.io/etcher/) or similar software to flash images on sd cards 
 * micro sd card adapter + sd card reader
 * laptop/computer with LAN port + LAN cable
+* Image of a Linux distribution of your choice that matches the board(s) you are using
 
 ***
 
@@ -140,7 +141,12 @@ If everything looks good you can label them by their IP addresses using this [me
 ***
 
 ## Installation From Source
-TBD
+This section assumes that you previously downloaded & flashed the Linux images on the boards and are able to connect to them via SSH. If you have troubles find the IP of the board(s) you are trying to setup, [check out this guide ](https://github.com/skycoin/skywire/wiki/Cheatsheet#scan-network) to find its/their IP address(es).
+
+
+
+***
+
 
 ## Troubleshooting
 
