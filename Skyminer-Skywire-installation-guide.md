@@ -26,7 +26,7 @@ otherwise, the Micro SD cards need to be flashed again with the images.
 
 ## Requirements
 * orange pi prime or similar H5 chipboard
-* etcher.io
+* [etcher](https://www.balena.io/etcher/) or similar software to flash images on sd cards 
 * micro sd card adapter + sd card reader
 * laptop/computer with LAN port + LAN cable
 
