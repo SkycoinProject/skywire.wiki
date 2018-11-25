@@ -1,9 +1,9 @@
 
 ![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 
-### Skywire installation guide using the prepared images 
+### Skywire Installation Guide 
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images, as well as the router of the skyminer, are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images, as well as the router of the skyminer, are using the 192.168.0.0/24 subnet. Installation from source does not demand certain prevalent network settings.*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -32,7 +32,13 @@ otherwise, the Micro SD cards need to be flashed again with the images.
 
 ***
 
-## Setup 
+# Setup 
+This section covers the installation of Skywire using the prepared images or installing it from source. 
+
+## Prepared Images 
+
+### Using The Prepared Images (Old UI)
+The prepared images are yet to be updated and therefore come with the old user interface. The update script will be released very soon until then you are advised to install Skywire from source if you want to work with the new user interface right from the start.
 
 First, you need to download the [images](https://github.com/skycoin/skywire#ip-presetted-system-images), 
 make sure to get all 8 images, each image is prepared to run on a separate orange pi prime.
@@ -73,7 +79,6 @@ Now you can unplug the Ethernet cable of a non-manager node (orange pi prime wit
 
 ***
 
-## Usage
 ### Old User Interface (UI)
 Open a new browser tab and visit ```192.168.0.2:8000```. The Skywire manager web interface will appear:
 
@@ -133,6 +138,9 @@ Additional to that you should look for your keys on the [discovery website](http
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
 
 ***
+
+## Installation From Source
+TBD
 
 ## Troubleshooting
 
