@@ -5,7 +5,7 @@ Welcome to the skywire wiki!
 Over the course of the following weeks & months this wiki will be filled with guides for various purposes.
 
 Installation, Setup and Backup:
-* [Skywire installation using prepared images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
+* [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
 * [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys))
 * [Skywire Rasberry Pi installation guide](https://github.com/BigOokie/SkiPi/blob/master/README.md)
