@@ -115,3 +115,15 @@ Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-
 * Keyword search to search for files/directories: `sudo find / -iname name_of_the_file_or_folder`
 * Simple listing of directory's content: `ls`
 * List hidden files too (they start with .filename): `ls -a`
+
+### Scan Network 
+If you need to scan your network for running boards you may use the Zenmap software which provides a GUI for the Nmap tool. Zenmap is available for all major operating systems
+.
+The provided commands in this guide are for Nmap but are not different in Zenmap.
+
+First, obtain the subnet you want to scan by determining your local IP address. If you have trouble doing obtaining your local IP on your OS, use a search engine of your choice. The steps are very simple and easy to find.
+
+Let's assume your local IP is 192.168.0.11 and you'd like to find other running devices in your network.
+The command to scan the respective network would be `nmap -sP 192.168.0.0/24` whereby `24` specifies the subnetmask. The output will be all currently running devices in your subnetwork. This will give you the IP addresses to proceed with accessing the board via SSH using a regular Mac/Linux terminal or Putty on Windows. 
+
+In this example all IP addresses, starting from 192.168.0.0 up to 192.168.0.255 are being checked upon. There are [cheat sheets on the internet ](https://www.aelius.com/njh/subnet_sheet.html) that go into detail about the respective subnetmasks, generally there is no need to exchange `24`. 
