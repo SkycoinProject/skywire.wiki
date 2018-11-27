@@ -222,7 +222,7 @@ You can search the site by copying your public key from the manager to the clipb
 ### Foundation: method of elimination
 If you happen to be unlucky and not all 8 nodes will appear on the manager you can find here a couple steps to troubleshoot the issue and find the renegade node.
 
-### How to obtain the IP address of a node from the web interface of the manager (old UI)
+### Obtain the IP address through the web interface by opening a terminal (old UI)
 Click on 'Terminal':
 
 ![select_terminal](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/select_terminal.png)
@@ -241,7 +241,7 @@ As you can see the result is the IP of the node within the subnet of your Skymin
 
 ***
 
-### How to obtain the IP address of a node from the web interface of the manager (new UI)
+### Obtain the IP address through the web interface by opening a terminal (new UI)
 Click on 'Terminal':
 
 ![select_terminal_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/node_overview_select_termina_new_ui.png)
