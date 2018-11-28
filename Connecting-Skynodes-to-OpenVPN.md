@@ -149,4 +149,4 @@ Try [this page](https://www.linux.com/learn/vim-101-beginners-guide-vim) or use 
 
 - I have a question about this tutorial
 
-Message me on Telegram @Yzord
+Message me on Telegram @Yzord or Discord @BadAss
