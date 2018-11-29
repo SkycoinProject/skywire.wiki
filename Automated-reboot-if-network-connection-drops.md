@@ -28,7 +28,7 @@ nano reboot.sh
 and paste the following content:
 ```
 #!/bin/bash
-if ping -q -c 1 -W 1 8.8.8.8 9.9.9.9 1.1.1.1 >/dev/null; 
+if ping -q -c 1 -W 1 8.8.8.8 >/dev/null; 
 then
   echo "IPv4 is up, the network connection is alive" 
 else
