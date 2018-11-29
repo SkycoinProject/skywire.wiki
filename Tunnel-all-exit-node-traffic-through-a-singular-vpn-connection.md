@@ -11,7 +11,6 @@ The proposed settings in this guide do not work with the FamilyShield DNS of ope
 * [Gateway](#gateway)
 * [Clients](#clients)
 * [Validation](#validation)
-* [Enhancement](#enhancement)
 
 ***
 
@@ -491,58 +490,3 @@ this will return the public IP address of your VPN service.
 
 Compare it by opening a terminal on a device that is not tunneled through VPN. You can obtain its public IP either by running the same command or by requesting it from google etc.
 If the two addresses differ then your traffic is getting tunneled through the VPN service
-
-
-***
-
-## Enhancement
-Sometimes the connection to the VPN provider gets disconnected, which results in a crashing OpenVPN process and therefore your pi's won't have a network connection because of the iptables firewall.sh script.
-
-**Note: This script still lacks the key exchange related to ssh hardening, until then it only executes without interaction if you store the passwords of the secondary pis in the restart script! A temporary workaround is to schedule reboots every 4 hours (keep in mind to change the startup the using the provided scripts on the wiki), which would result in a maximum loss of 1/6 of the uptime of a day.**
-
-To prevent a lack of uptime you can use the following.
-### Preparation
-
-The following steps assume that you have installed an [automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script).
-
-You need to move it into the right working directory, achieve that via:
-```
-mv /root/restart.sh /etc/cron.5min/restart.sh
-```
-
-### Deploy restart scripts
-Execute
-```
-cd /etc/cron.5min
-nano openvpn_restart.sh
-```
-and paste the following content:
-```
-#!/bin/bash
-if ping -q -c 1 -W 1 8.8.8.8 >/dev/null; then
-  echo "IPv4 is up, openvpn connection live and running"
-else
-  echo "IPv4 is down, openvpn connection aborted"
-  source restart.sh
-fi
-```
-
-Save via ctrl+x and yes.
-
-Next, we need to make the script executable via:
-```
-chmod +x openvpn_restart.sh
-```
-
-### Enable automated execution of the openvpn_restart.sh script
-
-Go back to your home directory and open crontab via 
-```
-cd ~ 
-EDITOR=nano crontab -e
-```
-add the following line to the bottom.
-
-```
-*/5 * * * * cd / && run-parts /etc/cron.5min
-```
