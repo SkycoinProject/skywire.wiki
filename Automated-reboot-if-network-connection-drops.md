@@ -45,7 +45,7 @@ Next, we need to make a crontab entry so the script gets executed every minute t
 ```
 crontab -e
 ```
-*Choose nano (2) in case you are requested to choose an editor*
+*Choose nano (1) in case you are requested to choose a text editor.*
 
 Scroll down to the end of the file and paste this line
 ```
@@ -113,7 +113,8 @@ Proceed by adding *check_network_reboot_all.sh* to the crontab file of your user
 ```
 crontab -e
 ```
-*Choose nano (2) in case you are requested to choose an editor.* 
+
+*Choose nano (1) in case you are requested to choose a text editor.*
 
 Scroll down to the end of the file and paste this line:
 ```
