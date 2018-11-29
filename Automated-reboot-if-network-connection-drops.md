@@ -37,7 +37,7 @@ else
   reboot 
 fi
 ```
-Save via ctrl+x and make the script executable via `chmod +x reboot.sh`.
+Save via ctrl+x and make the script executable via `chmod +x check_network.sh`.
 
 *Please note that the network connection is only verified by sending a PING request to the 8.8.8.8 DNS server. Downtime of the 8.8.8.8 server would lead to a constant reboot loop of the node. Improvement may be added by using fping and sending PING requests to multiple servers.*  
 
@@ -89,6 +89,7 @@ if ping -W5 -i0.5 -c 1 &> /dev/null
     fi
 done
 ```
+Save via ctrl+x and y. The make it executable via `chmod +x rsa_dist.sh` and execute it via `./rsa_dist.sh`.
 
 You are now able to login from the manager to the secondary nodes without password entry.
 
@@ -107,8 +108,8 @@ else
 fi
 
 ```
-Save via ctrl+x and make the script executable via `chmod + reboot_all.sh`.
-Proceed by adding *reboot_all.sh* to the crontab file of your user via
+Save via ctrl+x and make the script executable via `chmod + check_network_reboot_all.sh`.
+Proceed by adding *check_network_reboot_all.sh* to the crontab file of your user via
 ```
 crontab -e
 ```
