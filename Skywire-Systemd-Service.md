@@ -30,7 +30,7 @@ cd /etc/systemd/system
 ```
 #### Create the Skywire manager service file using the text editor nano:
 ```
-nano skymanager.service
+sudo nano skymanager.service
 ```
 Paste the following content into the file: 
 ```
@@ -51,7 +51,7 @@ WantedBy=multi-user.target
 ```
 #### Create the Skywire node service file using the text editor nano:
 ```
-nano skynode.service
+sudo nano skynode.service
 ```
 Paste the following content and replace `ip_of_manager` with the respective IP address of your manager pi:
 ```
