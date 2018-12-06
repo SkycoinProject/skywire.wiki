@@ -22,7 +22,7 @@ This guide outlines the necessary steps to add the Skywire software to the syste
 ## Usage
 Setting up the Systemd service for executing Skywire at boot.
 
-### On Raspberry Pi
+### Use official systemd service on Raspberry Pi
 
 Change directory to systemd via:
 ```
@@ -91,5 +91,30 @@ That's it, you're done. From now all your boards will autostart the Skywire soft
 *** 
 
 
-### On Orange Pi Prime
-TBD
+### Use official systemd service on Orange Pi Prime
+Edit .bashrc and comment the initial env
+```
+nano /root/.bashrc
+```
+
+Find the following lines and comment them by writting # in the begining of each line, like:
+```
+#export GOROOT=/usr/local/go
+#export GOPATH=$HOME/go
+#export GOBIN=$GOPATH/bin
+#export PATH=$PATH:$GOBIN
+```
+
+Pull the latest updates from github:
+```
+cd /root/go/src/github.com/skycoin/skywire/
+git reset --hard
+git pull
+cd cmd/
+go install -v ./...
+```
+
+Modify skywire.defaults env file
+```
+
+```
