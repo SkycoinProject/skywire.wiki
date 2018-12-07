@@ -114,7 +114,48 @@ cd cmd/
 go install -v ./...
 ```
 
-Modify skywire.defaults env file
+Create a symbolic link skywire.defaults env file to /etc/skywire
+```
+cd /etc/default
+ln -s /root/go/src/github.com/skycoin/skywire/static/script/skywire.defaults skywire
 ```
 
+Modify skywire.defaults env file
 ```
+nano /etc/default/skywire
+```
+
+```diff
+# Default variables for the entire skywire work, this needs to be in
+# the environment to make it work properly
+
+# IP of the manager, by default 192.168.0.2
+# if you use a custom IP set just change the manager IP
+# here to apply it system wide.
+- MANAGER_IP=192.168.0.2                                             - Change the IP with your manager IP
+
+# Go related variables
+GOROOT=/usr/local/go
+- GOPATH=/usr/local/skywire/go                                       - Replace with your actual GOPATH like ${HOME}/go
+- PATH="/usr/local/go/bin:/usr/local/skywire/go/bin:${PATH}"         - Replace with ${GOROOT}/bin:${GOPATH}/bin:${PATH}
+```
+
+In the end it should look like this but pay attention to your IP, this is just an example:
+```
+# Default variables for the entire skywire work, this needs to be in
+# the environment to make it work properly
+
+# IP of the manager, by default 192.168.0.2
+# if you use a custom IP set just change the manager IP
+# here to apply it system wide.
+MANAGER_IP=192.168.2.2
+
+# Go related variables
+GOROOT=/usr/local/go
+GOPATH=${HOME}/go
+PATH=${GOROOT}/bin:${GOPATH}/bin:${PATH}
+```
+
+Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
+
+Modify 
