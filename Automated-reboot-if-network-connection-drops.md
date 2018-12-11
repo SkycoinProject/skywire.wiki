@@ -2,6 +2,8 @@
 
 ### Restart the nodes using an automated script
 
+**Currently deprecated and not working.**
+
 *This guide assumes that you have read and understood the readme.md and have Skywire already installed and are able to connect via SSH or use the terminal in the web interface.*
 
 
@@ -14,6 +16,8 @@
 ***
 
 ## Introduction
+**Currently deprecated and not working.**
+
 The network connection of the Skywire nodes appears to drop off at some rare occasions which often stay unnoticed. This guide will help you to set up measures that reboot your node in case its network connection drops off.
 
 ## Requirements
