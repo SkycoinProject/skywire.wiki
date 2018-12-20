@@ -26,6 +26,34 @@ It is permanently WIP so expect updates on a regular basis.
 
 ### Skywire stuff
 
+#### Manager process
+* Check if manager process is running: 
+`ps aux | grep manager`
+
+* Restrict output to only return the PID + name:
+`ps aux | grep 'manager' | awk '{print $2, $11}'`
+
+The output should look something like (this is only an example, the PID might be different):
+```
+- 4825 ./manager       - This is the manager process and 4825 is the PID number.
+4833 ./node
+26685 grep
+
+```
+
+* Kill the manager process using the previously obtained PID: `sudo kill PID`, for example `sudo kill 4825`
+
+* Manually start the manager process:
+```
+cd $GOPATH/bin
+./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager
+```
+* Manually start the manager process and detach it from the terminal session:
+```
+cd $GOPATH/bin
+nohup ./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3
+``` 
+
 #### Node process
 * Check if node process is running: 
 `ps aux | grep node`
