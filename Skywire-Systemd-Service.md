@@ -24,12 +24,58 @@ This guide outlines the necessary steps to add the Skywire software to the syste
 
 To install skywire check our [Github](https://github.com/skycoin/skywire) page or use one fo the [DIY Skywire](https://skywug.net/forum/Forum-Skywire) guides.
 
-If you are already running skywire manager and node processes you'll need to stop them as follows:
+If you are already running skywire manager and node processes you'll need to stop them as follow. Follow these steps to to stop the [manager process](https://github.com/skycoin/skywire/wiki/Cheatsheet#manager-process) and to stop the [node process](https://github.com/skycoin/skywire/wiki/Cheatsheet#node-process) here.
+
+If you are using an autostart scripts from these three guides, follow the steps described to disable them.
+
+* [DIY Miner - A complete guide for Hardware/Software configuration](https://skywug.net/forum/Thread-DIY-Miner-A-complete-guide-for-Hardware-Software-configuration) - asxtree's guide
+
+To stop and disable asxtree's systemd manager service do as follows **only on the manager board**:
 ```
-pgrep -x "manager"
+systemctl stop skymanager.service
+
+systemctl disable skymanager.service
 ```
 
-This will show you the PID number, so to kill it
+To stop and disable asxtree's systemd node service do as follows only **on all boards**:
+```
+systemctl stop skynode.service
+
+systemctl disable skynode.service
+```
+
+* [Raspberry Pi Sky Miner Setup for noobs - TESTNET READY](https://skywug.net/forum/Thread-Raspberry-Pi-Sky-Miner-Setup-for-noobs-TESTNET-READY) - adhaelon's guide
+
+To stop and disable adhaelon's systemd manager service do as follows **only on the manager board**:
+```
+sudo systemctl stop manager.service
+
+sudo systemctl disable manager.service
+```
+
+To stop and disable adhaelon's systemd node service do as follows only **on all boards** (on the manager board might not be needed):
+```
+sudo systemctl stop secondary.service
+
+sudo systemctl disable secondary.service
+```
+
+* [Build the Ronny’s Cheap Man’s Skyminer](https://medium.com/@CryptoRonny/build-the-ronnys-cheap-man-s-skyminer-a-skyminer-for-only-40-bucks-in-less-than-1-hour-526714fe7a3a) - ronny's guide
+
+
+```
+sudo -i
+
+cd /etc
+
+crontab -e
+```
+
+Now scroll to the end and comment the following line `@reboot /etc/init.d/MyScript.sh` to look like `#@reboot /etc/init.d/MyScript.sh`, notice the `#` sign.
+
+Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
+
+Then move `MyScript.sh` from `/etc/init.d/` to `$HOME` with the following command `mv -f /etc/init.d/MyScript.sh $HOME`.
 
 ### Usage
 Setting up the Systemd service for executing Skywire at boot.
@@ -56,6 +102,8 @@ Find the following lines and comment them by writting `#` in the begining of eac
 #export GOBIN=$GOPATH/bin
 #export PATH=$PATH:$GOBIN
 ```
+
+Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 #### Pull the latest updates from github **on all boards**
 
