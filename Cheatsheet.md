@@ -34,7 +34,7 @@ It is permanently WIP so expect updates on a regular basis.
 `ps aux | grep 'manager' | awk '{print $2, $11}'`
 
 The output should look something like (this is only an example, the PID might be different):
-```
+```diff
 - 4825 ./manager       - This is the manager process and 4825 is the PID number.
 4833 ./node
 26685 grep
