@@ -1,6 +1,6 @@
 ![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 
-# Skywire installation guide on Ubuntu Server
+# Skywire systemd service setup guide
 
 *This guide assumes that you have read and understood the readme.md and installed Skywire using one of the several guides on this wiki.*
 *This guide also asumes that you've installed skywire on an armbian image and have the `$GOPATH` set to `/root/go` or it is installed on a raspberry image and have the `$GOPATH` set to `/home/pi/go`*
@@ -9,8 +9,8 @@
 ## Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements)
-* [Setup](#setup)
 * [Usage](#usage)
+* [Use official systemd service on Armbian image](#Use official systemd service on Armbian image)
 
 ***
 
