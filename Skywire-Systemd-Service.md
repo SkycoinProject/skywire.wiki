@@ -10,7 +10,7 @@
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Usage](#usage)
-* [Use official systemd service on Armbian image](#Use official systemd service on Armbian image)
+* [Use official systemd service on Armbian image](#use-official-systemd-service-on-armbian-image)
 
 ***
 
