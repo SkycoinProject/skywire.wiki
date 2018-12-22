@@ -11,6 +11,7 @@
 * [Requirements](#requirements)
 * [Usage](#usage)
 * [Use official systemd service on Armbian image](#use-official-systemd-service-on-armbian-image)
+* [Use official systemd service on Raspberry Pi Raspbian](#use-official-systemd-service-on-raspberry-pi-raspbian)
 
 ***
 
@@ -423,7 +424,7 @@ systemctl start skywire-node.service
 *** 
 
 
-## Use official systemd service on Raspberry Pi
+## Use official systemd service on Raspberry Pi Raspbian
 
 ### Edit `.bashrc` or `.profile` and comment the initial env variables **on all boards**
 
