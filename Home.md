@@ -25,7 +25,7 @@ Enhancements:
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
 * [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
-* [Launching Skywire in multiple VMs](https://github.com/skycoin/skywire/wiki/Launching-Skywire-in-multiple-VMs)
+* [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
 
 Other:
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki/Cheatsheet)
