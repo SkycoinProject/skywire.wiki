@@ -235,6 +235,19 @@ then you need need to apply the steps describe [here](https://github.com/skycoin
 
 ## Adjustments
 
+### Change permissions in case you're running Skywire using systemd services
+If you're using systemd services to run Skywire you have to change the permissions of the backup folder if you're not *root* user / have *sudo* permissions*.
+Please login to the respective pi and change to the location in which the backup folder is located.
+Then execute: 
+```
+sudo chown -R username backup_folder 
+```
+Make sure to replace `username` and `backup_folder` with the actual username that you're using and the name of the backed up folder.  
+
+**You have to perform this step on all files that were initially created by systemd services.**
+
+After that's done you should be able to continue with the transfer of the backup files using [Filezilla](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
+
 ### Adjust the script to work with other IPs
 If the location of the `.skywire` folders is the same and you are also using root as a user then you only have to change the following line:
 ```
