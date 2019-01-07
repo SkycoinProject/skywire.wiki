@@ -211,7 +211,7 @@ Copy the manager service file **only on the manager board**
 cp -r /root/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
 ```
 
-Copy the node service file **on all boards**
+Copy the node service file **only on the node designated boards (not manager)**
 ```
 cp -r /root/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
 ```
@@ -246,7 +246,7 @@ RemainAfterExit=yes
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 
-#### Modify the official systemd node service file **on all boards**
+#### Modify the official systemd node service file **only on the node designated boards (not manager)**
 ```
 nano /etc/systemd/system/skywire-node.service
 ```
@@ -284,7 +284,7 @@ systemctl daemon-reload
 systemctl enable skywire-manager.service
 ```
 
-Reload the deamon and enable the systemd node service **on all boards** by typing:
+Reload the deamon and enable the systemd node service **only on the node designated boards (not manager)** by typing:
 ```
 systemctl daemon-reload
 
@@ -314,7 +314,7 @@ SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
 
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
-#### Modify the official node_start service files **on all boards**
+#### Modify the official node_start service files **only on the node designated boards (not manager)**
 ```
 nano /root/go/src/github.com/skycoin/skywire/static/script/node_start
 ```
@@ -500,7 +500,7 @@ go install -v ./...
 ```
 cd /etc/default/
 
-ln -s /home/pi/go/src/github.com/skycoin/skywire/static/script/skywire.defaults skywire
+sudo ln -s /home/pi/go/src/github.com/skycoin/skywire/static/script/skywire.defaults skywire
 ```
 
 #### Modify `skywire.defaults` env file **on all boards**
@@ -562,7 +562,7 @@ Copy the manager service file **only on the manager board**
 sudo cp -r /home/pi/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
 ```
 
-Copy the node service file **on all boards**
+Copy the node service file **only on the node designated boards (not manager)**
 ```
 sudo cp -r /home/pi/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
 ```
@@ -597,7 +597,7 @@ RemainAfterExit=yes
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 
-#### Modify the official systemd node service file **on all boards**
+#### Modify the official systemd node service file **only on the node designated boards (not manager)**
 ```
 sudo nano /etc/systemd/system/skywire-node.service
 ```
@@ -635,7 +635,7 @@ sudo systemctl daemon-reload
 sudo systemctl enable skywire-manager.service
 ```
 
-Reload the deamon and enable the systemd node service **on all boards** by typing:
+Reload the deamon and enable the systemd node service **only on the node designated boards (not manager)** by typing:
 ```
 sudo systemctl daemon-reload
 
@@ -665,7 +665,7 @@ SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
 
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
-#### Modify the official node_start service files **on all boards**
+#### Modify the official node_start service files **only on the node designated boards (not manager)**
 ```
 sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/node_start
 ```
