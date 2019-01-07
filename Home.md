@@ -9,7 +9,7 @@ Installation, Setup and Backup:
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
 * [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys))
 * [Skywire Rasberry Pi installation guide](https://github.com/BigOokie/SkiPi/blob/master/README.md)
-* [Create Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service)
+* [Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service)
 
 Usage:
 * [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online)
