@@ -248,6 +248,8 @@ Make sure to replace `username` and `backup_folder` with the actual username tha
 
 After that's done you should be able to continue with the transfer of the backup files using [Filezilla](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
 
+***
+
 ### Adjust the script to work with other IPs
 If the location of the `.skywire` folders is the same and you are also using root as a user then you only have to change the following line:
 ```
@@ -268,6 +270,8 @@ USERNAME = your_username
 ```
 to the user you are using on the pi's. 
 
+***
+
 ### Adjust the script to work with a different location of the .skywire folder
 If the location of the `.skywire` folder differs then you just have to adjust the following lines in the script:
 
@@ -279,6 +283,8 @@ as well as
 scp -r ${USERNAME}@${HOSTNAME}:/path/to/folder/.skywire /root/$backup_folder/"${HOSTNAME}"
 ```
 keep in mind that dependent on the user you're using you might want to change `/root/$backup_folder/"${HOSTNAME}` as well to fit your needs.
+
+***
 
 ### Adjust the script to work on a raspberry pi with user pi
 **Not tested yet, use at your own risk as long as this message is being displayed.**
