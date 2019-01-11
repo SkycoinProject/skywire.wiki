@@ -7,7 +7,7 @@
 <b>
 Please read the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a> first.
 <br>
-Use the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire Whitelisting System</a> to manager your data and submit new applications.
+Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Whitelisting System</a> to manager your data and submit new applications.
 </b>
 </p>
 </div>
