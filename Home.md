@@ -1,24 +1,36 @@
-Welcome to the skywire wiki!
 
-**Please read the [testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md) article first!**
 
-Over the course of the following weeks & months this wiki will be filled with guides for various purposes.
+<div align="center">
+<p>
+<h3>Welcome to the Skywire wiki!</h3>
+<br>
+<b>
+Please read the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a> first.
+<br>
+Use the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire Whitelisting System</a> to manager your data and submit new applications.
+</b>
+</p>
+</div>
 
-Installation, Setup and Backup:
+***
+
+#### Installation, Setup and Backup:
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
 * [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys))
 * [Skywire Rasberry Pi installation guide](https://github.com/BigOokie/SkiPi/blob/master/README.md)
 * [Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service)
 
-Usage:
+***
+
+#### Usage:
 * [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online)
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 * [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
 * [Automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script)
 * [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
 
-Enhancements:
+#### Enhancements:
 * [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
@@ -27,5 +39,5 @@ Enhancements:
 * [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
 * [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
 
-Other:
+#### Other:
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki/Cheatsheet)
