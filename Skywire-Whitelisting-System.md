@@ -136,7 +136,9 @@ When you first access the system you have to create your user account. We import
         </em>
     </p>
 </div>
+
 **To view your accepted and whitelisted devices please click on 'Miners'.**
+
 ![whitelisting_miners](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miners.png)
 
 * **Your whitelisted miners can be found here.**
