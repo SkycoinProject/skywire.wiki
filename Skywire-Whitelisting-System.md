@@ -7,8 +7,11 @@
 * [Introduction](#introduction)
 * [Account Creation](#account-creation)
 * [First Login](#first-login)
-* [Submit Applications](#submit-applications)
 * [View Miners](#view-miners)
+* [Submit Applications](#submit-applications)
+    - [Application DECLINED](#application-declined)
+    - [Application DISABLED](#application-disabled)
+    - [Auto-Application Creation](#auto-application-creation)
 * [Transfer Miner](#transfer-miner)
 
 <div align="center">
