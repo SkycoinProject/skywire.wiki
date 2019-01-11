@@ -5,11 +5,11 @@
 
 #### Table of Contents
 * [Introduction](#introduction)
-* [Account Creation](#account_creation)
-* [First Login](#first_login)
-* [Submit Applications](#submit_applications)
-* [View Miners](#view_miners)
-* [Transfer Miner](#transfer_miner)
+* [Account Creation](#account-creation)
+* [First Login](#first-login)
+* [Submit Applications](#submit-applications)
+* [View Miners](#view-miners)
+* [Transfer Miner](#transfer-miner)
 
 <div align="center">
 <b>
