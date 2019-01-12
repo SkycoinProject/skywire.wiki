@@ -7,7 +7,7 @@
 * [Introduction](#introduction)
 * [Account Creation](#account-creation)
 * [First Login](#first-login)
-* [Usage - View Miners](#usage--view-miners)
+* [View Miners](#view-miners)
 * [Submit Applications](#submit-applications)
     - [Application DECLINED](#application-declined)
     - [Application DISABLED](#application-disabled)
@@ -141,7 +141,7 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 
 
 
-### Usage - View Miners
+### View Miners
 <div align="center">
     <p>
         <em>
@@ -166,12 +166,6 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 ![whitelisting_miner_overview](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_overview.png)
 
 
-<div align="center">
-<p>
-<b>USE THIS PAGE TO UPDATE ANY PUBLIC KEYS OF ALREADY WHITELISTED MINERS!</b>
-</p>
-</div>
-
 #### This is the overview of the whitelisted DIY miner.
 * View the pictures associated with the miner.
 * View and update the associated public keys with the miner.
@@ -179,6 +173,12 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 
 <div align="center"><b>Read up thouroughly in the Auto-Application Creation section before surpassing the amount of whitelisted boards.</b></div>
 
+### Usage
+* Update whitelisted miners using the miner overview page
+    * Update associated public keys
+    * Add more boards by performing the steps outlined in the [Auto Application Creation](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#auto-application-creation)
+
+<div align="center"><b>Do not submit new applications for updating the public keys of a whitelisted miner<br> If you want to add boards please perform the outlined steps referenced in the list above.</b></div>
 
 ***
 
