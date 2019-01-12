@@ -25,8 +25,7 @@ Usage of the Skywire Whitelisting System is required to be eligible for testnet 
 We are happy to announce the new Skywire account system which will be used to upgrade the whitelisting & datemanagement procedures of the Skywire testnet.
 
 Previous data records were imported into the new system but you are advised to double check the data in the system. 
-Important note for people that had a DIY miner and an official miner in the old mikecrm system: you will only get 
-to keep one reward address in this new system. 
+Important note for people that had a DIY miner and an official miner in the old mikecrm system: you will only get to keep one reward address in this new system. 
 Please verify the imported Skycoin wallet address and change it if necessary.
 
 Everyone using the system must first create a user account. You can access the signup form by following [this link](https://auth.skycoin.net)
@@ -48,6 +47,13 @@ One last reminder for everyone to join the [Skywire PSA channel on telegram](htt
 </div>
 
 ## Account Creation
+<div align="center">
+<p>
+<em> Please enter your email address in lowercase letters. <br>
+Note: gmail.com email users are advised to remove any dots from the local part of their email addresses, i.e. example@gmail.com instead of ex.am.ple@gmail.com otherwise they'll be unable to login.</b>
+</em>
+</div>
+
 When you first access the system you have to create your user account. We imported any existing data submitted using the form on skycoin.net/whitelist in the database but the account creation must be done by yourself.
 
 <div align="center">
@@ -94,6 +100,12 @@ When you first access the system you have to create your user account. We import
 
 
 ### First Login
+<div align="center">
+<p>
+<em> Please enter your email address in lowercase letters. <br>
+Note: gmail.com email users are advised to remove any dots from the local part of their email addresses, i.e. example@gmail.com instead of ex.am.ple@gmail.com otherwise they'll be unable to login.</b>
+</em>
+</div>
 ![whitelisting_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_login_enter_data.png)
 **Enter your data used on 'Sign up'.**
 
