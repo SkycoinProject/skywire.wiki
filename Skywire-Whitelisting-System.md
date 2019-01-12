@@ -8,6 +8,7 @@
 * [Account Creation](#account-creation)
 * [First Login](#first-login)
 * [View Miners](#view-miners)
+* [Usage](#usage)
 * [Submit Applications](#submit-applications)
     - [Application DECLINED](#application-declined)
     - [Application DISABLED](#application-disabled)
