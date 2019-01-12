@@ -106,7 +106,9 @@ When you first access the system you have to create your user account. We import
 Note: gmail.com email users are advised to remove any dots from the local part of their email addresses, i.e. example@gmail.com instead of ex.am.ple@gmail.com otherwise they'll be unable to login.</b>
 </em>
 </div>
+
 ![whitelisting_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_login_enter_data.png)
+
 **Enter your data used on 'Sign up'.**
 
 ![whitelisting_login_filled](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system//whitelisting_login_filled.png)
@@ -139,7 +141,7 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 
 
 
-### View Miners
+### Usage - View Miners
 <div align="center">
     <p>
         <em>
