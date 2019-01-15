@@ -259,12 +259,12 @@ User accounts that had one of their applications `DISABLED` is still free to ope
 </p>
 </div>
 
-If you surpass the amount of whitelisted public keys associated with your miner by adjusting its public keys on the 'Miner overview' page, then it will automatically fill in the info for a new application with the additional public keys() and submit it for your. 
+If you surpass the amount of whitelisted public keys associated with your miner by adjusting its public keys on the 'Miner overview' page, then it will automatically fill in the info for a new application with the additional public key(s) and submit it for you. 
 
 <div align="center">
 <p>
     <b>
-    The automated application will submit the public key automatically. However, you do have to select new pictures that display the adjustments on your miner and submit the application manually once more. Simply delete the pictures if there are any in the list and select the new pictures to be submitted.
+    The automated application will submit the public key automatically. However, you do have to select new pictures that display the adjustments on your miner and update the application manually once more.
     </b>
 </p>
 </div>
