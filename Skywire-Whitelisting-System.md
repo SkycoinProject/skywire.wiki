@@ -289,6 +289,9 @@ The amount of whitelisted public keys associated with the miner is being surpass
 ![whitelisting_miner_amount_surpassed_automated_resubmission](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_amount_surpassed_automated_application.png)
 
 * **Automated application which has been submitted that includes the additional public key(s).**
+<div align="cener">
+<b>THIS IS WHERE YOU HAVE TO SELECT YOUR NEW PICTURES TO UPDATE THE APPLICATION!</b>
+</div>
 
 ![whitelisting_miner_amount_surpassed_automated_resubmission_approved](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_automated_application_approved.png)
 
