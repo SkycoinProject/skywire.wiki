@@ -256,17 +256,23 @@ As you can see the result is the IP of the node within the subnet of your Skymin
 
 ***
 
-### The language of the router is not changing
-
-If the language doesn't change immediately don't panic, numerous people experienced this. 
+### Resetting the router
+Several different issues may require you to reset the router. 
+An example would be if the language doesn't change immediately don't panic, numerous people experienced this. 
+<br>
 Try the following steps:
 * Refresh the page
 * Switch the language back and forth multiple times
 * Clean your browser cache
 * Try a different browser
 * Reset the router with the factory reset button
+<div align="center">
+<em>Keep in mind that resetting the router removes any port forwarding rules you put in place.</em>
+</div>
 
 ![reset_button](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/reset_button.png)
+
+
 
 ***
 
