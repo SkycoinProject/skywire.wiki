@@ -9,6 +9,9 @@ Please read the <a href="https://github.com/skycoin/skywire/blob/master/testnet_
 <br>
 Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Whitelisting System</a> to manager your data and submit new applications.
 </b>
+<br><br>
+<b>All official Skyminer owners are encouraged to read this guide:
+<a href="https://github.com/skycoin/skywire/wiki/Official-Skyminer-Welcoming"> Official Skyminer Welcoming</a></b>
 </p>
 </div>
 
