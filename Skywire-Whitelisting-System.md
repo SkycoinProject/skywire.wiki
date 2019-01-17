@@ -14,6 +14,7 @@
     - [Application DISABLED](#application-disabled)
     - [Auto-Application Creation](#auto-application-creation)
 * [Transfer Miner](#transfer-miner)
+* [Troubleshooting](#troubleshooting)
 
 <div align="center">
 <b>
@@ -310,3 +311,16 @@ If you login to your account and choose a miner in your miners list you'll see t
 
 * **You will see a popup which provides information about the consequences of this action.**
 
+***
+
+## Troubleshooting
+This section will include any common issues or hurdles people encountered.
+
+### Can't reset user's password user action token expired
+Please request a new password reset token by clicking on 'Forgot your password?' on the login page of the [auth.skycoin.net](https://auth.skycoin.net).
+
+Input your email address without any periods in the local part (localpart@globalpart).
+
+Check your inbox and assign a new password by following the link in the email you'll receive.
+
+Login to the [Skywire Whitelisting System](https://whitelist.skycoin.net) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
