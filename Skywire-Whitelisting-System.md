@@ -32,6 +32,10 @@ Please verify the imported Skycoin wallet address and change it if necessary.
 
 Everyone using the system must first create a user account. You can access the signup form by following [this link](https://auth.skycoin.net)
 
+Please note that there are two different websites you'll have to use:
+* [auth.skycoin.net](https://auth.skycoin.net) for account creation, confirmation & password change
+* [whitelist.skycoin.net](https://whitelist.skycoin.net) for accessing the Skywire Whitelisting System, i.e. your data
+
 Once you verified your account via email you can use the new system with all it's advantages:
 - you can change your Skycoin wallet address at will
 - you can change the public keys associated with a miner as it becomes necessary
@@ -57,6 +61,8 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 </div>
 
 When you first access the system you have to create your user account. We imported any existing data submitted using the form on skycoin.net/whitelist in the database but the account creation must be done by yourself.
+
+**Connect to [auth.skycoin.net](https://auth.skycoin.net):**
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_login.png"
@@ -108,6 +114,8 @@ When you first access the system you have to create your user account. We import
 Note: gmail.com email users are advised to remove any dots from the local part of their email addresses, i.e. example@gmail.com instead of ex.am.ple@gmail.com otherwise they'll be unable to login.</b>
 </em>
 </div>
+
+**Connect to [whitelist.skycoin.net](https://whitelist.skycoin.net):**
 
 ![whitelisting_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_login_enter_data.png)
 
