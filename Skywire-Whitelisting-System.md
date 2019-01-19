@@ -340,8 +340,8 @@ If you're logged into the system but cannot see your data except the option to c
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/menu_bar.png"
-     alt="The correct menu bar of the Skywire Whitelisting System at whitelist.skycoin.net"/>
+     alt="The correct menu bar of the Skywire Whitelisting System at whitelist.skycoin.net"/><br>
 <em>The correct menu bar of the Skywire Whitelisting System at <a href="https://whitelist.skycoin.net">whitelist.skycoin.net</a></em>
 </div> 
-
+<br>
 Please switch from [auth.skycoin.net](https://auth.skycoin.net) to [whitelist.skycoin.net](https://whitelist.skycoin.net) to login to the Skywire Whitelisting System. 
