@@ -24,7 +24,7 @@ Usage of the Skywire Whitelisting System is required to be eligible for testnet 
 
 ## Introduction
 
-We are happy to announce the new Skywire account system which will be used to upgrade the whitelisting & datemanagement procedures of the Skywire testnet.
+We are happy to announce the new Skywire account system which will be used to upgrade the whitelisting & data management procedures of the Skywire testnet.
 
 Previous data records were imported into the new system but you are advised to double check the data in the system. 
 Important note for people that had a DIY miner and an official miner in the old mikecrm system: you will only get to keep one reward address in this new system. 
