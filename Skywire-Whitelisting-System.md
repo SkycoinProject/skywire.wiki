@@ -344,4 +344,4 @@ If you're logged into the system but cannot see your data except the option to c
 <em>The correct menu bar of the Skywire Whitelisting System at <a href="https://whitelist.skycoin.net">whitelist.skycoin.net</a></em>
 </div> 
 <br>
-Please switch from [auth.skycoin.net](https://auth.skycoin.net) to [whitelist.skycoin.net](https://whitelist.skycoin.net) to login to the Skywire Whitelisting System. 
+Please switch from <a href="https://auth.skycoin.net">auth.skycoin.net</a> to <a href="https://whitelist.skycoin.net">whitelist.skycoin.net</a> to login to the Skywire Whitelisting System. 
