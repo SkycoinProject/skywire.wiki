@@ -161,6 +161,8 @@ Note: gmail.com email users are advised to remove any dots from the local part o
     </p>
 </div>
 
+**Connect to [whitelist.skycoin.net](https://whitelist.skycoin.net) and login.**
+
 **To view your accepted and whitelisted devices please click on 'Miners'.**
 
 ![whitelisting_miners](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miners.png)
@@ -332,3 +334,14 @@ Input your email address without any periods in the local part (localpart@global
 Check your inbox and assign a new password by following the link in the email you'll receive.
 
 Login to the [Skywire Whitelisting System](https://whitelist.skycoin.net) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
+
+### "I cannot see any data in the system"
+If you're logged into the system but cannot see your data except the option to change your password you're logged into _the wrong system_.
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/menu_bar.png"
+     alt="The correct menu bar of the Skywire Whitelisting System at whitelist.skycoin.net"/>
+<em>The correct menu bar of the Skywire Whitelisting System at <a href="https://whitelist.skycoin.net">whitelist.skycoin.net</a></em>
+</div> 
+
+Please switch from [auth.skycoin.net](https://auth.skycoin.net) to [whitelist.skycoin.net](https://whitelist.skycoin.net) to login to the Skywire Whitelisting System. 
