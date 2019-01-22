@@ -112,6 +112,8 @@ cd $GOPATH/bin
 ./sshs -node-address :5000 > /dev/null 2>&1 & echo $! > sshs.pid
 ``` 
 
+
+
 ### Network 
 
 * get local IP: `hostname -I`
@@ -143,6 +145,44 @@ Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-
 * Keyword search to search for files/directories: `sudo find / -iname name_of_the_file_or_folder`
 * Simple listing of directory's content: `ls`
 * List hidden files too (they start with .filename): `ls -a`
+
+### Miner Transfer Preparation
+<div align="center">
+<i>How to delete the public keys in case of an ownership transfer of a Skyminer.</i>
+</div>
+<br/>
+If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System](https://whitelist.skycoin.net). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#transfer-miner).
+
+The keys.json files which contains the Public Key for the node and/or App Keys are in a hidden directory called `.skywire`.
+
+The exact location of this folder will vary between official Skyminers and DIY Skyminers, and may also vary depending on which guide was followed during setup.  If you are not sure where the `.skywire` directory is located, you can easily find it with the command:
+
+```
+sudo find / -name .skywire
+```
+
+This will display the pathname of the directory.  Possible locations could be:
+```
+/root/.skywire
+/usr/local/skywire/go/bin/.skywire
+/home/pi/.skywire
+```
+You can safely delete the entire `.skywire` directory, this will remove all keys, and the next time the Skywire software starts it will generate new keys.  Use the `rm -r` command along with the full pathname.
+Example commands matching the locations from above:
+
+<div align="center">
+<strong>On a manager node, this will also delete the saved password for the web interface and restore it to the default 1234.
+</strong>
+</div>
+<br/>
+
+```
+rm -r /root/.skywire
+rm -r /usr/local/skywire/go/bin/.skywire
+rm -r /home/pi/.skywire
+```
+
+
 
 ### Scan Network 
 If you need to scan your network for running boards you may use the Zenmap software which provides a GUI for the Nmap tool. Zenmap is available for all major operating systems
