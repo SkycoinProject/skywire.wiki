@@ -293,7 +293,7 @@ The amount of whitelisted public keys associated with the miner is being surpass
 * **This is the version of the miner that remains active & ready to receive rewards. There's no information being displayed about the submission to add another public key to this miner.**
 * **The additional public key(s) are added to a `PENDING` application which is displayed below.**
 
-![whitelisting_miner_amount_surpassed_popup](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_overview_transfer_popup.png)
+![whitelisting_miner_amount_surpassed_popup](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_amount_surpassed_popup.png)
 
 * Warning about the action you are about to perform. **Read this thouroughly.**
 
