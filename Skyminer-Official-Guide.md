@@ -23,8 +23,9 @@
 </div> 
 <br>
 Building, operating and maintaining a Skyminer will demand a certain amount of your time and dedication. Our dedicated team of software and hardware engineers are on hand to support you through this process.
+
 The support team can be contacted by:
-* Joining the _exclusive official miner channel_.  Details of this can be found in your Skyminer welcome email.
+* Joining the _exclusive official miner channel_. Details of this can be found in your Skyminer welcome email.
 * Using the [support form](https://store.skycoin.net/pages/support)
 
 <br>
