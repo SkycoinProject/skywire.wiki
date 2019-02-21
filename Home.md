@@ -11,7 +11,7 @@ Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-Sy
 </b>
 <br><br>
 <b>All official Skyminer owners are encouraged to read this guide:
-<a href="https://github.com/skycoin/skywire/wiki/Official-Skyminer-Welcoming"> Official Skyminer Welcoming</a></b>
+<a href="https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide"> Official Skyminer Guide</a></b>
 </p>
 </div>
 
