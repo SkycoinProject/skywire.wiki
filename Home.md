@@ -34,6 +34,7 @@ Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-Sy
 * [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
 
 #### Enhancements:
+* [Single Board Computer WiFi Hotspot](https://github.com/skycoin/skywire/wiki/Single-Board-Computer-WiFi-Hotspot)
 * [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
