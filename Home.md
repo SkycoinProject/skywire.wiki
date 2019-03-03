@@ -20,6 +20,7 @@ Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-Sy
 #### Installation, Setup and Backup:
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
+* [Official Skyminer - Wiring](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring)
 * [Backup your public keys](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys))
 * [Skywire Rasberry Pi installation guide](https://github.com/BigOokie/SkiPi/blob/master/README.md)
 * [Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service)
