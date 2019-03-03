@@ -60,6 +60,9 @@ Depending on previous experience your Skyminer can take anywhere from 2-6 hours 
 </div>
 You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_1.pdf"> this link</a> or at <a href="skycoin.net/downloads">skycoin.net/downloads</a>
 
+#### Visual Information
+* Please check out [this guide](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring) if you need pictures of the wiring aspects. 
+* Please check out [the official Skyminer assembly video](https://www.youtube.com/watch?v=22ytucw2A4k).
 ***
 
 ## Software
