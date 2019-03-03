@@ -52,7 +52,7 @@ Take time to consider situations that may be dangerous or cause damage:
 
 ## Power Switching Unit
 The power switching unit is also being called as 'PSU'.
-* Page 27 in the PDF (Page 28 search function)
+* Page 27 in the assembly manual PDF (Page 28 search function)
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/wiring/IMG_7852.JPG"
      alt="PSU wiring" /><br>
@@ -65,6 +65,7 @@ The power switching unit is also being called as 'PSU'.
 </div>
 
 ## Inlet Power Module Fuse Switch
+* Page 27 in the assembly manual PDF (Page 28 search function)
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/wiring/IMG_7855.JPG"
      alt="Inlet Power Module Fuse Switch Wiring" /><br>
