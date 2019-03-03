@@ -369,7 +369,7 @@ Please power cycle the SBC and enjoy your new WiFi hotspot!
 
 ### Bonus
 
-If you care about the RF spectrum usage and good links, you can move the WiFi channel by changing the [channel=6] option.
+If you care about the RF spectrum usage and good links, you can move the WiFi channel by editing the [channel=6].
 
 Some curious ones may spot also the option of the WiFi network type `hw_mode=g`. If your device supports other modes you can play with that, for example the 5GHz WiFi (802.11a). You can switch the hw_mode to `hw_mode=a` to enable 5GHz, or force mode 802.11b for old devices via `hw_mode=b`.
 
