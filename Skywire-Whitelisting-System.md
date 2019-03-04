@@ -180,7 +180,7 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 
 #### This is the overview of the whitelisted DIY miner.
 * View the pictures associated with the miner.
-* **Check out the uptime of your nodes!**
+* **Check out the uptime of your nodes!** (*Uptime is being updated approximately every 5 minutes*)
 * View and update the associated public keys with the miner.
 * If you want to add more boards to your miner, your miner will automatically resubmit itself as described in this section. Attention!
 
