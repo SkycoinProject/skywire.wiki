@@ -27,6 +27,7 @@ You can contact the team by:
 * [Safety Precautions](#safety-precautions)
 * [Power Switching Unit](#power-switching-unit)
 * [Inlet Power Module Fuse Switch](#inlet-power-module-fuse-switch)
+* [Individual Power Switches](#individual-power-switches)
 
 ## Safety Precautions
 It’s important that you assemble and operate this product and all components in strict accordance with the instructions in this manual.
@@ -71,4 +72,13 @@ The power switching unit is also being called as 'PSU'.
      alt="Inlet Power Module Fuse Switch Wiring" /><br>
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/wiring/IMG_7856.JPG"
      alt="Inlet Power Module Fuse Switch Wiring" /><br>
+</div>
+
+## Individual Power Switches
+* Page 17 in the assembly manual PDF (Page 18 search function)
+<div align="center">
+<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/wiring/IMG_8075.JPG"
+     alt="Individual Power Switches" /><br>
+<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/wiring/IMG_8076.JPG"
+     alt="Individual Power Switches" /><br>
 </div>
