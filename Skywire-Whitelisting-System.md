@@ -192,6 +192,7 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_overview_detail.png"
      alt="Miner overview detailed view" />
 </div>
+
 * Review your current uptime
 * Update whitelisted miners using the miner overview page
     * Update associated public keys
