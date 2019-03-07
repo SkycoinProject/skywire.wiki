@@ -187,6 +187,12 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 <div align="center"><b>Read up thouroughly in the Auto-Application Creation section before surpassing the amount of whitelisted boards.</b></div>
 
 ### Usage
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_overview_detail.png"
+     alt="Miner overview detailed view" />
+</div>
+* Review your current uptime
 * Update whitelisted miners using the miner overview page
     * Update associated public keys
     * Add more boards by performing the steps outlined in the [Auto Application Creation](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#auto-application-creation)
