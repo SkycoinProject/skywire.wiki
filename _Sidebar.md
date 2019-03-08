@@ -34,4 +34,5 @@
 ### Mainnet
 
 * [Architecture](https://github.com/skycoin/skywire/wiki/Architecture)
+* [Service API documentation](https://github.com/skycoin/skywire/wiki/Service-API-documentation)
 * [Glossary](https://github.com/skycoin/skywire/wiki/Skywire-Glossary)
