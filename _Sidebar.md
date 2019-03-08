@@ -38,6 +38,7 @@
 * [Transports](https://github.com/skycoin/skywire/wiki/Transports)
 * [Messaging System](https://github.com/skycoin/skywire/wiki/Messaging-System)
 * [Packets](https://github.com/skycoin/skywire/wiki/Packets)
+* [Transport Discovery](https://github.com/skycoin/skywire/wiki/Transport-Discovery)
 * [Application API documentation](https://github.com/skycoin/skywire/wiki/Node-Application-API-documentation)
 * [Service API documentation](https://github.com/skycoin/skywire/wiki/Service-API-documentation)
 * [Glossary](https://github.com/skycoin/skywire/wiki/Skywire-Glossary)
