@@ -30,3 +30,7 @@
 
 #### [Other](https://github.com/skycoin/skywire/wiki#other)
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki#other)
+
+### [Mainnet]
+
+* [Glossary] (https://github.com/skycoin/skywire/wiki/Skywire-Glossary)
