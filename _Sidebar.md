@@ -33,4 +33,5 @@
 
 ### Mainnet
 
+* [Architecture](https://github.com/skycoin/skywire/wiki/Architecture)
 * [Glossary](https://github.com/skycoin/skywire/wiki/Skywire-Glossary)
