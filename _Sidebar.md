@@ -44,3 +44,4 @@
 * [Application API documentation](https://github.com/skycoin/skywire/wiki/Node-Application-API-documentation)
 * [Service API documentation](https://github.com/skycoin/skywire/wiki/Service-API-documentation)
 * [Glossary](https://github.com/skycoin/skywire/wiki/Skywire-Glossary)
+* [Mainnet Migration](https://github.com/skycoin/skywire/wiki/Mainnet-Migration)
