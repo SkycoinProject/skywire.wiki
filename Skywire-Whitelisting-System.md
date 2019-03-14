@@ -197,6 +197,7 @@ Note: gmail.com email users are advised to remove any dots from the local part o
 * Update whitelisted miners using the miner overview page
     * Update associated public keys
     * Add more boards by performing the steps outlined in the [Auto Application Creation](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#auto-application-creation)
+* Visit the 'Account Info' page to change your Skycoin wallet address
 
 <div align="center"><b>Do not submit new applications for updating the public keys of a whitelisted miner<br> If you want to add boards please perform the outlined steps referenced in the list above.</b></div>
 
