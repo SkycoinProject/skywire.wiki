@@ -56,10 +56,6 @@ The Routing Table is a key-value store that determines the action to be performe
 
 Using the Routing ID (from the Packet) as the key, a Skywire Node can obtain either the next transport that the packet is to be sent over (and the new Routing ID) or whether the packet is to be consumed by the node itself.
 
-**Stream:**
-
-A stream represents a bi-directional line of communication between two Skywire Apps. A stream can use multiple Routes to establish itself.
-
 **Loop:**
 
 A loop is a set of two routes that connect two applications running on different Skywire nodes. It comprises a forward (A-B) and a return (B-A) route. 
