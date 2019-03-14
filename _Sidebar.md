@@ -31,7 +31,7 @@
 #### [Other](https://github.com/skycoin/skywire/wiki#other)
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki#other)
 
-### Mainnet
+### [Mainnet](https://github.com/skycoin/skywire/wiki#mainnet)
 
 * [Architecture](https://github.com/skycoin/skywire/wiki/Architecture)
 * [Node](https://github.com/skycoin/skywire/wiki/Node)
