@@ -90,8 +90,11 @@ Once that is done, you're finished. Obviously, this is a tedious process so we m
 # Convenience
 The total process of manually verifying the connection of your public keys takes a lot of time and gets annoying really quick. The following options provide you with a more convenient way to assure that your nodes are still online & connected to the discovery server.
 
+## Skywire Whitelisting System
+Please login to the Skywire Whitelisting System to [review your current uptime](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#usage). We are using these uptime measurements to calculate your monthly uptime data.
+
 ## Skywirenc.com
-This website (https://skywirenc.com) provides you the option to check up on your nodes by bookmarking it after pasting your public keys without much effort. The following example has been made with just one (1) public key but it is possible to do it with as many keys as you want.
+This third party (!) website (https://skywirenc.com) provides you the option to check up on your nodes by bookmarking it after pasting your public keys without much effort. The following example has been made with just one (1) public key but it is possible to do it with as many keys as you want.
 
 Initially, skywirenc.com looks like this: 
 ![node_checker_blank.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_checker_blank.png)
