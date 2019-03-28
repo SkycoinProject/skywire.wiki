@@ -55,3 +55,5 @@ The following is a summary of all the *Transport Discovery* endpoints.
 - `GET /transports/edge:<public-key>`
 - `POST /transports`
 - `POST /statuses`
+
+Further documentation of the endpoints is available [here](https://github.com/skycoin/skywire/wiki/Service-API-documentation#Transport-Discovery).
