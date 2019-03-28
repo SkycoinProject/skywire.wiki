@@ -29,3 +29,5 @@ There is one endpoint:
 ```
 GET/Routes
 ```
+
+Further documentation on the endpoint can be inspected [here](https://github.com/skycoin/skywire/wiki/Service-API-documentation#route-finder).
