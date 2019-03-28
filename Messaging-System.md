@@ -59,7 +59,7 @@ There are three endpoints:
 - ```Post Entry```
 - ```Get Available Servers```
 
-Further documentation can be found [here](https://github.com/skycoin/skywire/wiki/Service-API-documentation#messaging-discovery)
+Further documentation can be found [here](https://github.com/skycoin/skywire/wiki/Service-API-documentation#messaging-discovery).
 
 ## Messaging Link
 
