@@ -5,6 +5,8 @@
 
 *This guide assumes that you have read and understood the readme.md, downloaded the official images or installed Skywire from source and do every step exactly the way it is described. Misconduct will lead to inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images as well as the router of the skyminer are using the 192.168.0.0/24 subnet.*
 
+<div align="center"><em><strong>ATTENTION: </strong>Recent information indicates that this guide does not work when using a cellphone hotspot to connect to the Skyminer. Further investigations are necessary.</em></div>
+
 #### Table of Contents
 * [Introduction](#introduction)
 * [Requirements](#requirements-in-hardware--software)
