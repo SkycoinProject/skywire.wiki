@@ -53,7 +53,13 @@ An entry within the *Messaging Discovery* can either represent a *Messaging Serv
 
 ### Endpoints
 
-Only 3 endpoints need to be defined; Get Entry, Post Entry, and Get Available Servers.
+There are three endpoints: 
+
+- ```Get Entry```
+- ```Post Entry```
+- ```Get Available Servers```
+
+Further documentation can be found [here](https://github.com/skycoin/skywire/wiki/Service-API-documentation#messaging-discovery)
 
 ## Messaging Link
 
