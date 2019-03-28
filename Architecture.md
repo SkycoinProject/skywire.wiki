@@ -1,4 +1,4 @@
-
+This entry elaborates on the high-level architecture of Skywire. Since we use certain networking terms idiosyncratically, please check out the [Glossary](https://github.com/skycoin/skywire/wiki/Skywire-Glossary) as well.
 
 ## Architecture 
 
