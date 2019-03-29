@@ -37,13 +37,15 @@ Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-Sy
 
 #### Enhancements:
 * [Single Board Computer WiFi Hotspot](https://github.com/skycoin/skywire/wiki/Single-Board-Computer-WiFi-Hotspot)
-* [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
+* [HTTP Proxy Service with Skywire VPN](https://github.com/skycoin/skywire/wiki/HTTP-Proxy-Service-with-Skywire-VPN)
+* [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
+* [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
+* [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
-* [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
-* [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
-* [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
+
+* [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 
 #### Other:
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki/Cheatsheet)
