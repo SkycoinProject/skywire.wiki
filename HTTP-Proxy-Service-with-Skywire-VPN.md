@@ -178,7 +178,7 @@ Install the following onto a server running CentOS 7 (or another Linux system) w
 	</li>
 	<br>
 	<li>
-		Test the implementation by opening Firefox on a client machine and configuring the network settings to use an HTTP proxy. Enter IP address of the server that is running Squid, and use port <code>3218</code> or any other configured port.
+		Test the implementation by opening Firefox on a client machine and configuring the network settings to use an HTTP proxy. Enter IP address of the server that is running Squid, and use port <code>XXX</code> or any other configured port (3214 - 3218).
 		<div align="center">
 		<br>
 			<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/http_proxy_service_skywire_vpn/firefox-proxy.jpg" 
