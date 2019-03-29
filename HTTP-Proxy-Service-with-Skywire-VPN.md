@@ -3,7 +3,7 @@
 <div align="center">
 <em>
 <br>
-Disclaimer: This implementation is experimental and may pose security risks since ports are open publically past the firewall. It’s important to add usernames and passwords to the <code>squid.conf</code> file so that if a client machine is compromised, the server is still safe from an attack. Additional security measures include running the CentOS system in virtual machine for increased isolation if there is a security breach.
+Disclaimer: This implementation is experimental and may pose security risks since ports are open publically past the firewall. It’s important to add usernames and passwords to the <code>squid.conf</code> file so that in case a client machine is compromised, the server is still safe from an attack. Additional security measures include running the CentOS system in a virtual machine for increased isolation in case of a security breach.
 <br>
 <br>
 </em>
@@ -23,13 +23,13 @@ Disclaimer: This implementation is experimental and may pose security risks sinc
 ***
 
 ### Introduction 
-The following guide was created by Alex ([@alexskyfleet](https://t.me/alexskyfleet)) and edited by [Paperstream](https://t.me/paperstream). It details the procedure on how to set up a remote server that takes connections to open ports and redirects them through a Skywire proxy. 
+The following guide was created by Alex ([@alexskyfleet](https://t.me/alexskyfleet)) and edited by [@Paperstream](https://t.me/paperstream). It details the procedure on how to set up a remote server that takes connections to open ports and redirects them through a Skywire proxy. 
 
-This service can be used as a communication hub between machines for distributed computing or other decentralized systems. The setup was tested on a remote server running CentOS 7 with Skywire VPN configured using Docker. Connections to the server were forwarded by the caching proxy Squid to the corresponding Skywire node. Futhermore, since Skywire VPN is inherently a+ SOCK5 protocol, polipo was used to map nodes to localhost for HTTP compatibility.
+This service can be used as a communication hub between machines for distributed computing or other decentralized systems. The setup was tested on a remote server running CentOS 7 with Skywire VPN configured using Docker. Connections to the server were forwarded by the caching proxy Squid to the corresponding Skywire node. Furthermore, since Skywire VPN is inherently a SOCK5 protocol, Polipo was used to map nodes to localhost for HTTP compatibility.
 
 ### Requirements
 
-Install the following onto a server running CentOS 7 (or other Linux based system) with the GNOME desktop installed. Installing Skywire is optional, since Docker pulls readymade Skywire images.
+Install the following onto a server running CentOS 7 (or another Linux system) with the GNOME desktop environment installed. Installing Skywire is optional, since Docker pulls readymade Skywire images.
 
 * [Skywire VPN](https://github.com/skycoin/skywire)
 * [Docker](https://docs.docker.com/install/linux/docker-ce/centos/)
@@ -44,11 +44,11 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 
 <ol>
 	<li>
-		Access the CentOS server with SSH using a program such as <a href="https://www.putty.org/">PuTTY</a> or <a href="https://mobaxterm.mobatek.net/">MobaXterm</a>
+		Access the CentOS server with SSH using a program such as <a href="https://www.putty.org/">PuTTY</a> or <a href="https://mobaxterm.mobatek.net/">MobaXterm</a> or your regular terminal if you're using Linux/Mac.
 	</li>
 	<br>
 	<li>
-		The server will be connected to the Skywire network by launching Skywire nodes in Docker containers using the tool <code>docker-compose</code>. First create a file named <code>docker-compose.yml</code> and see the Appendix for its implementation.
+		The server will be connected to the Skywire network by launching Skywire nodes in Docker containers using the tool <code>docker-compose</code>. First, create a file named <code>docker-compose.yml</code> and see the Appendix for its implementation.
 	</li>
 	<br>
 	<li>
@@ -59,7 +59,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Now access the CentOS server with RDP using the program <code>Remote Desktop Connection</code> which is native to Windows. This may require configuring the software package XRDP onto the server. See the Appendix for more details.
+		Now access the CentOS server via RDP using the program <code>Remote Desktop Connection</code> which is native to Windows. This may require installing the software package XRDP onto the server. See the Appendix for further details.
 		<div align="center">
 		<br>
 			<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/http_proxy_service_skywire_vpn/rdp-image.jpg" 
@@ -70,7 +70,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		On the server go to the webpage located on <code>localhost:8000</code> with the Firefox browser. The Skywire manager node interface will display:
+		On the server, please go to the webpage located on <code>localhost:8000</code> using the Firefox browser. The Skywire manager node interface will appear:
 		<div align="center">
 		<br>
 			<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/http_proxy_service_skywire_vpn/manager-image.jpg" 
@@ -81,10 +81,10 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Since this is a new manager node, input  “1234” as the entry password and when promoted enter a new password for the manager.
+		Since this is a new manager node, input  “1234” as the default login password. You will be prompted to enter a new password for the manager immediately afterward.
 	</li>
 	<li>
-		Access each node through the manager interface and connect them to other nodes in the network so that they can communicate with one another and forward traffic.
+		Access each node through the manager interface and connect them to other nodes in the Skywire network so that they can communicate with one another and forward traffic.
 		<div align="center">
 		<br>
 			<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/http_proxy_service_skywire_vpn/node-interface.jpg" 
@@ -113,7 +113,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Map the Docker containers to a port in localhost using polipo. This way the Skywire nodes can be accessed using HTTP.<br> 
+		Map the Docker containers to a port in localhost using Polipo. This way the Skywire nodes can be accessed using HTTP.<br> 
 		Execute the following commands:
 		<ul>
 			<li><code>polipo socksParentProxy="172.22.0.7:9443" proxyPort=30001 proxyAddress="127.0.0.1" &</code></li>
@@ -137,7 +137,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-			Fill in the IP addresses of client machines that will access the server in the line:<br>
+			Fill in the IP addresses of the client machines that will access the server in the line:<br>
 			<ul>
 				<li>
 					<code>acl myclients src IP_ADDRESS/24</code><br>
@@ -147,7 +147,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		For each new Skywire node or connection, extend the configuration file as follows where <code>XXX</code> is the port mapped by polipo (<em>30001-30005</em>) and <code>YYY</code> is the port used by Squid to take in connections (<em>3124-3128</em>):
+		For each new Skywire node or connection, extend the configuration file as follows where <code>XXX</code> is the port mapped by Polipo (<em>30001-30005</em>) and <code>YYY</code> is the port used by Squid to take in connections (<em>3124-3128</em>):
 		<br>
 		<ul>
 			<li><code>acl  port_YYY_acl myportname port_YYY</code></li>
@@ -161,7 +161,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Start the Squid service and check it’s status using:
+		Start the Squid service and check its status using:
 		<ul>
 			<li><code>systemctl start squid</code></li>
 			<li><code>systemctl enable squid</code></li>
@@ -170,7 +170,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Add a exlusion to port <code>XXX</code> in the firewall with the following commands so that external machines can connect through it:
+		Add an exclusion to port <code>XXX</code> in the firewall with the following commands. This enables external machines to establish connections:
 		<ul>
 			<li><code>sudo firewall-cmd --permanent --zone=public --add-port=XXX/tcp</code></li>
 			<li><code>sudo firewall-cmd --reload</code></li>
@@ -178,7 +178,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Test the implementation by opening Firefox on a client machine and configuring the network settings to use an HTTP proxy. Write in the IP address of the server running Squid, and use port <code>XXX</code> or any other configured port.
+		Test the implementation by opening Firefox on a client machine and configuring the network settings to use an HTTP proxy. Enter IP address of the server that is running Squid, and use port <code>3218</code> or any other configured port.
 		<div align="center">
 		<br>
 			<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/http_proxy_service_skywire_vpn/firefox-proxy.jpg" 
@@ -208,7 +208,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Install the XRDP package and start it as a service using:
+		Install the XRDP package and start it as a systemd service using:
 		<ul>
 			<li><code>sudo yum -y install xrdp tigervnc-server</code></li>
 			<li><code>sudo systemctl enable xrdp</code></li>
@@ -233,7 +233,7 @@ Install the following onto a server running CentOS 7 (or other Linux based syste
 	</li>
 	<br>
 	<li>
-		Edit the <code>xrdp.ini</code> file as follows if RDP is being done from a Windows machine:
+		Edit the <code>xrdp.ini</code> file as follows if the RDP connection is established from a Windows machine:
 		<ul>
 			<li><code>vi /etx/xrdp/xrdp.ini</code></li>
 		</ul>
