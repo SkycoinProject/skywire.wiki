@@ -46,17 +46,17 @@ The prepared images are yet to be updated and therefore come with the old user i
 First, you need to download the [images](https://github.com/skycoin/skywire#ip-presetted-system-images), 
 make sure to get all 8 images, each image is prepared to run on a separate orange pi prime.
 
-Unzip the files to .tar files, then unzip them again into folders. 
-Unzip one image at a time and rename them to display the node they are representing. By default each images is called ```OrangePiH5_Prime.img``` and you are advised to rename them to ```manager.img```, ```node1.img```,```node2.img``` ,```node3.img``` ,```node4.img``` ,```node5.img``` ,```node6.img``` ,```node7.img``` .
+* Unzip the downloaded '<em>tar.gz</em>' files, you'll end up with '<em>.img</em>' file.<br>
+* Unzip one image at a time and rename them (!) to display the node they are representing. By default each images is called ```OrangePiH5_Prime.img``` and you are advised to rename them to ```manager.img```, ```node1.img```,```node2.img``` ,```node3.img``` ,```node4.img``` ,```node5.img``` ,```node6.img``` ,```node7.img``` .
 
-Download [Etcher](https://etcher.io ), it's an image flashing tool.
-Run Etcher as administrator, then choose the image file in the Manager folder while the Micro SD disk is connected, and click ‘Flash’.
+Download [balenaEtcher](https://www.balena.io/etcher/). BalenaEtcher is cross platform image flashing software that does all the hard work for you.
+Run balenaEtcher as administrator and select the manager image file while the Micro SD disk is inserted into your computer (you need a micro SD card reader/SD card reader + micro SD to SD card adapter) and click on ‘Flash’.
 
-After flashing successfully, eject the Micro SD and insert it into an Orange Pi 
-in Skyminer.
+After flashing ended successfully, please eject the Micro SD and insert it into an Orange Pi Prime
+in Skyminer. 
+<div align="center"><em>Note down which Orange Pi Prime runs which image, this will come in handy in case you'll encounter issues.</em></div>
 
-Repeat this procedure until all the 8 images are flashed into 8 different Micro 
-SD cards.
+Repeat this procedure until all of the 8 images are flashed and inserted into the 8 Orange Pi Primes.
 
 ***
 
