@@ -36,7 +36,7 @@ otherwise, the Micro SD cards need to be flashed again with the images.
 # Setup 
 This section covers the installation of Skywire using the prepared images or installing it from source. 
 
-**Do not forget to submit your application using the new [Skywire Whitelisting System](https://whitelist.skycoin.net/). Follow [this guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System) if you need any help using it.
+<div align="center"><strong>Do not forget to submit your application using the new <a href="https://whitelist.skycoin.net/">Skywire Whitelisting System</a>.<br> Follow <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System">this guide</a> if you need any help using it.</strong></div>
 
 ## Prepared Images 
 
