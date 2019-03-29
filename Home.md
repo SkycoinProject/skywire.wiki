@@ -44,7 +44,6 @@ Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-Sy
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
-
 * [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 
 #### Other:
