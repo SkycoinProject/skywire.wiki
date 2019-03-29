@@ -20,13 +20,14 @@
 
 ### [Enhancements](https://github.com/skycoin/skywire/wiki#enhancements)
 * [Single Board Computer WiFi Hotspot](https://github.com/skycoin/skywire/wiki/Single-Board-Computer-WiFi-Hotspot)
+* [HTTP Proxy Service with Skywire VPN](https://github.com/skycoin/skywire/wiki/HTTP-Proxy-Service-with-Skywire-VPN)
+* [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
 * [Tunnel exit node traffic through VPN](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection)
-* [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
+* [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
-* [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
-* [Setting Up Multiple Virtual Machines with Skywire VPN](https://github.com/skycoin/skywire/wiki/Setting-Up-Multiple-Virtual-Machines-with-Skywire-VPN)
+* [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 
 #### [Other](https://github.com/skycoin/skywire/wiki#other)
 * [Cheatsheet](https://github.com/skycoin/skywire/wiki#other)
