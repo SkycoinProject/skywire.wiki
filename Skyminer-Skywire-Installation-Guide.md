@@ -9,6 +9,9 @@
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Setup](#setup)
+    - [Old User Interface](#old-user-interface)
+    - [New User Interface](#new-user-interface)
+    - [Installation From Source](#installation-from-source)
 * [Usage](#usage)
 * [Troubleshooting](#troubleshooting)
 
@@ -82,7 +85,7 @@ Now you can unplug the Ethernet cable of a non-manager node (orange pi prime wit
 
 ***
 
-### Old User Interface (UI)
+### Old User Interface
 Open a new browser tab and visit ```192.168.0.2:8000```. The Skywire manager web interface will appear:
 
 ![manager_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/manager_login.png)
@@ -114,7 +117,7 @@ Next, you can upgrade your images to include the new manager user interface by [
 
 ***
 
-### New User Interface (UI)
+### New User Interface 
 *This section covers the new manager UI. The prepared images right now do not include this UI since they need to be updated.*
 
 Open a new browser tab and visit ```192.168.0.2:8000```. The Skywire manager web interface will appear:
@@ -161,9 +164,9 @@ sudo apt-get install -y curl git mercurial make binutils gcc bzr bison libgmp3-d
 Download the respective Golang (Go) version matching your CPU, the following commands are for 64-bit ARM architectures:
 ```
 cd ~
-curl -sS https://dl.google.com/go/go1.11.linux-arm64.tar.gz > go$1.11.linux-arm64.tar.gz
-tar xvf go1.11.linux-arm64.tar.gz
-rm go1.11.linux-arm64.tar.gz
+curl -sS https://dl.google.com/go/go1.12.linux-arm64.tar.gz > go$1.12.linux-arm64.tar.gz
+tar xvf go1.12.linux-arm64.tar.gz
+rm go1.12.linux-arm64.tar.gz
 ```
 then install Go, create symbolic links and create Go directories:
 ```
