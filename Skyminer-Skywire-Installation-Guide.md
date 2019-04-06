@@ -109,6 +109,9 @@ Additional to that you should look for your keys on the [discovery website](http
 
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
 
+Continue with updating Debian 8 to 9 by [performing these instructions](https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch).
+Next, you can upgrade your images to include the new manager user interface by [executing the one time upgrade script](https://github.com/skycoin/skywire/tree/master/static/script/upgrade).
+
 ***
 
 ### New User Interface (UI)
