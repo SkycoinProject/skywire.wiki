@@ -484,7 +484,7 @@ Exit the SSH connection by typing ```exit``` and proceed with the next pi (*192.
 You can check if the VPN connection is working by opening a terminal on the pi you want to check. 
 Then type
 
-```curl v4.ifconfig.co```
+```curl https://ipinfo.io/ip```
 
 this will return the public IP address of your VPN service.
 
