@@ -53,14 +53,8 @@ One last reminder for everyone to join the [Skywire PSA channel on telegram](htt
 </div>
 
 ## Account Creation
-<div align="center">
-<p>
-<em> Please enter your email address in lowercase letters. <br>
-Note: gmail.com email users are advised to remove any dots from the local part of their email addresses, i.e. example@gmail.com instead of ex.am.ple@gmail.com otherwise they'll be unable to login.</b>
-</em>
-</div>
 
-When you first access the system you have to create your user account. We imported any existing data submitted using the form on skycoin.net/whitelist in the database but the account creation must be done by yourself.
+When you first access the system you have to create a user account. We imported any existing data submitted using the form on skycoin.net/whitelist in the database but the account creation must be done by yourself.
 
 **Connect to [auth.skycoin.net](https://auth.skycoin.net):**
 
