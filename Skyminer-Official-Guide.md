@@ -68,9 +68,11 @@ You can find a comprehensive assembly manual by following <a href="https://downl
 ## Software
 Depending on your experience / technical know-how you can:
 * Use the [prepared images](https://github.com/skycoin/skywire#download-system-images)
-    * Please note, the official images will be updated when mainnet launches. Until then please use the 
+    * You need to [upgrade the OS](https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch) of the prepared images    
+    * Please note that we currently working on our custom images called '[Skybian](https://github.com/skycoin/skybian)' that will be used along with our custom flashing tool '[Skyflash](https://github.com/skycoin/skyflash/tree/develop)'. Until they are ready, please use the 
       [one time upgrade script](https://github.com/skycoin/skywire/tree/master/static/script/upgrade) to
       get to the new Skywire user interface (UI).
+    
 * Install Skywire from [source](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#installation-from-source). This option requires previous technical experience but will give you a better understanding of how your official Skyminer is configured.
 
 The [software installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide) will help you to perform either of the two steps. 
