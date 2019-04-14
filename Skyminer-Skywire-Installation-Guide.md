@@ -44,7 +44,7 @@ This section covers the installation of Skywire using the prepared images or ins
 ## Prepared Images 
 
 ### Using The Prepared Images (Old UI)
-The prepared images are yet to be updated and therefore come with the old user interface. The update script will be released very soon until then you are advised to install Skywire from source if you want to work with the new user interface right from the start.
+The prepared images are yet to be updated and therefore come with the old user interface. You may use this [upgrade script](https://github.com/skycoin/skywire/tree/master/static/script/upgrade) to update the prepared images or install Skywire from source if you want to work with the new user interface right from the start.
 
 First, you need to download the [images](https://github.com/skycoin/skywire#ip-presetted-system-images), 
 make sure to get all 8 images, each image is prepared to run on a separate orange pi prime.
