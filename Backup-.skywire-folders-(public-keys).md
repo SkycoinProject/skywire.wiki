@@ -298,7 +298,7 @@ backup_folder="backup_$(date +%Y_%m_%d-%H:%M:%S)";
 mkdir $backup_folder
 
 #backup .skywire folder of the manager
-cp -r /home/pi/go/bin/.skywire manager_backup
+#cp -r /home/pi/go/bin/.skywire manager_backup
 cp -r /home/pi/go/bin/.skywire /home/pi/$backup_folder/192.168.0.2
 
 #backup .skywire folder of the secondary pi's
