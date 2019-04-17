@@ -329,7 +329,10 @@ The amount of whitelisted public keys associated with the miner is being surpass
 ***
 
 ## Transfer Miner
-If you login to your account and choose a miner in your miners list you'll see the option to *TRANSFER* the miner. 
+If you login to your account and choose a miner in your miners list you'll see the option to *TRANSFER* the miner. The following constraints must be satisfied:
+- the user account to which the miner shall be transferred must be created first at [auth.skycoin.net](https://auth.skycoin.net) and then verified via email.
+- the user account must have been logged in to the [whitelisting system](https://whitelist.skycoin.net) at least once.
+
 
 ![whitelisting_miner_overview_transfer](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/whitelisting_miner_overview_transfer.png)
 
