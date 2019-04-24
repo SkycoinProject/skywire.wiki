@@ -8,7 +8,7 @@
 </div>
 
 ## Skywire Services & Organization
-* All official Skyminer owners are encouraged to read this guide: <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide"> Official Skyminer Guide</a>.
+* <u>All official Skyminer owners are encouraged to read this guide:</u> <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide"> Official Skyminer Guide</a>.
 * <a href="https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System"> Skywire Authentication System User Guide</a>
 * <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Whitelisting System User Guide</a>
 
