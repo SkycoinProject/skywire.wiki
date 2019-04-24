@@ -1,6 +1,7 @@
 ## [Home](https://github.com/skycoin/skywire/wiki)
 * [Skywire Testnet Rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md)
 * [Skywire Whitelisting System](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System)
+* [Skywire Authentication System](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System)
 * [Official Skyminer Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide)
 
 ### [Installation, Setup & Backup](https://github.com/skycoin/skywire/wiki#installation-setup-and-backup)
