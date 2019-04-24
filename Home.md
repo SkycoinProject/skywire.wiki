@@ -3,20 +3,21 @@
 <div align="center">
 <p>
 <h3>Welcome to the Skywire wiki!</h3>
-<br>
-<b>
-Please read the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a> first.
-<br>
-Use the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Whitelisting System</a> to manager your data and submit new applications.
-</b>
-<br><br>
-<b>All official Skyminer owners are encouraged to read this guide:
-<a href="https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide"> Official Skyminer Guide</a></b>
 </p>
+<br>
 </div>
+
+## Skywire Services & Organization
+* All official Skyminer owners are encouraged to read this guide: <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide"> Official Skyminer Guide</a>.
+* <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Authentication System User Guide</a>
+* <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System"> Skywire Whitelisting System User Guide</a>
+
+***
 
 ***
 ## Testnet
+<div align="center"><b>Everybody participating in the Skywire testnet must comply with the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a>.</b>
+</div>
 
 #### Installation, Setup and Backup:
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
