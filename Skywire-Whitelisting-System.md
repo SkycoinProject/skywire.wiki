@@ -86,9 +86,12 @@ Please refer to the [Skywire authentication system user guide](https://github.co
 </div>
 <br>
 <div>
-We imported all existing data records into the Skywire whitelisting system. You just have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support (<a href="https://store.skycoin.net/pages/support">store.skycoin.net/pages/support</a>) in case you lost them.</em></div>
-
-
+We imported all existing data records into the Skywire whitelisting system. You just have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support in case you lost them: 
+<ul>
+<li><a href="https://store.skycoin.net/pages/support">store.skycoin.net/pages/support</a></li>
+</ul>
+</em>
+</div>
 
 # Usage
 The following sections will explain the usage of the Skywire whitelisting system in detail. 
@@ -97,7 +100,7 @@ The following sections will explain the usage of the Skywire whitelisting system
 <b>This step requires a verified user account. Detailed instructions can be found in the [Usage](#usage) section.</b><br>
 <em>Please note that you have to enter your authentication code for logging into the whitelisting system if you enabled 2FA authentication in your account using the authentication system.</em><br>
 
-The following steps should be executed upon first login:
+The following steps should be executed upon the first login:
 * adding a Skycoin wallet reward address
 * submit a whitelist application
 
@@ -133,20 +136,22 @@ The following steps should be executed upon first login:
 ![wlist_account_info_address_added](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_account_info_address.png)
 
 <div align="center">
-<em>You may change your Skycoin wallet reward address whenever you want. Please note that changes will only be recognized for the reward distribution if they were submitted within the calendar month of the respective month's reward distribution. Refer to the [Change Data](#change-data] section in case you need help with changing your data.</em>
+<em>You may change your Skycoin wallet reward address whenever you want. Please note that changes will only be recognized for the reward distribution if they were submitted within the calendar month of the respective month's reward distribution. Refer to the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System/#change-data">Change Data</a> section in case you need help with changing your data.</em>
 </div>
+<br>
 
-* **Continue with [submitting a new application](#whitelist-application-submission).**
+* **Continue with [submitting a new application](#whitelist-application-management).**
 
 
-## Whitelist Application Submission
+## Whitelist Application Management
 
 <div align="center"><b>Official Skyminer cannot be created via the application form. Please contact support if you need guidance with registering your official Skyminer.</b></div>
 
-The following section will guide you how to submit a DIY application. Submitted whitelist application data must comply with the [Skywire testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md) and meet the [requirements](https://github.com/skycoin/skywire/blob/master/testnet_rules.md#the-form).
+The following section will guide you on how to submit a DIY application. Submitted whitelist application data must comply with the [Skywire testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md) and meet the [requirements](https://github.com/skycoin/skywire/blob/master/testnet_rules.md#the-form).
 
 <div align="center"><em>Please note that manually opening a new application always results in the creation of a new miner. In case you simply want to add public keys/more boards to an already approved miner, please refer to the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#auto-application-creation">Auto-Application Creation</a> section and the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys">Modify Public Keys</a> section for detailed instructions how to add more public keys/boards to your miner.</em>
 </div>
+<br>
 
 * <b>Please log in to the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login">Skywire whitelisting system</a> and visit the <code>Whitelist Form</code> page by using the menu bar on the left:</b>
 
@@ -194,7 +199,7 @@ Please refer to the [Review Data](#review-data) or [Change Data](#change-data) s
 
 ### Application DECLINED
 In case your application was `DECLINED` it means you have missed some of the requirements listed in the [Skywire testnet rules article](https://github.com/skycoin/skywire/blob/master/testnet_rules.md).
-<div align="center"><em>Any interaction with your application triggers email notifications being sent that update you on the status update and include an comment made by the admin that reviewed your application. Make sure to check your emails regularely!</em>
+<div align="center"><em>Any interaction with your application triggers email notifications being sent that update you on the status update and include a comment made by the admin that reviewed your application. Make sure to check your emails regularly!</em>
 </div>
 
 In case your application was `DECLINED`, your application form will look like the following:
@@ -208,7 +213,7 @@ In case your application was `DECLINED`, your application form will look like th
 ***
 ### Application DISABLED
 In case your application was `DISABLED` you won't see an empty whitelist application form in the system. You have to check your emails to see the information about your `DISABLED` application. 
-Once an application was `DISABLED` it's the best practise to contact support at [store.skycoin.net/pages/support](https://store.skycoin.net/pages/support) if you want resolve your issue.
+Once an application was `DISABLED` it's the best practice to contact support at [store.skycoin.net/pages/support](https://store.skycoin.net/pages/support) if you want to resolve your issue.
 
 User accounts that had one of their applications `DISABLED` are still able to open new applications. Only serious rule violations and misdeeds will lead to having your account disabled and losing any eligibility to receive rewards.
 
@@ -216,7 +221,9 @@ User accounts that had one of their applications `DISABLED` are still able to op
 Adding public keys to your miner must be done by using the edit miner function outlined in the [Modify Public Keys](#modify-public-keys) section.
 An automated application is being created in case you surpass the approved public key quantity of your miner thus requiring further approvement by an admin:
 
-![wlist_application_auto_popup](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_application_auto_popup.png)
+<div align="center">
+<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_overview_change_added_popup.png" alt="Empty cell for new and additional public key." />
+</div><br>
 
 The previous state of the miner remains active and ready to receive rewards without the additional public keys. Simply exchanging your currently registered public keys does not trigger the creation of an automated application.
 
@@ -228,7 +235,7 @@ Please visit the `Whitelist Form` page where you can review the automated applic
 
 ![wlist_application_auto_whitelist_form](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_application_auto_whitelist_form.png)
 
-Please add the new pictures by using the blue <code>UPLOAD FILES (MINIMUM THREE PICTURES)<code> button:
+Please add the new pictures by using the blue <code>UPLOAD FILES (MINIMUM THREE PICTURES)</code> button:
 
 ![wlist_application_auto_whitelist_form_filled](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_application_auto_whitelist_form_filled.png)
 
@@ -263,7 +270,9 @@ Simply click on the pencil of the respective miner's data you want to review and
 ![wlist_miner_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_list.png)
 
 The new tab will display the `Miner Overview` page, including all the details of your miner:
-- registered public keys and their uptime (N/A in case your nodes were and are not connected to the discovery server)
+- registered public keys and their uptime 
+   * N/A in case your nodes were and are not connected to the discovery server
+   * duration and uptime percentage if your nodes were/are connected to the discovery server
 - registered pictures
 
 ![wlist_miner_overview](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_overview.png)
@@ -281,10 +290,10 @@ Simply click on the pencil icon to adjust your Skycoin wallet reward address. Re
 #### Modify Public Keys
 Please visit the `Miners` page by using the menu bar on the left.
 Simply click on the pencil of the respective miner's data you want to change and a new tab will be opened.
-![wlist_miner_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_list.png)
+![wlist_miner_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miners.png)
 
 The new tab will display the `Miner Overview` page, including all the details of your miner and providing you the option to change your registered public keys associated with this miner:
-- edit and exchange public keys .
+- edit and exchange public keys.
 - use the `x` to remove public keys.
 - use the `+`to add public keys:
    - if you surpass the approved public key quantity of your miner and [automated application](#auto-application-creation) will be created.
@@ -343,11 +352,9 @@ Confirm the transfer by clicking on the red <code>CONFIRM</code> button.
 ### Can't reset user's password user action token expired
 Please request a new password reset token by clicking on 'Forgot your password?' on the login page of the [auth.skycoin.net](https://auth.skycoin.net).
 
-Input your email address without any periods in the local part (localpart@globalpart).
-
 Check your inbox and assign a new password by following the link in the email you'll receive.
 
-Login to the [Skywire Whitelisting System](https://whitelist.skycoin.net) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
+Log in to the [Skywire Whitelisting System](https://whitelist.skycoin.net) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
 
 ### "I cannot see any data in the system"
 If you're logged into the system but cannot see your data except the option to change your password you're logged into _the wrong system_.
