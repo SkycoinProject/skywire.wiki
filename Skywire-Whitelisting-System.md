@@ -9,7 +9,7 @@
 * [Usage](#Usage)
     * [First Login](#first-login)
         - [Add Skycoin Wallet Reward Address](#add-skycoin-wallet-reward-address)
-    * [Whitelist Application Submission](#whitelist-application-submission)
+    * [Whitelist Application Management](#whitelist-application-management)
         - [Application APPROVED](#application-approved)
         - [Application DECLINED](#application-declined)
         - [Application DISABLED](#application-disabled)
