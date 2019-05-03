@@ -46,8 +46,8 @@ We also encourage you to join our great community on Telegram:
 1. Understanding the Skywire testnet rules and requirements to qualify and earn rewards.
 2. Assemble your official Skyminer. 
 3. Flashing the micro sd cards with the prepared images or installing Skywire from source.
-4. Verifying the network settings of yourofficial Skyminer.
-5. Registering your public keys on the Skywire Whiteslisting System.
+4. Verifying the network settings of your official Skyminer.
+5. Registering your public keys on the Skywire Whitelisting System.
 
 ***
 
@@ -103,48 +103,20 @@ Please complete the following:
 Please visit [auth.skycoin.net](https://auth.skycoin.net) to create your personal password. If you receive an error saying that the personal access token expired, simply request a new one by clicking on *Forgot your password?*. 
 
 #### 2) Confirm your account
-Next visit [auth.skycoin.net](https://auth.skycoin.net) and click the confirm account button. You will receive an account verification email, click the link to authorise your account.
+Next, visit [auth.skycoin.net](https://auth.skycoin.net) and click the confirm account button. You will receive an account verification email, click the link to authorize your account.
+Please check out this 
 
 #### 3) Enter your Skyminer public keys and Skycoin wallet address
 After you confirmed your account visit [whitelist.skycoin.net](https://whitelist.skycoin.net) to access the Skywire Whitelisting System.
-Navigate to your 'Account Info' from the menu bar: 
-<br>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/menu_bar.png"
-     alt="Menu bar Skywire Whitelisting System"/>
-</div>
-<br>
 
-On the following screen paste your Skycoin wallet address. This is where your rewards will be sent to. Please double check that your Skycoin wallet address is correct.
+* Please follow these steps to add a Skycoin wallet reward address to your account:
+   * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address)
 
-<br>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/account_details.png"
-     alt="Updating the Skycoin wallet reward address."/>
-</div>
-<br>
+* Please follow these steps to register your public keys. Do not open submit an application form, official Skyminers do not have to be approved for the whitelist:
+   * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys
+)
+   * You will find an official Skyminer already registered under your account, simply enter your public keys and click on <code>SUBMIT</code>
 
-<div align="center"><em>Unlike people submitting new applications, you will notice an empty miner under the 'Miner' category.</em></div>
-
-Next navigate to the 'Miner' page by using the menu bar, you should see:
-
-<br>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/miner_list.png"
-     alt="Your individual miner list."./>
-<em>The empty official Skyminer that needs to be updated with your public keys.</em>
-</div>
-<br>
-
-Next, please click on the pencil in the blue circle to edit your official Skyminer. 
-<br>
-<div align="center">
-<img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/miner_overview.png"
-     alt="Empty official Skyminer that was allocated together with the account creation"./>
-<em>The empty official Skyminer that needs to be updated with your public keys.</em><br>
-Paste your public keys found on the Skywire manager's web interface into the empty public key text entry text areas. 
-</div>
-<br>
 
 <br>
 <div align="center">
