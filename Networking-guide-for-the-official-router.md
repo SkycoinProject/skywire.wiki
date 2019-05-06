@@ -178,6 +178,8 @@ If you established a connection to another node via the 'Search Services' in 'Co
 
 ![connection](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/connections.png)
 
+**Summary of the verification steps to ensure that your nodes are online can be found in [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)!**
+
 ***
 
 ### Viewing the manager (new UI)
@@ -195,7 +197,7 @@ Once you're done you should be looking at the node list:
 
 ![node_list_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/node_list.png)
 
-*The label in the red rectangle gives you an indication if your nodes are online or not. Nonetheless, you are advised to perform the necessary steps in [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to ensure you are online.*
+*The label in the red rectangle gives you an indication if your nodes are online or not. Nonetheless, you are advised to perform the necessary steps in [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to ensure you are online.*
 
 **PLEASE CHANGE THE DEFAULT PASSWORD OF THE IMAGES**! To do this, open a terminal (see troubleshooting how to do this) and use the command ```passwd```.
 
@@ -214,6 +216,8 @@ Double check by searching for your nodes on [discovery website](http://discovery
 You can search the site by copying your public key from the manager to the clipboard and hitting ```Ctlr+F``` for keyword search.
 
 *Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
+
+**Summary of the verification steps to ensure that your nodes are online can be found in [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)!**
 
 ***
 
