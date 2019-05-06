@@ -1,6 +1,6 @@
 ![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 
-### Verify your nodes are online
+## Online Status Verification User Guide
 
 *This guide assumes that you completed the setup of a Skywire node and have access to the manager's web-interface. See the other guides under 'Installation, Setup and Backup' for reference.*
 
