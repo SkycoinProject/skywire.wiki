@@ -43,7 +43,7 @@ You should verify for all nodes that they are connected to the correct discovery
 
 ![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to get further instructions on how to stay online.
+Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
 
 
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
@@ -79,6 +79,6 @@ discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062
 
 ![discovery_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
 
-Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Checkout [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to get further instructions on how to stay online.
+Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
 
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
