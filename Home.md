@@ -32,10 +32,9 @@
 #### Usage:
 * [Skywire Manager Web Interface](https://github.com/skycoin/skywire/wiki/Skywire-Manager-Web-Interface)
 * [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online)
-* [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
-* [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
-* [Automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script)
-* [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
+* [Skywire SSH User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SSH---Remote-Access)
+* [Skywire SOCKS5 Proxy User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SOCKS5-Proxy)
+
 
 #### Enhancements:
 * [Single Board Computer WiFi Hotspot](https://github.com/skycoin/skywire/wiki/Single-Board-Computer-WiFi-Hotspot)
@@ -45,6 +44,8 @@
 * [Connecting Skynodes to your own OpenVPN Server](https://github.com/skycoin/skywire/wiki/Connecting-Skynodes-to-OpenVPN)
 * [Change startup delay of node processes using an automated script](https://github.com/skycoin/skywire/wiki/Change-the-startup-delay-of-node-processes-using-an-automated-script)
 * [Change DNS of the official images](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images)
+* [Automated restart script](https://github.com/skycoin/skywire/wiki/Restart-the-nodes-using-an-automated-script)
+* [Automated poweroff script](https://github.com/skycoin/skywire/wiki/Power-off-the-nodes-using-an-automated-script)
 * [Automated restart of node app](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app)
 * [Automated reboot if the network connections drops off](https://github.com/skycoin/skywire/wiki/Automated-reboot-if-network-connection-drops)
 
