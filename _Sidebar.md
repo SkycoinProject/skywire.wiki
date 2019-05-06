@@ -13,6 +13,7 @@
 * [Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service)
 
 ### [Usage](https://github.com/skycoin/skywire/wiki#usage)
+* [Skywire Manager Web Interface](https://github.com/skycoin/skywire/wiki/Skywire-Manager-Web-Interface)
 * [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online)
 * [Remote access using Skywire SSH functionality](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality)
 * [Skywire SOCKS5 proxy](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
