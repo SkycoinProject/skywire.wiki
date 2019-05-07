@@ -270,7 +270,7 @@ Please visit the `Account Info` page by using the menu bar on the left.
 #### Review Public Keys
 Please visit the `Miners` tab by using the menu bar on the left.
 Simply click on the pencil of the respective miner's data you want to review and a new tab will be opened.
-![wlist_miner_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_list.png)
+![wlist_miners](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miners.png)
 
 The new tab will display the `Miner Overview` page, including all the details of your miner:
 - registered public keys and their uptime 
