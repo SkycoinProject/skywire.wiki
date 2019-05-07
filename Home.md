@@ -31,7 +31,7 @@
 
 #### Usage:
 * [Skywire Manager Web Interface](https://github.com/skycoin/skywire/wiki/Skywire-Manager-Web-Interface).
-* [Verify that your nodes are online](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online).
+* [Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide).
 * [Skywire SSH User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SSH---Remote-Access).
 * [Skywire SOCKS5 Proxy User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SOCKS5-Proxy).
 
