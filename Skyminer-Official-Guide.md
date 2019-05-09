@@ -13,6 +13,7 @@
 * [Registration](#registration)
 * [Operating Instructions](#operating-instructions)
 * [Troubleshooting](#troubleshooting)
+* [Appendix](#appendix)
 
 ***
 
@@ -48,6 +49,8 @@ We also encourage you to join our great community on Telegram:
 3. Flashing the micro sd cards with the prepared images or installing Skywire from source.
 4. Verifying the network settings of your official Skyminer.
 5. Registering your public keys on the Skywire Whitelisting System.
+
+You can find flow chart of all steps in the [appendix](#appendix].
 
 ***
 
@@ -180,3 +183,9 @@ If that doesn't help, try:
 
 ### Networking Issues
 In case you are experiencing any networking issues that cannot be resolved, please check out this section of the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). If your issue is not covered there or you need additional help, please contact support via the [support form](https://store.skycoin.net/pages/support) or, preferably, on Telegram in the dedicated official Skyminer chat.
+
+***
+
+## Appendix
+
+![flow_chart](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/Setup_process.svg?sanitize=true)
