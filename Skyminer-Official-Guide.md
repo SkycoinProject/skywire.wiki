@@ -187,5 +187,18 @@ In case you are experiencing any networking issues that cannot be resolved, plea
 ***
 
 ## Appendix
+The links shown in the following chart are as follows:
+- Skywire wiki: https://github.com/skycoin/skywire/wiki
+- Skywire testnet rules: https://github.com/skycoin/skywire/blob/master/testnet_rules.md
+- Assembly guide: https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf or at the bottom of 
+https://skycoin.net/downloads
+- Installation guide: https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#prepared-images
+- Networking guide: https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router
+- OS upgrade guide: https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch
+- One-time upgrade script: https://github.com/skycoin/skywire/tree/master/static/script/upgrade
+- Online status verification user guide: https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide
+- Official Skyminer Guide (it's this guide): https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide#registration
+- Skywire Whitelisting System User Guide: https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System
+<br>
 
 ![flow_chart](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/Setup_process.svg?sanitize=true)
