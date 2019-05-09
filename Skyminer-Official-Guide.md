@@ -139,7 +139,7 @@ Once you pasted all of your public keys press 'Submit' and your public keys are 
 ## Operating Instructions
 Now that you performed all of the previous steps the only task that's left is to _keep your nodes online_ to meet [the reward requirements](https://github.com/skycoin/skywire/blob/master/testnet_rules.md#facts).
 
-Please check out [this guide](https://github.com/skycoin/skywire/wiki/How-to-verify-that-your-nodes-are-online) to verify that your nodes are online if you haven't done that already. 
+Please check out [the Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to verify that your nodes are online if you haven't done that already. 
 
 <div align="center"> 
 <b>You are responsible for keeping your nodes online but never hesitate to ask for support if you have any issues!</b>
