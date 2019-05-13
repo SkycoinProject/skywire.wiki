@@ -16,7 +16,7 @@
 * [Skywire Manager Web Interface](https://github.com/skycoin/skywire/wiki/Skywire-Manager-Web-Interface)
 * [Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)
 * [Skywire SSH User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SSH---Remote-Access)
-* [Skywire SOCKS5 Proxy User Guide](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy)
+* [Skywire SOCKS5 Proxy User Guide](https://github.com/skycoin/skywire/wiki/Skywire-SOCKS5-Proxy)
 
 
 ### [Enhancements](https://github.com/skycoin/skywire/wiki#enhancements)
