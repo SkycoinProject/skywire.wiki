@@ -100,7 +100,7 @@ When all the 8 LAN LEDs on Skyminer router are lighted up, all the nodes have bo
 
 Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node1-7) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
 
-**Next steps:**
+#### Next steps:
 * Verification that your nodes are online using [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide).
 * Setup the port-forwarding rules by using the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
 * Continue with updating Debian 8 to 9 by [performing these instructions](https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch).
