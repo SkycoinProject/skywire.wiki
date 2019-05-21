@@ -7,7 +7,6 @@
 * [Functional Overview](#functional-overview)
    * [Whitelist Application Submission](#whitelist-application-submission)
    * [Review and Management](#review-and-management)
-   * [Account Creation](#account-creation)
 * [Account Creation](#account-creation)
 * [Usage](#Usage)
     * [First Login](#first-login)
