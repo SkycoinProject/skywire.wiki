@@ -20,7 +20,7 @@ A transport edge is one of the two Skywire nodes that make up a transport. It is
 
 A Transport Type (represented by a string) refers to the underlying implementation of a Transport Factory or a Transport. A Transport Factory of a certain type can only construct Transports of that type. 
 
-Initially, we will have two transport types; messaging and TCP. The messaging transport is implemented by the messaging system. The TCP transport can be setup between two nodes with a public IP. 
+Initially, we will have two transport types; dmsg (distributed messaging) and TCP. The TCP transport can be setup between two nodes with a public IP. 
 
 **Transport Factory:**
 
@@ -62,41 +62,32 @@ A loop is a set of two routes that connect two applications running on different
 
 **Skywire App:** 
 
-A Skywire App is an executable that interacts with the Skywire App Node via Unix pipes. Skywire apps provide services for the end user such as a proxy, ssh, chat. They use the API exposed by the node. 
+A Skywire App is an executable that interacts with the Skywire Visor via Unix pipes. Skywire apps provide services for the end user such as a proxy, ssh, chat. They use the API exposed by the visor. 
 
-**Messaging System:** 
+**dmsg:** 
 
-The messaging system is an implementation of Transport and Transport Factory over the Internet. It consists of a messaging discovery, client and server instances, where the server instance relays messages between clients. The communication between two clients is called a messaging channel. It is the primary way of managing the network, while it is not meant to be the primary way of forwarding traffic in an established network.
+dmsg is an implementation of Transport and Transport Factory over the Internet. It consists of a dmsg discovery, client and server instances, where the server instance relays messages between clients. It is the primary way of managing the network, while it is not meant to be the primary way of forwarding traffic in an established network.
 
-**Messaging Instance:** 
+**dmsg Instance:** 
 
-Messaging instances (alongside the messaging discovery) are the main components of the messaging system. A messaging instance can be either a messaging server or messaging client. 
+dmsg instances (alongside the dmsg discovery) are the main components of the dmsg system. A dmsg instance can be either a dmsg server or dmsg client. 
 
-**Messaging Link:** 
+**dmsg Discovery:** 
 
-A messaging link is the direct line of communication between a server instance and a client instance. A messaging channel between two client instances can be constructed from two messaging links to a shared server instance. 
-
-**Messaging Discovery:** 
-
-The messaging discovery is a key value store that registers the messenger servers that a given messenger client is connected to. It allows clients to get the information necessary to establish a messaging transport with another node by querying the public keys associated messaging servers. 
-
-**Messaging Channel:**    
-
-A Messaging Channel represents the bi-directional connection-oriented line of communication between two client instances of the messaging system.
+The dmsg discovery is a key value store that registers the dmsg servers that a given dmsg client is connected to. It allows clients to get the information necessary to establish a dmsg transport with another node by querying the public keys associated dmsg servers. 
 
 **Skywire Node:**
 
-A Skywire Node is the general term for nodes that make up the Skywire Network. Any entity that manages Transports and Packets is considered to be a Skywire Node. Therefore there are two types of nodes currently: The app node and the setup node. Both belong to different planes of the network though. (App nodes make up the data plane, while the setup node is a part of the control plane.)
+A Skywire Node is the general term for nodes that make up the Skywire Network. There are two types of nodes currently: The visor and the setup node. Both belong to different planes of the network. (Visors make up the data plane, while the setup node is a part of the control plane.)
 
+**Skywire Visor:**
 
-**Skywire App Node:**
+A Skywire visor starts, stops, monitors and sets permissions for Skywire Apps on a Skywire node. It also forwards packets according to routing rules and can request routes and route setup. It can either forward packets to other nodes or consume packets locally. 
 
-An App Node is a Skywire Node that runs, stops, monitors and sets permissions for Skywire Apps. It forwards packets according to routing rules and can request routes and route setup. It can either forward packets to other nodes or consume packets locally. 
+**Skywire Hypervisor:**
 
-**Skywire Manager:**
-
-A Skywire manager aggregates and polls information from the individual app nodes and exposes them to the Skywire manager UI. It authenticates with its keypair and allows the UI to call the API of the individual nodes.
+A Skywire Hypervisor aggregates and polls information from the individual visors and exposes them to the Skywire manager UI. It authenticates with its keypair and allows the UI to call the API of the individual nodes.
 
 **Skywire Setup Node:** 
 
-The Setup Node is a Skywire Node which runs a service that allows it to set up routes for other Skywire nodes. It does this by relaying the routing rules to individual Skywire App Nodes along a route. 
+The Setup Node is a Skywire Node which runs a service that allows it to set up routes for other Skywire nodes. It does this by relaying the routing rules to individual Skywire visors along a route. 
