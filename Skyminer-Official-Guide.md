@@ -115,7 +115,7 @@ After you confirmed your account visit [whitelist.skycoin.net](https://whitelist
 * Please follow these steps to add a Skycoin wallet reward address to your account:
    * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address)
 
-* Please follow these steps to register your public keys. Do not open submit an application form, official Skyminers do not have to be approved for the whitelist:
+* Please follow these steps to register your public keys. **Do not open submit an application form, official Skyminers do not have to be approved for the whitelist**:
    * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys
 )
    * You will find an official Skyminer already registered under your account, simply enter your public keys and click on <code>SUBMIT</code>
