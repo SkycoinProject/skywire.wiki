@@ -50,7 +50,7 @@ We also encourage you to join our great community on Telegram:
 4. Verifying the network settings of your official Skyminer.
 5. Registering your public keys on the Skywire Whitelisting System.
 
-You can find flow chart of all steps in the [appendix](#appendix].
+You can find flow chart of all steps in the [appendix](#appendix).
 
 ***
 
