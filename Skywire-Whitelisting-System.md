@@ -7,6 +7,9 @@
 * [Functional Overview](#functional-overview)
    * [Whitelist Application Submission](#whitelist-application-submission)
    * [Review and Management](#review-and-management)
+   * [Email Notifications](#email-notifications)
+       - [Missed Uptime Requirement](#missed-uptime-requirement)
+       - [Missing Skycoin Address](#missing-skycoin-address)
 * [Account Creation](#account-creation)
 * [Usage](#Usage)
     * [First Login](#first-login)
@@ -76,7 +79,19 @@ Adding more boards is now easier than ever:
 
 Also, you are able to transfer your whitelisted miners to other user accounts if necessary.
 
+### Email Notifications
+The Skywire Whitelisting System contacts its user via several notification emails that are intended to make sure that people meet the requirements for being rewarded. 
+
+#### Missed Uptime Requirement
+Whenever the nodes of a user miss the uptime requirement, the Skywire Whitelisting System will send him a notification on the first of the subsequent month to make sure he's aware of the situation and can take appropriate measures.
+
+#### Missing Skycoin Address
+User accounts that do not have a valid Skycoin wallet reward address registered will receive notification emails five (5) days prior to the end of the month. These notification emails include information about how to add a Skycoin wallet reward address to a Skywire Whitelisting System user account.
+
+<div align="center">
 <u>More features will be added from time to time!</u>
+</div>
+<br>
 
 ***
 
