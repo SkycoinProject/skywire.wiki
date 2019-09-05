@@ -151,7 +151,7 @@ Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-
 <i>How to delete the public keys in case of an ownership transfer of a Skyminer.</i>
 </div>
 <br/>
-If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System](https://whitelist.skycoin.net). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#transfer-miner).
+If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System](https://whitelist.skycoin.com). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#transfer-miner).
 
 The keys.json files which contains the Public Key for the node and/or App Keys are in a hidden directory called `.skywire`.
 
