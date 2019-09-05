@@ -22,7 +22,7 @@ Thus, you only need to create one user account to use the Skywire whitelisting s
 
 
 ## Account Creation
-<div><em>Disclaimer: In case you were a participant of the testnet prior to the launch of the Skywire whitelisting system you already have an account in the authentication system waiting for you. We imported any existing data submitted using the form on skycoin.net/whitelist into the authentication system database, you only have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support in case you lost them.</em></div>
+<div><em>Disclaimer: In case you were a participant of the testnet prior to the launch of the Skywire whitelisting system you already have an account in the authentication system waiting for you. We imported any existing data submitted using the form on skycoin.com/whitelist into the authentication system database, you only have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support in case you lost them.</em></div>
 <br><br>
 
 **1. Please visit the authentication system at [https://auth.skycoin.com](https://auth.skycoin.com)**
@@ -118,7 +118,7 @@ Please visit the Skywire authentication system at [https://auth.skycoin.com](htt
 
 
 ### Password Change
-To change your user account password please log in to the Skywire authentication system at [https://auth.skycoin.net](https://auth.skycoin.net) and visit the `Change Password` page by using the menu bar:
+To change your user account password please log in to the Skywire authentication system at [https://auth.skycoin.com](https://auth.skycoin.com) and visit the `Change Password` page by using the menu bar:
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_menu_bar.png"
      alt="Authentication system menu bar on the left of the screen."
