@@ -36,10 +36,10 @@ Usage of the Skywire Whitelisting System is required to be eligible for testnet 
 </div>
 <br>
 
-Using the system requires a verified user account created in the [Skywire authentication system](https://auth.skycoin.net), please check out the [Skywire authentication system user guide](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System) in case you need help with creating a user account.
+Using the system requires a verified user account created in the [Skywire authentication system](https://auth.skycoin.com), please check out the [Skywire authentication system user guide](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System) in case you need help with creating a user account.
  
 <div align="center">
-<em>Disclaimer: Previous data records, submitted via skycoin.net/whitelist were imported into the new system. You were informed to verify your imported data, please do so immediately if you haven't done that already.<br><br>
+<em>Disclaimer: Previous data records, submitted via skycoin.com/whitelist were imported into the new system. You were informed to verify your imported data, please do so immediately if you haven't done that already.<br><br>
 <u>Important note for people that had a DIY miner and an official miner in the old mikecrm system:</u> you will only get to keep one Skycoin wallet reward address in the whitelisting system. Please refer to the <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#usage">usage</a> section of this guide in case you need help with changing your Skycoin wallet reward address.
 </em>
 </div>
@@ -96,10 +96,10 @@ User accounts that do not have a valid Skycoin wallet reward address registered 
 ***
 
 ### Account Creation
-Please refer to the [Skywire authentication system user guide](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System) in case you need help with creating a user account in the [Skywire authentication system](https://auth.skycoin.net).
+Please refer to the [Skywire authentication system user guide](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System) in case you need help with creating a user account in the [Skywire authentication system](https://auth.skycoin.com).
 
 <div align="center"><strong><u>Using the Skywire whitelisting system requires a verified Skywire authentication system user account.</strong></u><br><br>
-<em>In case you were a participant of the testnet prior to the launch of the Skywire whitelisting system</em>, i.e. you submitted a Skywire testnet application using the form previously hosted at skycoin.net/whitelist, <em>you already have an account waiting for you.</em><br><br>
+<em>In case you were a participant of the testnet prior to the launch of the Skywire whitelisting system</em>, i.e. you submitted a Skywire testnet application using the form previously hosted at skycoin.com/whitelist, <em>you already have an account waiting for you.</em><br><br>
 </div>
 <br>
 <div>
@@ -121,7 +121,7 @@ The following steps should be executed upon the first login:
 * adding a Skycoin wallet reward address
 * submit a whitelist application
 
-* **Please visit the Skywire whitelisting system at [whitelist.skycoin.net](https://whitelist.skycoin.net)**
+* **Please visit the Skywire whitelisting system at [whitelist.skycoin.com](https://whitelist.skycoin.com)**
 
 ![wlist_login_page](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_login_page.png)
 
@@ -349,8 +349,8 @@ Simply click on the pencil of the respective miner you would like to transfer.
 ![wlist_miner_overview_transfer](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_overview_transfer.png)
 
 The user account to which the miner shall be transferred must satisfy the following constraints:
-- created & verified before transferring the miner using the authentication system at [auth.skycoin.net](https://auth.skycoin.net).
-- the user account must have been logged in to the [whitelisting system](https://whitelist.skycoin.net) at least once.
+- created & verified before transferring the miner using the authentication system at [auth.skycoin.com](https://auth.skycoin.com).
+- the user account must have been logged in to the [whitelisting system](https://whitelist.skycoin.com) at least once.
 
 Enter the email address of the user account to which the miner shall be transferred:
 ![wlist_miner_overview_transfer_filled](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/whitelisting_system/wlist_miner_overview_transfer_filled.png)
@@ -367,14 +367,14 @@ Confirm the transfer by clicking on the red <code>CONFIRM</code> button.
 
 ## Troubleshooting
 ### Can't reset user's password user action token expired
-Please request a new password reset token by clicking on 'Forgot your password?' on the login page of the [auth.skycoin.net](https://auth.skycoin.net).
+Please request a new password reset token by clicking on 'Forgot your password?' on the login page of the [auth.skycoin.com](https://auth.skycoin.com).
 
 Check your inbox and assign a new password by following the link in the email you'll receive.
 
-Log in to the [Skywire Whitelisting System](https://whitelist.skycoin.net) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
+Log in to the [Skywire Whitelisting System](https://whitelist.skycoin.com) and proceed with the steps starting [here](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#first-login).
 
 ### "I cannot see any data in the system"
 If you're logged into the system but cannot see your data except the option to change your password you're logged into _the wrong system_.
 
-**Make sure you are connected to [https://whitelist.skycoin.net](https://whitelist.skycoin.net) and not [https://auth.skycoin.net](https://auth.skycoin.net)!**
+**Make sure you are connected to [https://whitelist.skycoin.com](https://whitelist.skycoin.com) and not [https://auth.skycoin.com](https://auth.skycoin.com)!**
 
