@@ -25,7 +25,7 @@ Thus, you only need to create one user account to use the Skywire whitelisting s
 <div><em>Disclaimer: In case you were a participant of the testnet prior to the launch of the Skywire whitelisting system you already have an account in the authentication system waiting for you. We imported any existing data submitted using the form on skycoin.net/whitelist into the authentication system database, you only have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support in case you lost them.</em></div>
 <br><br>
 
-**1. Please visit the authentication system at [https://auth.skycoin.net](https://auth.skycoin.net)**
+**1. Please visit the authentication system at [https://auth.skycoin.com](https://auth.skycoin.com)**
 <br>
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_start_page.png"
@@ -87,7 +87,7 @@ Please log in to your email provider an follow the steps outlined in the verific
 </div>
 
 
-Now you're able to use your account. Please log in to the Skywire authentication system at [https://auth.skycoin.net](https://auth.skycoin.net). For instructions please refer to the [usage](#usage) section of this guide.
+Now you're able to use your account. Please log in to the Skywire authentication system at [https://auth.skycoin.com](https://auth.skycoin.com). For instructions please refer to the [usage](#usage) section of this guide.
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_first_login.png"
@@ -106,7 +106,7 @@ The Skywire authentication system currently provides you the option to:
 - setup two-factor authentication to increase your account security 
 
 ### Login
-Please visit the Skywire authentication system at [https://auth.skycoin.net](https://auth.skycoin.net) and enter your credentials: 
+Please visit the Skywire authentication system at [https://auth.skycoin.com](https://auth.skycoin.com) and enter your credentials: 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_login_form_filled.png"
      alt="The authentication system start page."
@@ -187,7 +187,7 @@ As always, using a system may result in various difficulties. The following sect
 
 ### Reset Password
 In case you lost or forgot your password you can use the `Reset password` function to recover your password. 
-Please visit the Skywire authentication system at [https://auth.skycoin.net](https://auth.skycoin.net):
+Please visit the Skywire authentication system at [https://auth.skycoin.com](https://auth.skycoin.com):
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_reset_password_start_page.png"
      alt="Reset password option on the default start page of the Skywire authentication system."
@@ -269,7 +269,7 @@ It may take a couple minutes until you receive the password reset email, please 
 That's it, your password has been reset. You will be taken back to the login page.
 
 ### Resend Verification Email 
-In case you did not receive the account verification email, you can log in to the Skywire authentication system at [https://auth.skycoin.net](https://auth.skycoin.net) and resend the verification email: 
+In case you did not receive the account verification email, you can log in to the Skywire authentication system at [https://auth.skycoin.com](https://auth.skycoin.com) and resend the verification email: 
 <div align="center">
 <img src="https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/authentication_system/auth_unverified.png"
      alt="Resend verification email."
