@@ -61,7 +61,7 @@ Depending on previous experience your Skyminer can take anywhere from 2-6 hours 
 <b><u>Contact support</u> via the <a href"https://store.skycoin.net/pages/support">support form</a> if you need some advice or anything is missing in your package.</b>
 </p>
 </div>
-You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_1.pdf"> this link</a> or at <a href="https://www.skycoin.net/downloads/#skywire">skycoin.net/downloads</a>
+You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_1.pdf"> this link</a> or at <a href="https://www.skycoin.com/downloads/#skywire">skycoin.com/downloads</a>
 
 #### Visual Information
 * Please check out [this guide](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring) if you need pictures of the wiring aspects. 
@@ -89,7 +89,7 @@ The [software installation guide](https://github.com/skycoin/skywire/wiki/Skymin
 ***
 
 ## Registration
-The [Skywire Whitelisting System](https://whitelist.skycoin.net) ([get to the guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System)) allows you to manage and maintain your Skyminer registration. Within this system, you can manage:
+The [Skywire Whitelisting System](https://whitelist.skycoin.com) ([get to the guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System)) allows you to manage and maintain your Skyminer registration. Within this system, you can manage:
 * The associated public keys of your boards
 * Your Skycoin reward address
 * As well as submitting new DIY applications (please note these must comply with our [testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md))
@@ -103,14 +103,14 @@ Please complete the following:
 3) Enter your public Skyminer keys and the Skycoin wallet address you wish to receive the rewards.
 
 #### 1) Setup your own password
-Please visit [auth.skycoin.net](https://auth.skycoin.net) to create your personal password. If you receive an error saying that the personal access token expired, simply request a new one by clicking on *Forgot your password?*. 
+Please visit [auth.skycoin.com](https://auth.skycoin.com) to create your personal password. If you receive an error saying that the personal access token expired, simply request a new one by clicking on *Forgot your password?*. 
 
 #### 2) Confirm your account
-Next, visit [auth.skycoin.net](https://auth.skycoin.net) and click the confirm account button. You will receive an account verification email, click the link to authorize your account.
+Next, visit [auth.skycoin.com](https://auth.skycoin.com) and click the confirm account button. You will receive an account verification email, click the link to authorize your account.
 Please check out this 
 
 #### 3) Enter your Skyminer public keys and Skycoin wallet address
-After you confirmed your account visit [whitelist.skycoin.net](https://whitelist.skycoin.net) to access the Skywire Whitelisting System.
+After you confirmed your account visit [whitelist.skycoin.com](https://whitelist.skycoin.com) to access the Skywire Whitelisting System.
 
 * Please follow these steps to add a Skycoin wallet reward address to your account:
    * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address)
@@ -190,8 +190,8 @@ In case you are experiencing any networking issues that cannot be resolved, plea
 The links shown in the following chart are as follows:
 - Skywire wiki: https://github.com/skycoin/skywire/wiki
 - Skywire testnet rules: https://github.com/skycoin/skywire/blob/master/testnet_rules.md
-- Assembly guide: https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf or at the bottom of 
-https://skycoin.net/downloads
+- Assembly guide: https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf or at the bottom of 
+https://skycoin.com/downloads
 - Installation guide: https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#prepared-images
 - Networking guide: https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router
 - OS upgrade guide: https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch
