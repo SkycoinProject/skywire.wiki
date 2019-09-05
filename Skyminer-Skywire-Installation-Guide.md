@@ -46,7 +46,7 @@ Depending on the installation setup procedure you'd like to follow, different re
 # Installation 
 This section covers the installation of Skywire. Two options are being presented, one is using the prepared images, the other one guides you through the installation from source. 
 
-<div align="center"><strong>Do not forget to submit your application using the new <a href="https://whitelist.skycoin.net/">Skywire Whitelisting System</a>.<br> Follow <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System">this guide</a> if you need any help using it.</strong></div>
+<div align="center"><strong>Do not forget to submit your application using the new <a href="https://whitelist.skycoin.com/">Skywire Whitelisting System</a>.<br> Follow <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System">this guide</a> if you need any help using it.</strong></div>
 
 ## Prepared Images 
 You can install the Skywire software on any orange pi prime by using the official prepared images. Please note that we have new custom images ([Skybian](https://github.com/skycoin/skybian)) in the making as well as our own custom flashing software ([Skyflash](https://github.com/skycoin/skyflash)) that takes care of the respective configurations of the images.
