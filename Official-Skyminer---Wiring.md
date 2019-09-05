@@ -8,8 +8,8 @@ The following is a list of pictures that showcase the wiring of the official Sky
 <div align="center"><strong>Please contact the team if you are unsure about certain steps.<br> The safety precautions of the assembly manual must be followed at all times! You can find these safety precautions in the Safety Precautions sections of this page as well.<br><br></strong></div> 
 
 There are two versions available of the assembly manual:
-* [Hi-res version](https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_2_Hi_Res.pdf)
-* [Normal version](https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf)
+* [Hi-res version](https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2_Hi_Res.pdf)
+* [Normal version](https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf)
 
 Please refer to the following two articles for the software & network configuration:
 * [Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
