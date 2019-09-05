@@ -21,7 +21,7 @@ Before you're starting with this guide please turn off all pi's, none of them ne
 
 ## Requirements in Hardware & Software
 
-* Official Skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.net/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
+* Official Skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.com/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
 * Computer/laptop with LAN port
 * LAN cable
 
