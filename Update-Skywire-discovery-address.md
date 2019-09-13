@@ -53,7 +53,7 @@ To determine which UI you are using please visit this page [Skywire Manager Web 
 ### New UI discovery address update
 For users that have the new UI to change the discovery address you can simply use the `Check Update` button from the UI of each node then after it check for the latest update select the `Install Update` button and after the update is done, most probably you'll receive an error but just disregard it, close the `Install Update` window and reboot the node using the `Reboot` button as shown in the picture below.
 
-
+![listroot](https://github.com/asxtree/OrangePiAlpineLinux/blob/master/skywire/UI%20Check%20update.png)
 
 ### Old UI discovery address update
 For the old UI or User Interface V1 you need either to change the discovery address manually on each node in the start script, either upgrade the OS to Debian Stretch and afterwards update the Skywire software to the latest commit.
