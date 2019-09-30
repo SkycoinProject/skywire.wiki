@@ -19,6 +19,8 @@
 <div align="center"><b>Everybody participating in the Skywire testnet must comply with the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a>.</b>
 </div>
 
+**[Testnet Discovery Change Instructions](https://github.com/SkycoinProject/skywire/wiki/Testnet-Discovery-Address-Change-Instructions)**
+
 #### Installation, Setup and Backup:
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide).
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router).
