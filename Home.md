@@ -18,8 +18,7 @@
 ## Testnet
 <div align="center"><b>Everybody participating in the Skywire testnet must comply with the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a>.</b>
 </div>
-
-**[Testnet Discovery Change Instructions](https://github.com/SkycoinProject/skywire/wiki/Testnet-Discovery-Address-Change-Instructions)**
+<br>
 
 #### Installation, Setup and Backup:
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide).
@@ -28,6 +27,7 @@
 * [Public Key Backup](https://github.com/skycoin/skywire/wiki/Backup-Public-Keys).
 * [Skywire Rasberry Pi Installation Guide](https://github.com/BigOokie/SkiPi/blob/master/README.md).
 * [Skywire Systemd Service](https://github.com/skycoin/skywire/wiki/Skywire-Systemd-Service).
+* [Testnet Discovery Change Instructions](https://github.com/SkycoinProject/skywire/wiki/Testnet-Discovery-Address-Change-Instructions)
 
 ***
 
