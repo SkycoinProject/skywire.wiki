@@ -68,11 +68,12 @@ origin	https://github.com/skycoinproject/skywire.git (push)
 ## Official Skyminers
 
 <div align="center">
-Please note that the <strong>preferred update procedure for official miner owners</strong> is to use our <strong>new flashing software <em>Skyflash</em></strong> along with our custom OS <strong><em>Skybian</em></strong>.<br><em>Skybian</em> comes with everything preconfigured and <em>Skyflash</em> takes care of preparing it for running in your specific local network. Refer to the <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide">installation article</a> for details on how to install Skywire via <em>Skyflash</em> & <em>Skybian</em>.
+Please note that the <strong>preferred update procedure for official miner owners</strong> is to use our <strong>new flashing software <em>Skyflash</em></strong> along with our custom OS <strong><em>Skybian</em></strong>.<br>
+<br><em>Skybian</em> comes with everything preconfigured and <em>Skyflash</em> takes care of preparing it for running in your specific local network. Refer to the <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide">installation article</a> for details on how to install Skywire via <em>Skyflash</em> & <em>Skybian</em>.
 </div>
 <br>
 
-These steps must be performed on each node of the Skyminer (8 nodes in total). The following are the 'requirements':
+These following steps are to be performed if you do not want to use Skybian and like to update your current images o n your Skyminer (8 nodes in total) manually. The following are the 'requirements':
 - You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details). Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
 - You need a SSH client like [Putty](https://www.putty.org/) if you're on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the `root` credentials of each node 
