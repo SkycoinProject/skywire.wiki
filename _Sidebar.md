@@ -7,6 +7,7 @@
 
 ### [Installation, Setup & Backup](https://github.com/skycoinproject/skywire/wiki#installation-setup-and-backup)
 * [Skywire Installation Guide](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide)
+* [Skyflash User Guide](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide)
 * [Networking guide for the official router](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router)
 * [Official Skyminer - Wiring](https://github.com/skycoinproject/skywire/wiki/Official-Skyminer---Wiring)
 * [Public Key Backup](https://github.com/skycoinproject/skywire/wiki/Backup-Public-Keys)
