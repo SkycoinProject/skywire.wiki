@@ -3,7 +3,7 @@
 
 ### Official Networking Guide for the V1 of the official Skyminer
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet.*
+*This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official Skybian images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet. Skybian images with custom IP configuration can be built using [Skyflash](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide).*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -21,7 +21,7 @@ Before you're starting with this guide please turn off all pi's, none of them ne
 
 ## Requirements in Hardware & Software
 
-* Official Skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, see the [Skywire Installation Guide](https://downloads.skycoin.com/skywire/Skywire-Installation-Guide-v1.0.pdf) for instructions. Manual installation of Skywire works just as fine.
+* Official Skyminer router. You are advised to flash the sd cards of the orange pi prime's with the official images, refer to the [Skywire Installation Guide](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide) for instructions. Installation from source is outlined in there as well and works just as fine.
 * Computer/laptop with LAN port
 * LAN cable
 
@@ -166,7 +166,7 @@ Click on 'Settings' in the manager, if the node is connected correctly to the di
 
 ![discovery_green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
 
-Double check by searching for your nodes on [discovery website](http://discovery.skycoin.net:8001). This is a webpage and needs to opened in a new tab, looking like this:
+Double check by searching for your nodes on [discovery website](http://testnet.skywire.skycoin.com:8001). This is a webpage and needs to opened in a new tab, looking like this:
 
 ![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
 
