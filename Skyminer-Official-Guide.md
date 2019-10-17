@@ -65,16 +65,18 @@ Depending on previous experience your Skyminer can take anywhere from 2-6 hours 
 You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf"> this link</a> or at <a href="https://www.skycoin.com/downloads/#skywire">skycoin.com/downloads</a>
 
 #### Visual Information
-* Please check out [this guide](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring) if you need pictures of the wiring aspects. 
+* Please check out [this guide](https://github.com/skycoinproject/skywire/wiki/Official-Skyminer---Wiring) if you need pictures of the wiring aspects. 
 * Please check out [the official Skyminer assembly video](https://www.youtube.com/watch?v=22ytucw2A4k).
 ***
 
 ## Software
 Depending on your experience / technical know-how you can:
-* Use the [Skybian](https://github.com/skycoin/skybian) and [Skyflash](https://github.com/skycoin/skyflash) to get up and running (preferred option, very easy & straightforward)
-* Install Skywire from [source](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#installation-from-source). This option requires previous technical experience but will give you a better understanding of how your official Skyminer is configured.
+* Use the [Skybian](https://github.com/skycoinproject/skybian) and [Skyflash](https://github.com/skycoinproject/skyflash) to get up and running (preferred option, very easy & straightforward). You have two options:
+   - In case you cannot use the default IP subnet of 192.168.0.0/24: follow the steps outlined in the [software installation and proceed with building your own images using Skyflash. You can request clarification on whether you can use it or not on Telegram or by [opening a support ticket](https://store.skycoin.com/pages/support).
+   - Use the default IP subnet of 192.168.0.0/24 and download the prepared Skybian images [here](https://skybian.skycoin.com/) which are ready to use!
+* Install Skywire from [source](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide#installation-from-source). This option requires previous technical experience but will give you a better understanding of how your official Skyminer is configured.
 
-The [software installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide) will help you to perform either of the two steps. 
+The [software installation guide](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide) will help you to perform either of the two steps. 
 
 <div align="center">
 <p>
@@ -85,10 +87,10 @@ The [software installation guide](https://github.com/skycoin/skywire/wiki/Skymin
 ***
 
 ## Registration
-The [Skywire Whitelisting System](https://whitelist.skycoin.com) ([get to the guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System)) allows you to manage and maintain your Skyminer registration. Within this system, you can manage:
+The [Skywire Whitelisting System](https://whitelist.skycoin.com) ([get to the guide](https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System)) allows you to manage and maintain your Skyminer registration. Within this system, you can manage:
 * The associated public keys of your boards
 * Your Skycoin reward address
-* As well as submitting new DIY applications (please note these must comply with our [testnet rules](https://github.com/skycoin/skywire/blob/master/testnet_rules.md))
+* As well as submitting new DIY applications (please note these must comply with our [testnet rules](https://github.com/skycoinproject/skywire/blob/master/testnet_rules.md))
 
 By purchasing an official Skyminer you will have received an automated welcome email. Please follow these instructions to complete your registration.
 
@@ -109,10 +111,10 @@ Please check out this
 After you confirmed your account visit [whitelist.skycoin.com](https://whitelist.skycoin.com) to access the Skywire Whitelisting System.
 
 * Please follow these steps to add a Skycoin wallet reward address to your account:
-   * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address)
+   * [https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address](https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System#add-skycoin-wallet-reward-address)
 
 * Please follow these steps to register your public keys. **Do not open submit an application form, official Skyminers do not have to be approved for the whitelist**:
-   * [https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys
+   * [https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys](https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys
 )
    * You will find an official Skyminer already registered under your account, simply enter your public keys and click on <code>SUBMIT</code>
 
@@ -136,9 +138,9 @@ Once you pasted all of your public keys press 'Submit' and your public keys are 
 
 
 ## Operating Instructions
-Now that you performed all of the previous steps the only task that's left is to _keep your nodes online_ to meet [the reward requirements](https://github.com/skycoin/skywire/blob/master/testnet_rules.md#facts).
+Now that you performed all of the previous steps the only task that's left is to _keep your nodes online_ to meet [the reward requirements](https://github.com/skycoinproject/skywire/blob/master/testnet_rules.md#facts).
 
-Please check out [the Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to verify that your nodes are online if you haven't done that already. 
+Please check out [the Online Status Verification User Guide](https://github.com/skycoinproject/skywire/wiki/Online-Status-Verification-User-Guide) to verify that your nodes are online if you haven't done that already. 
 
 <div align="center"> 
 <b>You are responsible for keeping your nodes online but never hesitate to ask for support if you have any issues!</b>
@@ -160,7 +162,7 @@ If you have received DOA orange pi prime boards, because they can't be accessed 
 </div>
 
 If that doesn't help, try:
-* [to reset the router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#resetting-the-router)
+* [to reset the router](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router#resetting-the-router)
 * turn off the board(s) in question
 * exchange the micro sd cards with a working board (which must be turned off before extracting the micro sd card)
 * exchange the power supply with a working board
@@ -178,23 +180,23 @@ If that doesn't help, try:
 </div>
 
 ### Networking Issues
-In case you are experiencing any networking issues that cannot be resolved, please check out this section of the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). If your issue is not covered there or you need additional help, please contact support via the [support form](https://store.skycoin.com/pages/support) or, preferably, on Telegram in the dedicated official Skyminer chat.
+In case you are experiencing any networking issues that cannot be resolved, please check out this section of the [networking guide](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). If your issue is not covered there or you need additional help, please contact support via the [support form](https://store.skycoin.com/pages/support) or, preferably, on Telegram in the dedicated official Skyminer chat.
 
 ***
 
 ## Appendix
 The links shown in the following chart are as follows:
-- Skywire wiki: https://github.com/skycoin/skywire/wiki
-- Skywire testnet rules: https://github.com/skycoin/skywire/blob/master/testnet_rules.md
+- Skywire wiki: https://github.com/skycoinproject/skywire/wiki
+- Skywire testnet rules: https://github.com/skycoinproject/skywire/blob/master/testnet_rules.md
 - Assembly guide: https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf or at the bottom of 
 https://skycoin.com/downloads
-- Installation guide: https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#prepared-images
-- Networking guide: https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router
+- Installation guide: https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide#prepared-images
+- Networking guide: https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router
 - OS upgrade guide: https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch
-- One-time upgrade script: https://github.com/skycoin/skywire/tree/master/static/script/upgrade
-- Online status verification user guide: https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide
-- Official Skyminer Guide (it's this guide): https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide#registration
-- Skywire Whitelisting System User Guide: https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System
+- One-time upgrade script: https://github.com/skycoinproject/skywire/tree/master/static/script/upgrade
+- Online status verification user guide: https://github.com/skycoinproject/skywire/wiki/Online-Status-Verification-User-Guide
+- Official Skyminer Guide (it's this guide): https://github.com/skycoinproject/skywire/wiki/Skyminer-Official-Guide#registration
+- Skywire Whitelisting System User Guide: https://github.com/skycoinproject/skywire/wiki/Skywire-Whitelisting-System
 <br>
 
 ![flow_chart](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/official_skyminer_welcoming/Setup_process.svg?sanitize=true)
