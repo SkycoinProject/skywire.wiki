@@ -1,10 +1,10 @@
+![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 # Testnet Discovery Address Change Instructions
 *This article outlines the necessary steps to update the discovery address of the Skywire testnet's discovery server.*
 
 ### Table Of Contents
 - [Introduction](#introduction)
 - [Backup your Data](#backup-your-data)
-- [Update Remote Repository](#update-remote-repository)
 - [Official Skyminers](#official-skyminers)
 - [DIY Skyminers](#diy-skyminers)
   
@@ -25,8 +25,6 @@ testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113
 
 Please understand that adjusting the discovery address is mandatory if you want to continue generating the necessary uptime for being rewarded. Note that your rewards of September are **not** affected by this change!
 
-Besides updating the discovery address, you have to adjust the remote repository since we migrated from github.com/skycoin/skywire to github.com/skycoinproject/skywire. Please refer to [updating the remote repository](#updating-the-remote-repository) section for instructions.
-
 The following sections guide you through the update procedure. Join the [Skywire Telegram](https://t.me/skywire) channel if you need further assistance and make sure to join the [Skywire PSA channel](https://t.me/skywirepsa) as well to stay up-to-date.
 
 ## Backup Your Data
@@ -39,47 +37,23 @@ Restoring public keys is always a quick option in case something goes wrong.
 
 Please read the following steps of this guide very carefully and make sure you understand each steps before execution.
 
-## Update Remote Repository
-Since we migrated from github.com/skycoin/skywire to github.com/skycoinproject/skywire everyone participating in the Skywire testnet must update their remote repositories. For anyone that's not familiar with the term, think about it simply as the reference website that is used when looking for new software updates. This section includes steps only for official miner owners. The only difference for DIY users is that they will most likely use a different user than `root` and the location of their Skywire repository may be different. Adjusting the use the and the path is all thats necessary for the following steps to work on DIY boards as well. 
-
-These steps must be performed on each node of the Skyminer (8 nodes in total). The following are the 'requirements':
-- You need to know the user credentials of each node (refer to the detailed sections below for more information)
-- You need a SSH client like [Putty](https://www.putty.org/) if you're on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
-
-### Instructions
-0. Access a node (try manager node first) as root/pi/any_user via the network: ```ssh root@your-node-ip```, ```ssh pi@your-node-ip``` or ```ssh any_user@your-node-ip``` and provide the password. Official miner owners must use `root` user.
-1. Move to the Skywire git repository ```cd /usr/local/skywire/go/src/github.com/skycoin/skywire```
-2. List the currently active remote repository ```git remote -v```
-It should look return the following: 
-```
-origin	https://github.com/skycoin/skywire.git (fetch)
-origin	https://github.com/skycoin/skywire.git (push)
-```
-3. Now update the remote repository: ```git remote set-url origin https://github.com/skycoinproject/skywire.git```
-***
-4. Verify the changes via ```git remote -v```
-It should now return the following:
-```
-origin	https://github.com/skycoinproject/skywire.git (fetch)
-origin	https://github.com/skycoinproject/skywire.git (push)
-```
-5. Continue with the respective update section below that matches your boards
-
 ## Official Skyminers
-
 <div align="center">
 Please note that the <strong>preferred update procedure for official miner owners</strong> is to use our <strong>new flashing software <em>Skyflash</em></strong> along with our custom OS <strong><em>Skybian</em></strong>.<br>
 <br><em>Skybian</em> comes with everything preconfigured and <em>Skyflash</em> takes care of preparing it for running in your specific local network. Refer to the <a href="https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide">installation article</a> for details on how to install Skywire via <em>Skyflash</em> & <em>Skybian</em>.
 </div>
 <br>
 
-These following steps are to be performed if you do not want to use Skybian and like to update your current images o n your Skyminer (8 nodes in total) manually. The following are the 'requirements':
-- You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details). Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
+**Important:** <u>The following steps</u> are only to be performed if your recently flashed Skybian image is of version 0.0.4 (v.0.0.4) and it <strong>does not</strong> automatically connect to the new testnet discovery server. People that downloaded Skybian version 0.0.5 (v.0.0.5) are not affected and do not have to perform the following steps.</u>
+
+The following are the 'requirements':
+- Users that are still using the old prepared images that were used prior to the release of Skybian must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details). Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
 - You need a SSH client like [Putty](https://www.putty.org/) if you're on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the `root` credentials of each node 
   - the default `root` password depends on the prepared image you are using:
     - official images *without* the one-time-upgrade -> `samos` (**You must perform the upgrade!**)
     - official images *with* the one-time-upgrade -> `skywire`
+    - Skybian image v.0.0.4 -> `skybian`
 - Each Skyminer node must have a working internet connection
 
 ### Instructions
@@ -91,6 +65,8 @@ These following steps are to be performed if you do not want to use Skybian and 
 0. Reboot: ```reboot```
 
 If everything goes well you will be kicked from the terminal SSH session. Please connect to the next node and repeat these steps. Once you've performed the steps on all nodes, login to your manager and check if all of your nodes display a green status LED thus being connected and you are done. Manual confirmation of your nodes being online can be achieved by following the steps of the [Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) and replacing http://discovery.skycoin.net:8001/ with http://testnet.skywire.skycoin.com:8001/#.
+
+**Do not forget to update your registered public keys in the Skywire Whitelisting System! User guide can be found in the Skywire Whitelisting System User Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#modify-public-keys)**
 
 ## DIY Skyminers
 
@@ -170,13 +146,19 @@ Please recall that you must perform these steps on every single one of your Skym
 - You need a SSH client like [Putty](https://www.putty.org/) on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the user `pi` credentials to login to each node
 
-#### Instructions
-
+ Instructions
+####
 0. Access a node (try the manager node first) as user `pi` via the network: ```ssh pi@your-node-ip``` and enter the password
 0. Change to the Skywire folder: ```cd /home/pi/go/src/github.com/skycoin/skywire```
 0. Clean any local modified files and reset to default version: ```git checkout master && git reset --hard && git clean -f -d```
 0. Update Skywire to the latest version: ```git pull https://github.com/skycoin/skywire.git```
 0. Compile and install the latest changes in the sources: ```cd cmd && go install ./...```
+##### For the manager node
+0. Locate and edit the file 'startmanager.sh', issuing this command will suffice: ```cd ~/ && nano startmanager.sh```
+0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
+0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
+0. Reboot the node: ```sudo reboot```
+##### For the rest of the nodes
 0. Locate and edit the file 'startsecond.sh', issuing this command will suffice: ```cd ~/ && nano startsecond.sh```
 0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
 0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
@@ -185,6 +167,25 @@ Please recall that you must perform these steps on every single one of your Skym
 If everything goes well you will be kicked from the terminal SSH session. Please continue with the next node and repeat these steps. Once you've performed the steps on all nodes, login to your manager and check if all of your nodes display a green status LED thus being connected and you are done. Manual confirmation of your nodes being online can be achieved by following the steps of the [Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) and replacing http://discovery.skycoin.net:8001/ with http://testnet.skywire.skycoin.com:8001/#.
 
 #### Example
+
+Your original lines in ```startmanager.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
+
+```
+...
+#Start Primary Node
+cd /home/pi/go//bin
+nohup ./node -connect-manager -manager-address some_ip_here:5998 -manager-web some_ip_here:8000 -discovery-address discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+  
+```
+
+Modified lines must look like this:
+
+```
+...
+#Start Primary Node
+cd /home/pi/go//bin
+nohup ./node -connect-manager -manager-address some_ip_here:5998 -manager-web some_ip_here:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+```
 
 Your original lines in ```startsecond.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
 
