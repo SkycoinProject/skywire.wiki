@@ -65,7 +65,7 @@ Skybian is our custom OS built upon Armbian and comes with Skywire and its depen
 
 Skyflash is our custom flashing & configuration software for adjusting the Skybian image to your needs - it will enable you to use any IP ranges you need and flash the built images on your micro sd cards.
 
-You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](https://github.com/skycoinproject/skyflash/blob/master/USER_MANUAL.md). Skyflash manages the download of Skybian, you do not have to manually download it manually!
+You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide). Skyflash manages the download of Skybian, you do not have to manually download it manually!
 
 ## Installation using prepared Skybian images
 We are providing eight (8) prepared Skybian images that are ready to use in the official Skyminer. You can find them [here](https://github.com/SkycoinProject/skywire#official-skyminer-skybian-images). 
@@ -93,7 +93,7 @@ Skywire is preinstalled on the images and they automatically start the Skywire m
 * Setup the port-forwarding rules by using the [networking guide](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
 
 ## Installation using Skyflash and Skybian
-First, you need to head over to the [Skyflash User Guide](https://github.com/skycoinproject/skyflash/blob/master/USER_MANUAL.md) and follow the steps to flash your micro sd cards with Skybian. 
+First, you need to head over to the [Skyflash User Guide](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide) and follow the steps to flash your micro sd cards with Skybian. 
 
 The default Skybian `root` user password is `skybian`.
 
