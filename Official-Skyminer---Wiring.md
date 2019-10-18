@@ -12,14 +12,14 @@ There are two versions available of the assembly manual:
 * [Normal version](https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf)
 
 Please refer to the following two articles for the software & network configuration:
-* [Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
-* [Networking Guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
+* [Installation Guide](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide)
+* [Networking Guide](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router)
 
 In case you need a video to showcase the respective assembly check please [click here](https://www.youtube.com/watch?v=22ytucw2A4k).
 
 You can contact the team by:
 * [joining us on Telegram](https://t.me/skywire)
-* [using the support form](https://store.skycoin.net/pages/support)
+* [using the support form](https://store.skycoin.com/pages/support)
 
 ***
 
@@ -33,20 +33,20 @@ You can contact the team by:
 It’s important that you assemble and operate this product and all components in strict accordance with the instructions in this manual.
 
 #### Handling  circuit  boards 
-Exercise  extreme  caution  while  handling  printed  circuit  boards  (PCBs) to avoid mechanical or electrical damage. Only handle the PCBs by the edges, to mini-mize the risk of electrostatic discharge damage.
+Exercise extreme caution while handling printed circuit boards  (PCBs) to avoid mechanical or electrical damage. Only handle the PCBs by the edges, to mini-mize the risk of electrostatic discharge damage.
 
 #### Proper  voltage 
-Before  connecting  the  power  cord,  ensure  that  you  switch  to  the  correct  input range on the power supply unit that corresponds to the voltage that your electrical outlet provides.
+Before connecting the power cord, ensure that you switch to the correct input range on the power supply unit that corresponds to the voltage that your electrical outlet provides.
 
 #### Firm  connections
-Before  powering  up  the  Skywire  Miner,  ensure  that  all  connections  are  secure  for  all  components,  and  conirm  that  there  are  no  loose  screws  or  loose  components  anywhere within the Skywire Miner unit. Do not connect any devices to the Skywire Miner that are not included in this package.
+Before powering up the  Skywire  Miner, ensure that all connections are secure for all components, and confirm that there are no loose screws or loose components anywhere within the Skywire Miner unit. Do not connect any devices to the Skywire Miner that are not included in this package.
 
 #### Precautions
 Take time to consider situations that may be dangerous or cause damage:
 * During operation, do not expose Skywire Miner to water or moisture.
-* Do  not  expose  Skywire  Miner  to  heat  from  any  source.  This  appliance  is  designed  for  reliable operation at normal ambient room temperatures.
-* Do  not  tug  in  the  middle  of  the  power  supply  cable  to  unplug  the  unit.  Unplug  the  Skywire Miner from the end of the cable, where the plug inserts into the socket.
-* Place  Skywire  Miner  where  the  power  cord  has  adequate  slack  to  safely  connect  the  Skywire Miner to the power supply socket.
+* Do not expose Skywire Miner to heat from any source. This appliance is designed for reliable operation at normal ambient room temperatures.
+* Do not tug in the middle of the power supply cable to unplug the unit. Unplug the Skywire Miner from the end of the cable, where the plug inserts into the socket.
+* Place  Skywire  Miner where the power cord has adequate slack to safely connect the Skywire Miner to the power supply socket.
 * Place the power cord in such a way that people cannot step on it. Do not place anything over the power cord.
 
 ***
