@@ -218,7 +218,7 @@ The status bar at the bottom of the Skyflash window display the writing speed on
 
 Flashing one Skybian image may take about 2 to 6 minutes.
 
-Once the flashing procedure is done, please proceed with the [installation guide](https://github.com/SkycoinPro/skywire-services-whitelist/wiki/Skyminer-Skywire-Installation-Guide#installation-using-skyflash-and-skybian).
+Once the flashing procedure is done, please proceed with the [installation guide](https://github.com/SkycoinProject/skywire/wiki/Skyminer-Skywire-Installation-Guide#installation-using-skyflash-and-skybian).
 
 ***
 
