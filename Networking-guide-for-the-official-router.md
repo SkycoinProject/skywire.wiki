@@ -1,7 +1,7 @@
 
 ![skywire logo](https://user-images.githubusercontent.com/26845312/32426764-3495e3d8-c282-11e7-8fe8-8e60e90cb906.png)
 
-### Official Networking Guide for the V1 of the official Skyminer
+### Official Networking Guide for the official Skyminer
 
 *This guide assumes that you have read and understood the readme.md, downloaded the official images and do every step exactly the way it is described. Misconduct will lead to the inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. The default settings of the official Skybian images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet. Skybian images with custom IP configuration can be built using [Skyflash](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide).*
 
@@ -141,48 +141,7 @@ If you aren't familiar with using the command line you can use the multi-platfor
 
 Please note down the IP address, we'll need it to access the manager's web interface.
 
-### Viewing the manager (old UI)
-Please start the orange pi prime now, give them some time to boot up and wait for 10s in between in each pi after proceeding to start the next one.
-
-Open a new browser window and type in the IP of the Skyminer router (not the local IP, the one assigned by your home router) and specify port 8000. The following is the URL if your Skyminer would be at 192.168.220.146 (is most likely different from yours)
-```
-192.168.220.146:8000
-```
-Looks like this: 
-![manager_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/manager_login.png)
-
-Now you have to login using the default password '1234', which you must change immediately afterwards.
-Once you're done you should be looking at the node list:
-
-![node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/node_list.jpg)
-
-**PLEASE CHANGE THE DEFAULT PASSWORD OF THE IMAGES**! To do this, open a terminal (see troubleshooting how to do this) and use the command ```passwd```.
-
-By clicking on one of the displayed nodes you'll see a page looking like this, displaying the public key and the app key of the node:
-
-![pubkey_appkey](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/pubkey_appkey.jpg)
-
-Click on 'Settings' in the manager, if the node is connected correctly to the discovery address you should see a green hook next to it. If it is not working you see a red exclamation mark (see troubleshooting):
-
-![discovery_green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
-
-Double check by searching for your nodes on [discovery website](http://testnet.skywire.skycoin.com:8001). This is a webpage and needs to opened in a new tab, looking like this:
-
-![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
-
-You can search the site by copying your public key from the manager to the clipboard and hitting ```Ctlr+F``` for keyword search.
-
-*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
-
-If you established a connection to another node via the 'Search Services' in 'Connect to Node' it will look like this:
-
-![connection](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/connections.png)
-
-**Summary of the verification steps to ensure that your nodes are online can be found in [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)!**
-
-***
-
-### Viewing the manager (new UI)
+### Viewing the Manager Web Interface
 Please start the orange pi prime now, give them some time to boot up and wait for 10s in between in each pi after proceeding to start the next one.
 
 Open a new browser window and type in the IP of the Skyminer router (not the local IP, the one assigned by your home router) and specify port 8000. The following is the URL if your Skyminer would be at 192.168.220.146 (is most likely different from yours)
@@ -209,22 +168,17 @@ Click on 'Settings' in the node overview and verify the discovery address to whi
 
 ![discovery_green_hook_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
 
-Double check by searching for your nodes on [discovery website](http://discovery.skycoin.net:8001). This is a webpage and needs to be opened in a new tab, looking like this:
+**Important:**Please double-check that your nodes are online by following the steps outlined in the [Online Status Verification Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)
 
-![discovery_node_list](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_node_list.png)
+*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager.*
 
-You can search the site by copying your public key from the manager to the clipboard and hitting ```Ctlr+F``` for keyword search.
-
-*Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager. See the proxy guide for reference (WIP).*
-
-**Summary of the verification steps to ensure that your nodes are online can be found in [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)!**
 
 ***
 
 ## Troubleshooting
 
-### Foundation: method of elimination
-If you happen to be unlucky and not all 8 nodes will appear on the manager you can find here a couple steps to troubleshoot the issue and find the renegade node.
+### Foundation: Method of Elimination
+If you happen to be unlucky and not all 8 nodes will appear on the manager you can find here a couple of steps to troubleshoot the issue and find the renegade node.
 
 ### Obtain the IP address through the web interface by opening a terminal (old UI)
 Click on 'Terminal':
@@ -299,7 +253,7 @@ You should be looking at the screen shown above.
 
 Now you are logged into the manager pi. This is because of the port forwarding rules we established in 'Setup' for port 22 (default SSH port) of the IP address 192.168.0.2, which is the IP of the manager. 
 
-You obtained the IP address of the pi that is not working by performing the steps in 'Foundation'. In the example, the IP of the pi that isn't working can be accessed it via ssh by typing: ```ssh root@192.168.0.3```
+You obtained the IP address of the pi that is not working by performing the steps in 'Foundation'. In the example, the IP of the pi that isn't working can be accessed via ssh by typing: ```ssh root@192.168.0.3```
 
 Same steps as above, type yes and enter your password. You are now logged into the renegade pi via SSH session. Please execute ```ps aux | grep node``` to check if the node process is running properly. If everything is working correctly then it should look like this: 
 
@@ -343,4 +297,4 @@ If there are no duplicates this should fix the resetting 'Started' time. If ther
 
 ### I can't change the subnet of my existing home network
 
-If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images)
+If you are unable to change the subnet of your existing home network you need to change the network settings of the images. It is explained in [this section of the install guide](https://github.com/SkycoinProject/skywire/wiki/Skyminer-Skywire-installation-guide#change-the-ip-address-of-the-images)
