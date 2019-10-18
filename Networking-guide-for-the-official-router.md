@@ -168,7 +168,7 @@ Click on 'Settings' in the node overview and verify the discovery address to whi
 
 ![discovery_green_hook_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
 
-**Important:**Please double-check that your nodes are online by following the steps outlined in the [Online Status Verification Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)
+**Important:** Please double-check that your nodes are online by following the steps outlined in the [Online Status Verification Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide)
 
 *Note: Using the described setup in this guide forces you to establish a connection ('Connect to Node') on the manager node to be able to use the Skywire SOCKS5 proxy because the port forwarding rule is only active for 192.168.0.2, which is the IP of the manager.*
 
