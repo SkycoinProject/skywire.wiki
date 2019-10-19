@@ -29,7 +29,7 @@ The script in this guide can be used without any adjustment if you are using the
 
 ### Backup the .skywire folders onto the manager pi
 
-Please login to your manager pi via SSH/using putty. To accomplish this you need the IP of your Skyminer router, if you don't know how to get it look [here](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network).
+Please login to your manager pi via SSH/using putty. To accomplish this you need the IP of your Skyminer router, if you don't know how to get it look [here](https://github.com/SkycoinProject/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network).
 
 Login via SSH:
 
@@ -78,7 +78,7 @@ You then will be queried to enter the passwords of your nodes 1-7 one after anot
 
 ![executed](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/executed.png)
 
-*As you can see there is a different amount of files getting transfered for each node. This is due to the fact, that for example if you never have started the SSH Server within the manager you will not have a `sshs` or `sshc` folder etc.* 
+*As you can see there is a different amount of files getting transferred for each node. This is due to the fact, that for example if you never have started the SSH Server within the manager you will not have a `sshs` or `sshc` folder etc.* 
 
 After that check if it was successful by executing `ls`
 You should see a folder called `backup_date`
@@ -90,13 +90,13 @@ Open it via
 
 followed by `ls`:
 
-Inside the backup_date folder you should see the folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
+Inside the backup_date folder, you should see the folders `192.168.0.2 192.168.0.3 etc. up to 192.168.0.9`.
 
 ![folders](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/folders.png)
 
 ### Download backup folders to your computer using FileZilla
 
-Please open the FileZilla client and connect to the manager pi by entering the IP of the Skyminer router just like above in Putty, user is `root`,the port and password stays the same.
+Please open the FileZilla client and connect to the manager pi by entering the IP of the Skyminer router just like above in Putty, user is `root`, the port and password stays the same.
 
 ![Filezilla](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/FileZilla_login.png)
 
@@ -108,7 +108,7 @@ FileZilla will look like this:
 
 ![navigation](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/navigation.png)
 
-Once you have (created &) navigated to the dedicated directory that shall store the backup folders, you can download the backup folder by using a right click and then click on 'Download'.
+Once you have (created &) navigated to the dedicated directory that shall store the backup folders, you can download the backup folder by using a right-click and then click on 'Download'.
 
 ![first_download](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/download.png)
 
@@ -120,7 +120,7 @@ Double check the transmission:
 
 ![double_check_folder](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/double_check_folder.png)
 
-and see if all a backup of all pi's was received:
+and see if all a backup of all pis was received:
 
 ![double_check_inside](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/backup%20guide/double_check_inside.png)
 
@@ -225,13 +225,13 @@ Open a terminal on the node you want to backup and execute
 ```
 sudo find / -iname .skywire
 ```
-This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
+This will return the location of the skywire folder. If you installed all your nodes similarly you can be sure that the location is the same on all your nodes. Use this knowledge to [adjust the .skywire path](https://github.com/SkycoinProject/skywire/wiki/Backup-.skywire-folders-(public-keys)#adjust-the-script-to-work-with-a-different-location-of-the-skywire-folder)  in the script as needed.
 
 ### Unable to connect to pi
 If you happen to encounter the error message 
 *Read from socket failed: connection reset by peer*
 
-then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
+then you need need to apply the steps describe [here](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
@@ -246,7 +246,7 @@ Make sure to replace `username` and `backup_folder` with the actual username tha
 
 **You have to perform this step on all files that were initially created by systemd services.**
 
-After that's done you should be able to continue with the transfer of the backup files using [Filezilla](https://github.com/skycoin/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
+After that's done you should be able to continue with the transfer of the backup files using [Filezilla](https://github.com/SkycoinProject/skywire/wiki/Backup-.skywire-folders-(public-keys)#download-backup-folders-to-your-computer-using-filezilla).
 
 ***
 
@@ -264,7 +264,7 @@ where you have to replace `IP_NODE_1 IP_NODE_2` etc. with the IPs of your nodes.
 Keep in mind that the IPs are starting with your **first node and not with the IP of the manager!**
 
 ### Adjust the script to work with a different user than root
-If the location of the `.skywire` folders is the same and the IPs are the same (if not go [here](https://github.com/skycoin/skywire/wiki/_new#adjust-the-script-to-work-with-other-ips)) then you have to change the following line:
+If the location of the `.skywire` folders is the same and the IPs are the same (if not go [here](https://github.com/SkycoinProject/skywire/wiki/_new#adjust-the-script-to-work-with-other-ips)) then you have to change the following line:
 ```
 USERNAME = your_username
 ```
