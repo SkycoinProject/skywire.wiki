@@ -23,9 +23,9 @@ This guide outlines the necessary steps to add the Skywire software to the syste
 * Stop the current skywire node and manager processes (if they are already running).
 * Disable the currently autostart scripts that you are using (if you are using).
 
-To install skywire check our [Github](https://github.com/skycoin/skywire) page or use one fo the [DIY Skywire](https://skywug.net/forum/Forum-Skywire) guides.
+To install skywire check our [Github](https://github.com/SkycoinProject/skywire) page or use one fo the [DIY Skywire](https://skywug.net/forum/Forum-Skywire) guides.
 
-If you are already running skywire manager and node processes you'll need to stop them as follow. Follow these steps to to stop the [manager process](https://github.com/skycoin/skywire/wiki/Cheatsheet#manager-process) and to stop the [node process](https://github.com/skycoin/skywire/wiki/Cheatsheet#node-process) here.
+If you are already running skywire manager and node processes you'll need to stop them as follow. Follow these steps to stop the [manager process](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#manager-process) and to stop the [node process](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#node-process) here.
 
 If you are using an autostart scripts from these three guides, follow the steps described to disable them.
 
@@ -85,12 +85,12 @@ Setting up the Systemd service for executing Skywire at boot.
 
 ### Edit `.bashrc` and comment the initial env variables **on all boards**
 
-If you already installed skywire on your board and set the environment variables in `.bashrc` file youll need to comment them because the official systemd services use a special file for them, so start by typing:
+If you already installed skywire on your board and set the environment variables in `.bashrc` file you'll need to comment them because the official systemd services use a special file for them, so start by typing:
 ```
 nano /root/.bashrc
 ```
 
-Find the following lines and comment them by writting `#` in the begining of each line, like:
+Find the following lines and comment them by writing `#` in the beginning of each line, like:
 ```
 #export GOROOT=/usr/local/go
 #export GOPATH=$HOME/go
@@ -129,7 +129,7 @@ cd ..
 
 rm -rf skywire/
 
-git clone https://github.com/skycoin/skywire.git
+git clone https://github.com/SkycoinProject/skywire.git
 
 cd skywire/cmd/
 
@@ -149,7 +149,7 @@ go install -v ./...
 ```
 cd /etc/default
 
-ln -s /root/go/src/github.com/skycoin/skywire/static/script/skywire.defaults skywire
+ln -s /root/go/src/github.com/SkycoinProject/skywire/static/script/skywire.defaults skywire
 ```
 
 #### Modify `skywire.defaults` env file **on all boards**
@@ -208,12 +208,12 @@ source /etc/default/skywire
 
 Copy the manager service file **only on the manager board**
 ```
-cp -r /root/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
+cp -r /root/go/src/github.com/SkycoinProject/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
 ```
 
 Copy the node service file **only on the node designated boards (not manager)**
 ```
-cp -r /root/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
+cp -r /root/go/src/github.com/SkycoinProject/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
 ```
 
 #### Modify the official systemd manager service file **only on the manager board**
@@ -226,19 +226,19 @@ Now change this part of the file as follows:
 ...
 [Service]
 Type=oneshot
-- ExecStart=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/manager_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
-- ExecStop=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- ExecStart=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/manager_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- ExecStop=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 RemainAfterExit=yes
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 [Service]
 Type=oneshot
-ExecStart=/root/go/src/github.com/skycoin/skywire/static/script/manager_start
-ExecStop=/root/go/src/github.com/skycoin/skywire/static/script/stop
+ExecStart=/root/go/src/github.com/SkycoinProject/skywire/static/script/manager_start
+ExecStop=/root/go/src/github.com/SkycoinProject/skywire/static/script/stop
 RemainAfterExit=yes
 ...
 ```
@@ -256,8 +256,8 @@ Now change this part of the file as follows:
 ...
 [Service]
 Type=oneshot
-- ExecStart=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/node_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
-- ExecStop=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- ExecStart=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/node_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- ExecStop=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 RemainAfterExit=yes
 ...
 ```
@@ -267,8 +267,8 @@ In the end it should look like this but pay attention to your path where `go` is
 ...
 [Service]
 Type=oneshot
-ExecStart=/root/go/src/github.com/skycoin/skywire/static/script/node_start
-ExecStop=/root/go/src/github.com/skycoin/skywire/static/script/stop
+ExecStart=/root/go/src/github.com/SkycoinProject/skywire/static/script/node_start
+ExecStop=/root/go/src/github.com/SkycoinProject/skywire/static/script/stop
 RemainAfterExit=yes
 ...
 ```
@@ -284,7 +284,7 @@ systemctl daemon-reload
 systemctl enable skywire-manager.service
 ```
 
-Reload the deamon and enable the systemd node service **only on the node designated boards (not manager)** by typing:
+Reload the daemon and enable the systemd node service **only on the node designated boards (not manager)** by typing:
 ```
 systemctl daemon-reload
 
@@ -293,22 +293,22 @@ systemctl enable skywire-node.service
 
 #### Modify the official manager_start service file **only on the manager board**
 ```
-nano /root/go/src/github.com/skycoin/skywire/static/script/manager_start
+nano /root/go/src/github.com/SkycoinProject/skywire/static/script/manager_start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -316,14 +316,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 #### Modify the official node_start service files **only on the node designated boards (not manager)**
 ```
-nano /root/go/src/github.com/skycoin/skywire/static/script/node_start
+nano /root/go/src/github.com/SkycoinProject/skywire/static/script/node_start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 ...
 ```
 
@@ -331,7 +331,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -341,14 +341,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `start` service file:
 ```
-nano /root/go/src/github.com/skycoin/skywire/static/script/start
+nano /root/go/src/github.com/SkycoinProject/skywire/static/script/start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 ...
 ```
 
@@ -356,7 +356,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -364,14 +364,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `stop` service file
 ```
-nano /root/go/src/github.com/skycoin/skywire/static/script/stop
+nano /root/go/src/github.com/SkycoinProject/skywire/static/script/stop
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 ...
 ```
 
@@ -379,7 +379,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -387,14 +387,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `update` service file
 ```
-nano /root/go/src/github.com/skycoin/skywire/static/script/update
+nano /root/go/src/github.com/SkycoinProject/skywire/static/script/update
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/root`
 ...
 ```
 
@@ -402,7 +402,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/root/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -441,7 +441,7 @@ or
 sudo nano ~/.profile
 ```
 
-Find the following lines and comment them by writting `#` in the begining of each line, like:
+Find the following lines and comment them by writing `#` in the beginning of each line, like:
 ```
 #export GOROOT=/usr/local/go
 #export GOPATH=$HOME/go
@@ -451,11 +451,11 @@ Find the following lines and comment them by writting `#` in the begining of eac
 
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
-#### Pull the latest updates from github **on all boards**
+#### Pull the latest updates from GitHub **on all boards**
 
-In order to have the systemd service files we need to pull the latest update from github, so type:
+In order to have the systemd service files we need to pull the latest update from GitHub, so type:
 ```
-cd /home/pi/go/src/github.com/skycoin/skywire/
+cd /home/pi/go/src/github.com/SkycoinProject/skywire/
 
 git reset --hard
 
@@ -474,13 +474,13 @@ drwxr-xr-x 2 root root  4096 Dec 20 09:38 data
 -rw-r--r-- 1 root root  4308 Dec 20 09:38 README.md
 ```
 
-If you **DON'T SEE** those files do the followings. Delete the skywire folder and clone it again by typing:
+If you **DON'T SEE** those files do the following. Delete the skywire folder and clone it again by typing:
 ```
 cd ..
 
 sudo rm -rf skywire/
 
-git clone https://github.com/skycoin/skywire.git
+git clone https://github.com/SkycoinProject/skywire.git
 
 cd skywire/cmd/
 
@@ -500,7 +500,7 @@ go install -v ./...
 ```
 cd /etc/default/
 
-sudo ln -s /home/pi/go/src/github.com/skycoin/skywire/static/script/skywire.defaults skywire
+sudo ln -s /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/skywire.defaults skywire
 ```
 
 #### Modify `skywire.defaults` env file **on all boards**
@@ -528,7 +528,7 @@ GOROOT=/usr/local/go
 TMP_DIR=/tmp/skywire-info
 ```
 
-In the end it should look like this but pay attention to your `MANAGER_IP`, this is just an example and you should put your manager's node IP:
+In the end it should look like this but pay attention to your `MANAGER_IP`, this is just an example and you should use your manager's node IP:
 ```
 # Default variables for the entire skywire work, this needs to be in
 # the environment to make it work properly
@@ -559,12 +559,12 @@ source /etc/default/skywire
 
 Copy the manager service file **only on the manager board**
 ```
-sudo cp -r /home/pi/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
+sudo cp -r /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/upgrade/data/skywire-manager.service /etc/systemd/system/
 ```
 
 Copy the node service file **only on the node designated boards (not manager)**
 ```
-sudo cp -r /home/pi/go/src/github.com/skycoin/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
+sudo cp -r /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/upgrade/data/skywire-node.service /etc/systemd/system/
 ```
 
 #### Modify the official systemd manager service file **only on the manager board**
@@ -577,19 +577,19 @@ Now change this part of the file as follows:
 ...
 [Service]
 Type=oneshot
-- ExecStart=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/manager_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
-- ExecStop=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- ExecStart=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/manager_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- ExecStop=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 RemainAfterExit=yes
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 [Service]
 Type=oneshot
-ExecStart=/home/pi/go/src/github.com/skycoin/skywire/static/script/manager_start
-ExecStop=/home/pi/go/src/github.com/skycoin/skywire/static/script/stop
+ExecStart=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script/manager_start
+ExecStop=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script/stop
 RemainAfterExit=yes
 ...
 ```
@@ -607,19 +607,19 @@ Now change this part of the file as follows:
 ...
 [Service]
 Type=oneshot
-- ExecStart=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/node_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
-- ExecStop=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- ExecStart=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/node_start   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- ExecStop=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script/stop          - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 RemainAfterExit=yes
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 [Service]
 Type=oneshot
-ExecStart=/home/pi/go/src/github.com/skycoin/skywire/static/script/node_start
-ExecStop=/home/pi/go/src/github.com/skycoin/skywire/static/script/stop
+ExecStart=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script/node_start
+ExecStop=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script/stop
 RemainAfterExit=yes
 ...
 ```
@@ -628,14 +628,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 #### Enable the official Systemd service files
 
-Reload the deamon and enable the systemd manager service **only on the manager board** by typing:
+Reload the daemon and enable the systemd manager service **only on the manager board** by typing:
 ```
 sudo systemctl daemon-reload
 
 sudo systemctl enable skywire-manager.service
 ```
 
-Reload the deamon and enable the systemd node service **only on the node designated boards (not manager)** by typing:
+Reload the daemon and enable the systemd node service **only on the node designated boards (not the manager)** by typing:
 ```
 sudo systemctl daemon-reload
 
@@ -644,37 +644,37 @@ sudo systemctl enable skywire-node.service
 
 #### Modify the official manager_start service file **only on the manager board**
 ```
-sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/manager_start
+sudo nano /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/manager_start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
 Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
-#### Modify the official node_start service files **only on the node designated boards (not manager)**
+#### Modify the official node_start service files **only on the node designated boards (not the manager)**
 ```
-sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/node_start
+sudo nano /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/node_start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 ...
 ```
 
@@ -682,7 +682,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -692,14 +692,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `start` service file:
 ```
-sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/start
+sudo nano /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/start
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 ...
 ```
 
@@ -707,7 +707,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -715,14 +715,14 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `stop` service file
 ```
-sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/stop
+sudo nano /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/stop
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 ...
 ```
 
@@ -730,7 +730,7 @@ In the end it should look like this but pay attention to your path where `go` is
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
@@ -738,22 +738,22 @@ Press `CTRL+x` then type `y` and press `ENTER` key to save and exit.
 
 The `update` service file
 ```
-sudo nano /home/pi/go/src/github.com/skycoin/skywire/static/script/update
+sudo nano /home/pi/go/src/github.com/SkycoinProject/skywire/static/script/update
 ```
 
 Now change this part of the file as follows:
 ```diff
 ...
 # local vars
-- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/skycoin/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
+- SKYWIRE_UNIX_SCRIPTS=/usr/local/skywire/go/src/github.com/SkycoinProject/skywire/static/script   - Replace `/usr/local/skywire` with the folder where is `go` located like `/home/pi`
 ...
 ```
 
-In the end it should look like this but pay attention to your path where `go` is located:
+In the end, it should look like this but pay attention to your path where `go` is located:
 ```
 ...
 # local vars
-SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/skycoin/skywire/static/script
+SKYWIRE_UNIX_SCRIPTS=/home/pi/go/src/github.com/SkycoinProject/skywire/static/script
 ...
 ```
 
