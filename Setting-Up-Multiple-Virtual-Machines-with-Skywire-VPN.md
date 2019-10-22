@@ -67,12 +67,12 @@ __Setting Up the Virtual Machines__
  
 __Configuring Skywire VPN in the Virtual Machines__
 
-1.	Follow the following [guide](https://github.com/skycoin/skywire) on installing Go and Skywire in the VM. It may be easier to SSH into the VM from the host machine using MobaXterm or PuTTY so that code can be copy-pasted and executed immediately, rather than typed out manually. If there is no manager running, then launch a manager node in one of the virtual machines. Make sure to have the nodes automatically run at startup.
+1.	Follow the following [guide](https://github.com/SkycoinProject/skywire) on installing Go and Skywire in the VM. It may be easier to SSH into the VM from the host machine using MobaXterm or PuTTY so that code can be copy-pasted and executed immediately, rather than typed out manually. If there is no manager running, then launch a manager node in one of the virtual machines. Make sure to have the nodes automatically run at startup.
 
 2.	If the node does not run at startup, launch the Skywire node using the following command. The manager node is using IP address `192.168.0.101`:
 	
 	`cd $GOPATH/bin`
-	`nohup ./node -connect-manager -manager-address 192.168.0.101:5998 -manager-web 192.168.0.101:8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 &`
+	`nohup ./node -connect-manager -manager-address 192.168.0.101:5998 -manager-web 192.168.0.101:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 &`
 
 3.	The node should now be launched. Go to the Skywire Manager in a web browser `192.168.0.101:8000` and connect the new node to another node to configure the VPN.
 
@@ -94,7 +94,7 @@ __Configuring Skywire VPN in the Virtual Machines__
 	If there is no manager node running, then change the IP address of VM 1 to `192.168.0.101` and run a manager node using the following commands:
 	
 	`cd $GOPATH/bin`
-	`nohup ./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3`
+	`nohup ./manager -web-dir ${GOPATH}/src/github.com/SkycoinProject/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3`
 
 8. Furthermore in each cloned Xubuntu VM run the following commands to generate a new key for each Skywire node.
 
