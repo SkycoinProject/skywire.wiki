@@ -84,7 +84,7 @@ This will result in unresponsive pi's, until you restart them using the switches
 If you happen to encounter the error message 
 *Read from socket failed: connection reset by peer*
 
-then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
+then you need need to apply the steps describe [here](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
