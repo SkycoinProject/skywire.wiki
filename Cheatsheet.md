@@ -46,32 +46,32 @@ The output should look something like (this is only an example, the PID might be
 * Manually start the manager process:
 ```
 cd $GOPATH/bin
-./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager
+./skywire-manager -web-dir ${GOPATH}/src/github.com/SkycoinProject/skywire/static/skywire-manager
 ```
 * Manually start the manager process and detach it from the terminal session:
 ```
 cd $GOPATH/bin
-nohup ./manager -web-dir ${GOPATH}/src/github.com/skycoin/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3
+nohup ./skywire-manager -web-dir ${GOPATH}/src/github.com/SkycoinProject/skywire/static/skywire-manager > /dev/null 2>&1 &sleep 3
 ``` 
 
 #### Node process
 * Check if node process is running: 
-`ps aux | grep node`
+`ps aux | grep skywire-node`
 
 * Restrict output to only return the PID + name:
-`ps aux | grep 'node' | awk '{print $2, $11}'`
+`ps aux | grep 'skywire-node' | awk '{print $2, $11}'`
 
 * Kill the node process using the previously obtained PID: `sudo kill PID`
 
 * Manually start the node process:
 ```
 cd $GOPATH/bin
-./node -connect-manager -manager-address 127.0.0.1:5998 -manager-web 127.0.0.1:8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001
+./skywire-node -connect-manager -manager-address 127.0.0.1:5998 -manager-web 127.0.0.1:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001
 ```
 * Manually start the node process and detach it from the terminal session:
 ```
 cd $GOPATH/bin
-nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 &
+nohup ./skywire-node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 &
 ``` 
 
 #### Sockss process
@@ -151,7 +151,7 @@ Basic commands can be found [here](https://www.cheatography.com/davechild/cheat-
 <i>How to delete the public keys in case of an ownership transfer of a Skyminer.</i>
 </div>
 <br/>
-If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System](https://whitelist.skycoin.com). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System#transfer-miner).
+If you purchase a Skyminer from someone else, you are advised to delete the old Public Keys, create new ones and use them to update the miner in your account in the [Skywire Whitelisting System](https://whitelist.skycoin.com). Miners transfer are explained in this section of the [Skywire Whitelisting System Guide](https://github.com/SkycoinProject/skywire/wiki/Skywire-Whitelisting-System#transfer-miner).
 
 The keys.json files which contains the Public Key for the node and/or App Keys are in a hidden directory called `.skywire`.
 
@@ -194,4 +194,4 @@ First, obtain the subnet you want to scan by determining your local IP address. 
 Let's assume your local IP is 192.168.0.11 and you'd like to find other running devices in your network.
 The command to scan the respective network would be `nmap -sP 192.168.0.0/24` whereby `24` specifies the subnetmask. The output will be all currently running devices in your subnetwork. This will give you the IP addresses to proceed with accessing the board via SSH using a regular Mac/Linux terminal or Putty on Windows. 
 
-In this example all IP addresses, starting from 192.168.0.0 up to 192.168.0.255 are being checked upon. There are [cheat sheets on the internet ](https://www.aelius.com/njh/subnet_sheet.html) that go into detail about the respective subnetmasks, generally there is no need to exchange `24`. 
+In this example, all IP addresses, starting from 192.168.0.0 up to 192.168.0.255 are being checked upon. There are [cheat sheets on the internet ](https://www.aelius.com/njh/subnet_sheet.html) that go into detail about the respective subnetmasks, generally, there is no need to exchange `24`. 
