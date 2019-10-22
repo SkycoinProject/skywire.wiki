@@ -2,9 +2,9 @@
 
 ### Skywire SOCKS5 Proxy User Guide
 
-*This guide assumes that you have read and understood the readme.md, downloaded the official images or installed Skywire from source and do every step exactly the way it is described. 
+*This guide assumes that you have read and understood the readme.md, downloaded the official Skybian images or installed Skywire from source and do every step exactly the way it is described. 
 Misconduct will lead to an inability to connect and to potential reflashing. It is very important that there is no IP collision with your existing home router subnet. 
-The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet.*
+The default settings of the official images, as well as the router of the Skyminer, are using the 192.168.0.0/24 subnet. Changes can be made by using the [Skyflash configuration & flashing software](https://github.com/SkycoinProject/skywire/wiki/Skyflash-User-Guide).*
 
 #### Table of Contents
 * [Introduction](#introduction)
@@ -22,7 +22,7 @@ You can use the Skywire SOCKS5 proxy to circumvent geo-blocking as an example us
 
 ## Requirements
 * Running Skywire manager & node(s)
-* Prepared port forwarding rules dependent on your network topology (see this [guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router))
+* Prepared port forwarding rules dependent on your network topology (see this [guide](https://github.com/SkycoinProject/skywire/wiki/Networking-guide-for-the-official-router))
 * Network connection
 * [Firefox](https://www.mozilla.org), [Chrome](https://www.google.com/chrome/) or other browsers capable of using a proxy service
 
@@ -32,16 +32,16 @@ You can use the Skywire SOCKS5 proxy to circumvent geo-blocking as an example us
 
 ### Preparation 
 
-#### IP address of skyminer router
-There are several options on how to obtain the IP address of your Skyminer router within your home network. The easiest would be to login to your home router and search under 'Connected devices' for a device called Myap. 
-Other options are network scanners like nmap (GUI version called [zenmap](https://nmap.org/zenmap/)) or by [logging into the Skyminer router itself](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network), since it will display it's own IP address.
+#### IP address of Skyminer Router
+There are several options on how to obtain the IP address of your Skyminer router within your home network. The easiest would be to login to your home router and search under 'Connected devices' for a device called `Myap`. 
+Other options are network scanners like `nmap` (GUI version called [zenmap](https://nmap.org/zenmap/)) or by [logging into the Skyminer router itself](https://github.com/SkycoinProject/skywire/wiki/Networking-guide-for-the-official-router#obtain-ip-address-within-your-home-network), since the router will display it's own external IP address.
 
 #### Setup FoxyProxy settings
 
 
 By now you have:
-* obtained the IP address of your skyminer router, the following examples based on the IP `10.0.0.31`, yours might be different and **you have to adjust it**.
-* installed FoxyProxy plugin
+* obtained the IP address of your Skyminer router, the following examples based on the IP `10.0.0.31`, yours might be different and **you have to adjust it accordingly.**
+* installed FoxyProxy plugin/found an option to change proxy settings of your browser
 
 Click on `Options`:
 
@@ -53,11 +53,11 @@ Click on `Options`:
 
 You have to change the following:
 * Proxy Type to `SOCKS5`
-* Title or Description as you prefer, i suggest using `SkywireSOCKS5`
-* IP address to the IP address of your skyminer router, in this example `10.0.0.31`
+* Title or Description as you prefer, you may want to use `SkywireSOCKS5`
+* IP address to the IP address of your Skyminer router, in this example `10.0.0.31`
 * Port to the displayed port of the connection, use `9443` 
 
-*Note: The Skywire SOCKS5 proxy uses always port 9443 for establishing the connection.* 
+*Note: The Skywire SOCKS5 proxy uses always the default port 9443 for establishing the connection.* 
 
 Should look like this: 
 
@@ -65,9 +65,9 @@ Should look like this:
 
 That's it for now with FoxyProxy.
 
-### Establishing connection to another Skywire node
+### Establishing Connection to another Skywire node
 
-Now you need to switch to the manager web interface and choose a node which you want to use for the connection. 
+Now you need to switch to the manager web interface and choose a node that you want to use for the connection. 
 
 **If you are connecting to the manager using port forwarding rules in place, you need to use the pi with the IP address that is specified in the forwarding rule for port 9443.**
 
@@ -104,7 +104,7 @@ First we need to identify your public IP (ipv4) by using [this service](http://w
 
 *Important note: Do **NOT** share your public IP*
 
-Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings).
+Click on the FoxyProxy plugin in your browser and activate the `SkywireSSH` rule you setup [previously](https://github.com/SkycoinProject/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings).
 
 ![Activate](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Activate.png)
 
@@ -121,17 +121,17 @@ If you're done using the Skywire SOCKS5 proxy, simply disable the proxy in the F
 
 If you are hosting a Skywire node on your own device to access the Skywire network temporarily, you just have to make small adjustments to the steps described above.
 
-A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
+A requirement is still a running manager and at least 1 node. Connect to another node as it is explained [here](https://github.com/SkycoinProject/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node).
 
 Once the connection is successfully established we need to configure a new FoxyProxy rule.
-You have to follow [these steps](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings),
+You have to follow [these steps](https://github.com/SkycoinProject/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#setup-foxyproxy-settings),
 but when you `Add` a new rule, you need to put the following:
 
 ![Empty](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/FoxyProxy_empty_remote.png)
 
 You have to change the following:
 * Proxy Type to `SOCKS5`
-* Title or Description as you prefer, i suggest using `SkywireSOCKS5_locally`
+* Title or Description as you prefer, you may want to use `SkywireSOCKS5_locally`
 * IP address to the IP address of your skyminer router, in this example `127.0.0.1`
 * Port to the displayed port of the connection, use `9443` 
 
@@ -141,7 +141,7 @@ Should look like this:
 
 ![Settings_locally](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/Settings_locally.png)
 
-Once that is done the [usage](https://github.com/skycoin/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#use-the-established-connection-as-a-socks5-proxy) remains the same.
+Once that is done the [usage](https://github.com/SkycoinProject/skywire/wiki/Usage-of-the-Skywire-SOCKS5-proxy#use-the-established-connection-as-a-socks5-proxy) remains the same.
 
 ## Troubleshooting
 
