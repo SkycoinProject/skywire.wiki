@@ -82,7 +82,7 @@ Execute the script via `./add_timedelay.sh`, you will be queried to enter the pa
 If you happen to encounter the error message 
 *Read from socket failed: connection reset by peer*
 
-then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
+then you need need to apply the steps describe [here](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
