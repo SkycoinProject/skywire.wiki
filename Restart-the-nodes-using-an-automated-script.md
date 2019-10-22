@@ -83,7 +83,7 @@ All the secondary pi's will now reboot after 2 minutes, the manager will reboot 
 If you happen to encounter the error message 
 *Read from socket failed: connection reset by peer*
 
-then you need need to apply the steps describe [here](https://github.com/skycoin/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
+then you need need to apply the steps describe [here](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#unable-to-connect-to-pi)
 
 ## Adjustments
 
