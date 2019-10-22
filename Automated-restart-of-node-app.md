@@ -18,7 +18,7 @@ Generally the steps in here are not mandatory, but you can use them to be safe a
 ***
 
 ## Setup
-Login via SSH or open a terminal in the manager node ([How-to open a terminal in the manager](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager)). Once that's done we can get to work:
+Login via SSH or open a terminal in the manager node ([How-to open a terminal in the manager](https://github.com/SkycoinProject/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager)). Once that's done we can get to work:
 
 ### Crontab script
 In this section you will create script that will be executed by crontab for the root user.
@@ -80,7 +80,7 @@ The output should be:
 
 ### Optional: Replace newly generated app key
 The node app generally uses keys stored in ```/usr/local/skywire/go/bin/.skywire/ss/keys.json```.
-If the node app crashes (*./sockss* respectively) and is being restarted by the script defined in crontab, it will generate a new app key, located in ```~/.skywire/ss/keys.json``` and use this key everytime it restarts the *./sockss* process.
+If the node app crashes (*./sockss* respectively) and is being restarted by the script defined in crontab, it will generate a new app key, located in ```~/.skywire/ss/keys.json``` and use this key every time it restarts the *./sockss* process.
 The following steps show you how to copy your old app key and replace the newly generated one, so that you'll always have the same app keys no matter which script executes the *./sockss* process
 
 #### Manually kill the *./sockss* process to force the generation of new keys
@@ -142,7 +142,7 @@ and
 they should be equivalent.
 
 #### Next step
-Now you need to go back to [the beginning ](https://github.com/skycoin/skywire/wiki/Automated-restart-of-node-app#how-to-automatically-restart-the-node-app-on-the-official-images) and login to the next node and do all steps again. Do this for all 8 orange pi primes (192.168.0.2-9)
+Now you need to go back to [the beginning ](https://github.com/SkycoinProject/skywire/wiki/Automated-restart-of-node-app#how-to-automatically-restart-the-node-app-on-the-official-images) and login to the next node and do all steps again. Do this for all 8 orange pi primes (192.168.0.2-9)
 
 ## Verify
-If you've done the steps as described above the script should restart the *./sockss* process after a maximum delay of 5 minutes once it's down. To verify if it's working go to [this section](https://github.com/skycoin/skywire/wiki/Cheatsheet#sockss-process)
+If you've done the steps as described above the script should restart the *./sockss* process after a maximum delay of 5 minutes once it's down. To verify if it's working go to [this section](https://github.com/SkycoinProject/skywire/wiki/Cheatsheet#sockss-process)
