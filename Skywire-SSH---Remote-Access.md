@@ -19,9 +19,9 @@ Follow this guide only if you have a Skyminer at a remote location and want to b
 **Do not share the sshs app key generated in this guide!**
 
 After finishing this guide you will be able to remotely connect to your running Skywire nodes per SSH.
-Your nodes need to be up and running and have a working network connection to the [discovery](discovery.skycoin.net:8001). Check if your public keys are listed on their before you start and use the other [guides ](https://github.com/skycoin/skywire/wiki) and our telegram chats to troubleshoot if they are not on there.
+Your nodes need to be up and running and have a working network connection to the [discovery](testnet.skywire.skycoin.net:8001). Check if your public keys are listed on there before you start and use the other [guides ](https://github.com/SkycoinProject/skywire/wiki) and our [Telegram chats](https://t.me/skywire) to troubleshoot why they are not listed.
 
-The instructions about setting up the necessary port forwarding rule for this to work were made on the official miner router, you might have different settings on your model and need to act accordingly.
+The instructions on how to setup the port forwarding rules can be found in the [networking guide](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router). Please note that the three specified port rules must be accessible from within the network that you're using to proceed with this guide.
 
 ## Requirements in Hardware & Software
 
@@ -34,7 +34,7 @@ The instructions about setting up the necessary port forwarding rule for this to
 
 ## Usage
 
-As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum](https://skywug.net/forum/Forum-Skywire) or use the [official images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide).
+As previously stated you need to have Skywire running and have access to the manager in your browser. If that is not the case please install Skywire first, you can use guides from our [forum](https://skywug.net/forum/Forum-Skywire), [install from source or use the official Skybian images](https://github.com/skycoinproject/skywire/wiki/Skyminer-Skywire-installation-guide).
 
 ### Preparation
 The pi that is used for establishing the connection in the following guide has the local IP 192.168.0.3.
@@ -136,7 +136,7 @@ Now you need to enable the autostart of the SSH server, the configuration file w
 
 ### Testing
 
-Test the connection by requesting your ipv4 address via `curl v4.ifconfig.co`, the output should be different that your actual IP address at your current location.
+Test the connection by requesting your ipv4 address via `curl v4.ifconfig.co`, the output should differ from the output of your actual IP address at your current location.
 
 Furthermore you could try to login to the other pi's via SSH, by executing `ssh root@192.168.0.2`
 
@@ -151,9 +151,9 @@ Furthermore you could try to login to the other pi's via SSH, by executing `ssh 
 First you need to install Skywire on the device you want to use for this.
 Go to the [forum](https://skywug.net/forum/Forum-Skywire) to find guides for windows, mac or linux.
 
-Use the commands from github to run the [manager](https://github.com/skycoin/skywire#run-skywire-manager) and host a [node](https://github.com/skycoin/skywire#run-skywire-node) 
+Use the commands from github to run the [manager](https://github.com/skycoinproject/skywire#run-skywire-manager) and host a [node](https://github.com/skycoinproject/skywire#run-skywire-node) 
 
-Establish a connection just like explained [above](https://github.com/skycoin/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
+Establish a connection just like explained [above](https://github.com/skycoinproject/skywire/wiki/Access-Skyminer-from-remote-using-Skywire-SSH-functionality#connect-via-skywire-ssh-to-another-node) and note down the port number. It's again ```port 30000``` in this example.
 
 The following is described for using the terminal on linux, it can be done [using putty](https://www.digitalocean.com/community/tutorials/how-to-route-web-traffic-securely-without-a-vpn-using-a-socks-tunnel) as well. 
 
@@ -172,13 +172,13 @@ You will be queried to enter the password of the remote pi you want to connect t
 *** 
 
 Now we need to use this connection to gain access to the web interface of the remote manager. Install a proxy app of your choice, 
-this guide uses [FoxyProxy](https://getfoxyproxy.org/), it's available for all major browser applications such as firefox, chrome, safari etc. 
+this guide uses [FoxyProxy](https://getfoxyproxy.org/), it's available for all major browser applications such as Firefox, Chrome, Safari etc. 
 
 Install the plugin and go to 'Options' and click on 'Add'.
 
 ![FoxyProxy_empty_remote](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/SOCKS5%20guide/remote/FoxyProxy_empty_remote.png)
 
-You need to change proxy type to 'SOCKS5', put a description and add the localhost IP + the port you defined above with the `-D` command, in this example we use the port 8123.
+You need to change the proxy type to 'SOCKS5', put a description and add the localhost IP + the port you defined above with the `-D` command, in this example we use the port 8123.
 
 Should look like this:
 
