@@ -40,7 +40,7 @@ First, log in to the manager pi via SSH (use [Putty](https://www.putty.org/) if 
 
 ![ssh_login](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/ssh_login.png)
 
-The password is either *samos* or if you already changed it via ```passwd``` command, of course, a different one.
+The password is either *samos*, *skywire*, *skybian* or if you already changed it via ```passwd``` command, of course, a different one.
 
 ### Preparation
 The following steps might only be necessary on the official images.
@@ -272,7 +272,7 @@ The following script is prepared if your home network is at 10.0.0.0/24. If it d
 **If you don't change the Local_Network to your specific home network you will lose access to the manager pi and you have to restore the files by inserting the sd card in your computer (Linux is necessary) or by reflashing! Do not execute firewall.sh before changing it to fit your needs, seek guidance if you're uncertain what to do and do not proceed any further**
 
 *
-If you haven't changed the DNS server of your system to the OpenDNS servers please do so using this [guide](https://github.com/skycoin/skywire/wiki/Change-DNS-of-official-images), but make sure to **not** use the FamilyShield DNS servers, since they do not work with protonVPN. Alternatively you could change 'VPN_DNS="208.67.222.222 208.67.220.220"' to 'VPN_DNS="IP.OF.DNS.SERVER"' where you'd need to replace 'IP.OF.DNS.SERVER' to the one you'd like to use.
+If you haven't changed the DNS server of your system to the OpenDNS servers please do so using this [guide](https://github.com/SkycoinProject/skywire/wiki/Change-DNS-of-official-images), but make sure to **not** use the FamilyShield DNS servers, since they do not work with protonVPN. Alternatively you could change 'VPN_DNS="208.67.222.222 208.67.220.220"' to 'VPN_DNS="IP.OF.DNS.SERVER"' where you'd need to replace 'IP.OF.DNS.SERVER' to the one you'd like to use.
 *
 
 ```
@@ -451,7 +451,7 @@ Save as usual and make the changes permanent via ```sysctl --load``` which resul
 ![sysctl_output](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/vpn%20guide/sysctl_output.png)
 
 That's it, we are done. If you want to run your VPN just reboot your pi and it will autostart and use the VPN. 
-Go [here](https://github.com/skycoin/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection#validation) for validating if it is working.
+Go [here](https://github.com/SkycoinProject/skywire/wiki/Tunnel-all-exit-node-traffic-through-a-singular-vpn-connection#validation) for validating if it is working.
 
 ***
 
@@ -469,7 +469,7 @@ Then connect via SSH to the first pi:
 
 We need to edit only one file per pi:
 
-```nano /etc/network/interfaces.d/eth0```
+```nano /etc/network/interfaces.d/eth0``` or ```nano /etc/skybian.conf```
 
 Change ```gateway 192.168.0.1``` to  ```gateway 192.168.0.2```.
 
