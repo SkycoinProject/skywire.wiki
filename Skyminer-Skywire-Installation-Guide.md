@@ -14,6 +14,8 @@
     - [Installation From Source](#installation-from-source)
 * [Troubleshooting](#troubleshooting)
    - [Changing the IP addresses of the prepared images](#changing-the-ip-addresses-of-the-prepared-images)
+* [Appendix](#appendix)
+   - [Original Next Steps](#original-next-steps)
 
 ## Introduction
 This guide covers the installation of Skywire from source or by using our prepared images specifically designed for the orange pi prime or other H5 boards.
@@ -211,3 +213,14 @@ That's it, the installation of Skywire is finished. Test your installation by ru
 
 ### Changing the IP addresses of the prepared images 
 Simply refer to the [Network Configuration section](https://github.com/skycoinproject/skywire/wiki/Skyflash-User-Manual#step-2-network-configuration) of the [Skyflash User Guide](https://github.com/skycoinproject/skywire/wiki/Skyflash-User-Manual) and rebuilt your images with your desired IP addresses.
+
+***
+
+## Appendix
+This section includes old versions of this article that may still be useful to some of our users.
+
+### Original Next Steps
+* Verification that your nodes are online using [this guide](https://github.com/skycoinproject/skywire/wiki/Online-Status-Verification-User-Guide).
+* Setup the port-forwarding rules by using the [networking guide](https://github.com/skycoinproject/skywire/wiki/Networking-guide-for-the-official-router). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
+* Continue with updating Debian 8 to 9 by [performing these instructions](https://linuxconfig.org/how-to-upgrade-debian-8-jessie-to-debian-9-stretch).
+* Next, you can upgrade your images to include the new manager user interface by [executing the one time upgrade script](https://github.com/skycoinproject/skywire/tree/master/static/script/upgrade).
